@@ -47,10 +47,10 @@
     "streetAddress": "Sambhaji Nagar, Devakar Panand Road",
     "city": "Kolhapur",
     "state": "Maharashtra",
-    "postalCode": "",
+    "postalCode": "416012",
     "country": "IN",
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sambhaji+Nagar+Devakar+Panand+Road+Kolhapur+Maharashtra",
-    "googleReviewUrl": "",
+    "googleMapsUrl": "https://maps.app.goo.gl/v62KWVCkHn8VRuwk7",
+    "googleReviewUrl": "https://g.page/r/CaamQLzLiKMXEAE/review",
     "instagramHandle": "@compcc",
     "instagramUrl": "https://www.instagram.com/compcc",
     "facebookHandle": "@comptercc",
@@ -59,7 +59,7 @@
   "hours": {
     "timezone": "Asia/Kolkata",
     "displayText": {
-      "en": "Mon–Sat: 10:00 AM – 8:30 PM | Sun: Closed (Verify in /admin)",
+      "en": "Mon–Sat: 10:00 AM – 8:30 PM | Sun: Closed",
       "mr": "सोम–शनि: स. १०:०० – रा. ८:३० | रवि: बंद (/admin मध्ये तपासा)"
     },
     "schedule": [
@@ -147,7 +147,7 @@
   "features": {
     "showPcBuilder": true,
     "showTroubleshooter": true,
-    "showJobTracker": true,
+    "showJobTracker": false,
     "showDownloads": true,
     "showAmcPlans": true,
     "showTestimonials": true,
