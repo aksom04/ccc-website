@@ -2,7 +2,7 @@
 # IMPORTANT: Replace YOUR_GITHUB_USERNAME/YOUR_REPO_NAME below with your real public GitHub repo!
 backend:
   name: github
-  repo: github.com/aksom04/ccc-website
+  owner/repo: github.com/aksom04/ccc-website
   branch: main
 
 # Uploaded images will be saved inside assets/uploads/ in your GitHub repo
