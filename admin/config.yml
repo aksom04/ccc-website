@@ -1,0 +1,564 @@
+# Sveltia CMS Configuration — Computer Care Centre (Kolhapur)
+# IMPORTANT: Replace YOUR_GITHUB_USERNAME/YOUR_REPO_NAME below with your real public GitHub repo!
+backend:
+  name: github
+  repo: https://github.com/aksom04/ccc-website
+  branch: main
+
+# Uploaded images will be saved inside assets/uploads/ in your GitHub repo
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+# Clean editorial UI (optional)
+logo_url: ""
+
+collections:
+  - name: "website_data"
+    label: "Website Content & Settings"
+    description: "Edit every English & Marathi heading, price, PC part, driver link, job ticket, theme color, and SEO tag."
+    editor:
+      preview: false
+    files:
+      # ---------------------------------------------------------
+      # 1) SITE SETTINGS, CONTACT, HOURS, THEME & SEO
+      # ---------------------------------------------------------
+      - name: "settings"
+        label: "1. Business Info, Theme & SEO"
+        file: "data/settings.json"
+        format: "json"
+        fields:
+          - label: "Site Identity & Announcement"
+            name: "site"
+            widget: "object"
+            fields:
+              - label: "Brand Name"
+                name: "brandName"
+                widget: "object"
+                fields:
+                  - { label: "English", name: "en", widget: "string" }
+                  - { label: "Marathi (मराठी)", name: "mr", widget: "string" }
+              - { label: "Short Badge Code", name: "shortName", widget: "string", default: "CCC" }
+              - label: "Tagline"
+                name: "tagline"
+                widget: "object"
+                fields:
+                  - { label: "English", name: "en", widget: "string" }
+                  - { label: "Marathi (मराठी)", name: "mr", widget: "string" }
+              - label: "Proprietor Name"
+                name: "proprietor"
+                widget: "object"
+                fields:
+                  - { label: "English", name: "en", widget: "string" }
+                  - { label: "Marathi (मराठी)", name: "mr", widget: "string" }
+              - { label: "Live Site URL (for SEO canonical)", name: "siteUrl", widget: "string", hint: "Example: https://ccc-kolhapur.pages.dev or https://yourdomain.com" }
+              - { label: "Custom Logo Image (optional)", name: "logoUrl", widget: "image", required: false }
+              - { label: "Hero Side Image (optional)", name: "heroImageUrl", widget: "image", required: false }
+              - { label: "Default Language", name: "defaultLanguage", widget: "select", options: ["en", "mr"], default: "en" }
+              - { label: "Show EN / मराठी Toggle", name: "enableLanguageToggle", widget: "boolean", default: true }
+              - label: "Top Announcement Bar"
+                name: "announcement"
+                widget: "object"
+                fields:
+                  - { label: "Enable Bar", name: "enabled", widget: "boolean", default: true }
+                  - label: "Badge"
+                    name: "badge"
+                    widget: "object"
+                    fields:
+                      - { label: "English", name: "en", widget: "string" }
+                      - { label: "Marathi", name: "mr", widget: "string" }
+                  - label: "Message Text"
+                    name: "text"
+                    widget: "object"
+                    fields:
+                      - { label: "English", name: "en", widget: "text" }
+                      - { label: "Marathi", name: "mr", widget: "text" }
+                  - label: "Button Text"
+                    name: "linkText"
+                    widget: "object"
+                    fields:
+                      - { label: "English", name: "en", widget: "string" }
+                      - { label: "Marathi", name: "mr", widget: "string" }
+                  - { label: "Button Target (#booking, #pc-builder, or URL)", name: "linkHref", widget: "string" }
+
+          - label: "Contact & Social Links"
+            name: "contact"
+            widget: "object"
+            fields:
+              - { label: "Primary Phone (10 digits)", name: "phonePrimary", widget: "string" }
+              - { label: "Secondary Phone (10 digits)", name: "phoneSecondary", widget: "string", required: false }
+              - { label: "WhatsApp Number (with 91 prefix, digits only)", name: "whatsappNumber", widget: "string" }
+              - { label: "Business Email (optional)", name: "email", widget: "string", required: false }
+              - label: "Display Address"
+                name: "address"
+                widget: "object"
+                fields:
+                  - { label: "English", name: "en", widget: "text" }
+                  - { label: "Marathi", name: "mr", widget: "text" }
+              - { label: "Street Address (for SEO Schema)", name: "streetAddress", widget: "string" }
+              - { label: "City", name: "city", widget: "string" }
+              - { label: "State", name: "state", widget: "string" }
+              - { label: "PIN Code (optional)", name: "postalCode", widget: "string", required: false }
+              - { label: "Country Code", name: "country", widget: "string", default: "IN" }
+              - { label: "Google Maps Link", name: "googleMapsUrl", widget: "string" }
+              - { label: "Google Business Review Link (optional)", name: "googleReviewUrl", widget: "string", required: false }
+              - { label: "Instagram Handle", name: "instagramHandle", widget: "string", required: false }
+              - { label: "Instagram URL", name: "instagramUrl", widget: "string", required: false }
+              - { label: "Facebook Handle", name: "facebookHandle", widget: "string", required: false }
+              - { label: "Facebook URL", name: "facebookUrl", widget: "string", required: false }
+
+          - label: "Working Hours (IST Open/Closed Badge)"
+            name: "hours"
+            widget: "object"
+            fields:
+              - { label: "Timezone", name: "timezone", widget: "string", default: "Asia/Kolkata" }
+              - label: "Hours Summary Text"
+                name: "displayText"
+                widget: "object"
+                fields:
+                  - { label: "English", name: "en", widget: "string" }
+                  - { label: "Marathi", name: "mr", widget: "string" }
+              - label: "Daily Schedule"
+                name: "schedule"
+                widget: "list"
+                summary: "{{fields.day}}: {{fields.open}} - {{fields.close}} (Closed: {{fields.closed}})"
+                fields:
+                  - { label: "Day (English)", name: "day", widget: "string" }
+                  - { label: "Day (Marathi)", name: "dayMr", widget: "string" }
+                  - { label: "Open Time (24h HH:MM)", name: "open", widget: "string" }
+                  - { label: "Close Time (24h HH:MM)", name: "close", widget: "string" }
+                  - { label: "Closed This Day?", name: "closed", widget: "boolean", default: false }
+
+          - label: "Visual Theme & Colors"
+            name: "theme"
+            widget: "object"
+            fields:
+              - { label: "Preset Name", name: "presetName", widget: "string", default: "Cyber Gold" }
+              - { label: "Background Color", name: "bg", widget: "color", default: "#07090f" }
+              - { label: "Card Surface Color", name: "surface", widget: "color", default: "#0e131f" }
+              - { label: "Elevated Surface Color", name: "surfaceElevated", widget: "color", default: "#141b2d" }
+              - { label: "Border Color", name: "border", widget: "color", default: "#242e47" }
+              - { label: "Primary Accent (Gold/Brand)", name: "primary", widget: "color", default: "#facc15" }
+              - { label: "Secondary Primary (Amber)", name: "primaryDark", widget: "color", default: "#d97706" }
+              - { label: "Tech Highlight (Cyan)", name: "accent", widget: "color", default: "#38bdf8" }
+              - { label: "Main Text Color", name: "text", widget: "color", default: "#f1f5f9" }
+              - { label: "Muted Text Color", name: "muted", widget: "color", default: "#94a3b8" }
+              - { label: "Enable Animated PCB Background", name: "enablePcbAnimation", widget: "boolean", default: true }
+              - { label: "Animation Density", name: "particleDensity", widget: "select", options: ["low", "medium", "high"], default: "medium" }
+              - { label: "Show Palette Preview Switcher", name: "showThemePreviewButton", widget: "boolean", default: true }
+
+          - label: "SEO & Schema Metadata"
+            name: "seo"
+            widget: "object"
+            fields:
+              - { label: "Meta Title", name: "metaTitle", widget: "string" }
+              - { label: "Meta Description", name: "metaDescription", widget: "text" }
+              - { label: "Keywords (comma-separated)", name: "keywords", widget: "text" }
+              - { label: "Social Share Image (OG Image)", name: "ogImage", widget: "image", required: false }
+              - label: "Service Areas Served"
+                name: "areaServed"
+                widget: "list"
+                field: { label: "Area", name: "area", widget: "string" }
+              - { label: "Price Range Indicator", name: "priceRange", widget: "string", default: "₹₹" }
+
+          - label: "Toggle Sections On / Off"
+            name: "features"
+            widget: "object"
+            fields:
+              - { label: "Show Custom PC Builder", name: "showPcBuilder", widget: "boolean", default: true }
+              - { label: "Show Troubleshooter & Booking", name: "showTroubleshooter", widget: "boolean", default: true }
+              - { label: "Show Live Job Tracker", name: "showJobTracker", widget: "boolean", default: true }
+              - { label: "Show Official Downloads Hub", name: "showDownloads", widget: "boolean", default: true }
+              - { label: "Show AMC Plans", name: "showAmcPlans", widget: "boolean", default: true }
+              - { label: "Show Testimonials", name: "showTestimonials", widget: "boolean", default: true }
+              - { label: "Show FAQ Accordion", name: "showFaq", widget: "boolean", default: true }
+
+      # ---------------------------------------------------------
+      # 2) ALL BILINGUAL PAGE TEXT, SERVICES, AMC, REVIEWS, FAQ
+      # ---------------------------------------------------------
+      - name: "content"
+        label: "2. Page Copy, Services, AMC & FAQ (EN/मराठी)"
+        file: "data/content.json"
+        format: "json"
+        fields:
+          - label: "Hero Section"
+            name: "hero"
+            widget: "object"
+            fields:
+              - label: "Eyebrow"
+                name: "eyebrow"
+                widget: "object"
+                fields:
+                  - { label: "English", name: "en", widget: "string" }
+                  - { label: "Marathi", name: "mr", widget: "string" }
+              - label: "Headline Top Line"
+                name: "headlineTop"
+                widget: "object"
+                fields:
+                  - { label: "English", name: "en", widget: "string" }
+                  - { label: "Marathi", name: "mr", widget: "string" }
+              - label: "Headline Highlighted Line"
+                name: "headlineAccent"
+                widget: "object"
+                fields:
+                  - { label: "English", name: "en", widget: "string" }
+                  - { label: "Marathi", name: "mr", widget: "string" }
+              - label: "Subheadline"
+                name: "subheadline"
+                widget: "object"
+                fields:
+                  - { label: "English", name: "en", widget: "text" }
+                  - { label: "Marathi", name: "mr", widget: "text" }
+              - label: "Primary Button"
+                name: "primaryCta"
+                widget: "object"
+                fields:
+                  - { label: "English", name: "en", widget: "string" }
+                  - { label: "Marathi", name: "mr", widget: "string" }
+              - label: "Secondary Button"
+                name: "secondaryCta"
+                widget: "object"
+                fields:
+                  - { label: "English", name: "en", widget: "string" }
+                  - { label: "Marathi", name: "mr", widget: "string" }
+              - label: "WhatsApp Button"
+                name: "whatsappQuickCta"
+                widget: "object"
+                fields:
+                  - { label: "English", name: "en", widget: "string" }
+                  - { label: "Marathi", name: "mr", widget: "string" }
+              - label: "Trust Badges"
+                name: "trustBadges"
+                widget: "list"
+                fields:
+                  - { label: "English", name: "en", widget: "string" }
+                  - { label: "Marathi", name: "mr", widget: "string" }
+              - label: "Hero Stats Cards"
+                name: "stats"
+                widget: "list"
+                summary: "{{fields.value}} — {{fields.label.en}}"
+                fields:
+                  - { label: "Stat Value", name: "value", widget: "string" }
+                  - label: "Label"
+                    name: "label"
+                    widget: "object"
+                    fields:
+                      - { label: "English", name: "en", widget: "string" }
+                      - { label: "Marathi", name: "mr", widget: "string" }
+
+          - label: "Services Section Header"
+            name: "servicesSection"
+            widget: "object"
+            fields:
+              - label: "Eyebrow"
+                name: "eyebrow"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Title"
+                name: "title"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Subtitle"
+                name: "subtitle"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "text" }, { label: "Marathi", name: "mr", widget: "text" }]
+
+          - label: "Services List"
+            name: "services"
+            widget: "list"
+            label_singular: "Service"
+            summary: "{{fields.title.en}} [{{fields.category}}]"
+            collapsed: true
+            fields:
+              - { label: "Service ID", name: "id", widget: "string" }
+              - { label: "Category", name: "category", widget: "select", options: ["sales", "repair", "office", "amc"] }
+              - { label: "Icon", name: "icon", widget: "select", options: ["laptop", "cpu", "wrench", "bolt", "database", "printer", "camera", "wifi", "shield", "contract"] }
+              - label: "Title"
+                name: "title"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Description"
+                name: "description"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "text" }, { label: "Marathi", name: "mr", widget: "text" }]
+              - label: "Starting Price / Label"
+                name: "startingPrice"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Badge"
+                name: "badge"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+
+          - label: "AMC Section Header"
+            name: "amcSection"
+            widget: "object"
+            fields:
+              - label: "Eyebrow"
+                name: "eyebrow"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Title"
+                name: "title"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Subtitle"
+                name: "subtitle"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "text" }, { label: "Marathi", name: "mr", widget: "text" }]
+
+          - label: "AMC Plans"
+            name: "amcPlans"
+            widget: "list"
+            label_singular: "AMC Plan"
+            summary: "{{fields.name.en}}"
+            fields:
+              - label: "Plan Name"
+                name: "name"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Price / Label"
+                name: "priceLabel"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Billing / Coverage"
+                name: "period"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - { label: "Highlight Card?", name: "highlighted", widget: "boolean", default: false }
+              - label: "Features"
+                name: "features"
+                widget: "list"
+                fields:
+                  - { label: "English", name: "en", widget: "string" }
+                  - { label: "Marathi", name: "mr", widget: "string" }
+
+          - label: "About Section"
+            name: "about"
+            widget: "object"
+            fields:
+              - label: "Eyebrow"
+                name: "eyebrow"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Title"
+                name: "title"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Body Text"
+                name: "body"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "text" }, { label: "Marathi", name: "mr", widget: "text" }]
+              - label: "Highlights"
+                name: "highlights"
+                widget: "list"
+                fields:
+                  - { label: "English", name: "en", widget: "string" }
+                  - { label: "Marathi", name: "mr", widget: "string" }
+
+          - label: "Testimonials Section Header"
+            name: "testimonialsSection"
+            widget: "object"
+            fields:
+              - label: "Eyebrow"
+                name: "eyebrow"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Title"
+                name: "title"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Note"
+                name: "note"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "text" }, { label: "Marathi", name: "mr", widget: "text" }]
+
+          - label: "Testimonials"
+            name: "testimonials"
+            widget: "list"
+            summary: "{{fields.name.en}} — {{fields.role.en}}"
+            fields:
+              - label: "Client Name"
+                name: "name"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Role / Service"
+                name: "role"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Quote"
+                name: "quote"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "text" }, { label: "Marathi", name: "mr", widget: "text" }]
+
+          - label: "FAQ Section Header"
+            name: "faqSection"
+            widget: "object"
+            fields:
+              - label: "Eyebrow"
+                name: "eyebrow"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Title"
+                name: "title"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+
+          - label: "FAQs"
+            name: "faqs"
+            widget: "list"
+            summary: "{{fields.q.en}}"
+            fields:
+              - label: "Question"
+                name: "q"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Answer"
+                name: "a"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "text" }, { label: "Marathi", name: "mr", widget: "text" }]
+
+          - label: "Footer"
+            name: "footer"
+            widget: "object"
+            fields:
+              - label: "Disclaimer"
+                name: "disclaimer"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "text" }, { label: "Marathi", name: "mr", widget: "text" }]
+              - label: "Copyright"
+                name: "copyright"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+
+      # ---------------------------------------------------------
+      # 3) CUSTOM PC BUILDER PARTS & PRICES
+      # ---------------------------------------------------------
+      - name: "pc_builder"
+        label: "3. Custom PC Builder Parts & Prices"
+        file: "data/pc-builder.json"
+        format: "json"
+        fields:
+          - { label: "GST Rate (%)", name: "gstRate", widget: "number", value_type: "int", default: 18 }
+          - label: "Price Note"
+            name: "priceNote"
+            widget: "object"
+            fields: [{ label: "English", name: "en", widget: "text" }, { label: "Marathi", name: "mr", widget: "text" }]
+          - label: "Preset Builds"
+            name: "presets"
+            widget: "list"
+            summary: "{{fields.name.en}}"
+            fields:
+              - { label: "Preset ID", name: "id", widget: "string" }
+              - label: "Name"
+                name: "name"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Short Description"
+                name: "desc"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+              - label: "Part IDs"
+                name: "picks"
+                widget: "object"
+                fields:
+                  - { label: "CPU ID", name: "cpu", widget: "string" }
+                  - { label: "Motherboard ID", name: "motherboard", widget: "string" }
+                  - { label: "RAM ID", name: "ram", widget: "string" }
+                  - { label: "Storage ID", name: "storage", widget: "string" }
+                  - { label: "GPU ID", name: "gpu", widget: "string" }
+                  - { label: "PSU ID", name: "psu", widget: "string" }
+                  - { label: "Cabinet ID", name: "cabinet", widget: "string" }
+          - label: "Categories"
+            name: "categories"
+            widget: "list"
+            summary: "{{fields.label.en}}"
+            fields:
+              - { label: "Key", name: "key", widget: "string" }
+              - label: "Label"
+                name: "label"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+          - label: "PC Parts Inventory"
+            name: "parts"
+            widget: "list"
+            label_singular: "Part"
+            summary: "[{{fields.category}}] {{fields.name}} — ₹{{fields.price}}"
+            collapsed: true
+            fields:
+              - { label: "Unique ID", name: "id", widget: "string" }
+              - { label: "Category", name: "category", widget: "select", options: ["cpu", "motherboard", "ram", "storage", "gpu", "psu", "cabinet"] }
+              - { label: "Part Name", name: "name", widget: "string" }
+              - { label: "Price (INR)", name: "price", widget: "number", value_type: "int" }
+              - { label: "Watts (PSU = capacity, others = draw)", name: "watt", widget: "number", value_type: "int", default: 0 }
+              - { label: "Socket (CPU/Motherboard only)", name: "socket", widget: "string", required: false, default: "" }
+              - { label: "RAM Type (DDR4/DDR5)", name: "ramType", widget: "string", required: false, default: "" }
+              - { label: "Has Integrated Graphics? (CPU)", name: "hasIgpu", widget: "boolean", default: true }
+
+      # ---------------------------------------------------------
+      # 4) OFFICIAL DOWNLOADS HUB
+      # ---------------------------------------------------------
+      - name: "downloads"
+        label: "4. Official Drivers & Downloads"
+        file: "data/downloads.json"
+        format: "json"
+        fields:
+          - label: "Disclaimer"
+            name: "disclaimer"
+            widget: "object"
+            fields: [{ label: "English", name: "en", widget: "text" }, { label: "Marathi", name: "mr", widget: "text" }]
+          - label: "Official Links"
+            name: "items"
+            widget: "list"
+            label_singular: "Download Link"
+            summary: "{{fields.vendor}} — {{fields.title}}"
+            collapsed: true
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Category", name: "category", widget: "select", options: ["laptop", "printer", "gpu", "utility"] }
+              - { label: "Vendor Name", name: "vendor", widget: "string" }
+              - { label: "Official URL (https://...)", name: "url", widget: "string" }
+              - label: "Description"
+                name: "desc"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]
+
+      # ---------------------------------------------------------
+      # 5) LIVE JOB STATUS TRACKER
+      # ---------------------------------------------------------
+      - name: "jobs"
+        label: "5. Live Job Status Tracker"
+        file: "data/jobs.json"
+        format: "json"
+        fields:
+          - label: "Tracker Notice"
+            name: "notice"
+            widget: "object"
+            fields: [{ label: "English", name: "en", widget: "text" }, { label: "Marathi", name: "mr", widget: "text" }]
+          - label: "Service Tickets"
+            name: "tickets"
+            widget: "list"
+            label_singular: "Job Ticket"
+            summary: "{{fields.jobId}} ({{fields.customerInitials}}) — Stage {{fields.stage}}/5"
+            collapsed: true
+            fields:
+              - { label: "Job ID (e.g. CCC-2026-101)", name: "jobId", widget: "string" }
+              - { label: "Phone Last 4 Digits", name: "phoneLast4", widget: "string" }
+              - { label: "Customer Initials (privacy safe)", name: "customerInitials", widget: "string" }
+              - { label: "Device Model", name: "device", widget: "string" }
+              - { label: "Service / Issue", name: "service", widget: "string" }
+              - label: "Repair Stage"
+                name: "stage"
+                widget: "select"
+                default: 1
+                options:
+                  - { label: "1 — Received at Counter", value: 1 }
+                  - { label: "2 — Diagnosing", value: 2 }
+                  - { label: "3 — Awaiting Approval / Parts", value: 3 }
+                  - { label: "4 — Repairing / Testing", value: 4 }
+                  - { label: "5 — Ready for Pickup", value: 5 }
+              - { label: "Last Updated (YYYY-MM-DD)", name: "updatedAt", widget: "string" }
+              - { label: "ETA Text", name: "eta", widget: "string" }
+              - label: "Status Note"
+                name: "note"
+                widget: "object"
+                fields: [{ label: "English", name: "en", widget: "string" }, { label: "Marathi", name: "mr", widget: "string" }]

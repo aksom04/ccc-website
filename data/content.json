@@ -1,0 +1,579 @@
+{
+  "hero": {
+    "eyebrow": {
+      "en": "KOLHAPUR'S TRUSTED IT & HARDWARE HUB",
+      "mr": "कोल्हापुरातील विश्वसनीय आयटी आणि हार्डवेअर सेंटर"
+    },
+    "headlineTop": {
+      "en": "Precision Tech Repair.",
+      "mr": "अचूक कॉम्प्युटर रिपेअर."
+    },
+    "headlineAccent": {
+      "en": "Custom Built Performance.",
+      "mr": "दमदार कस्टम परफॉर्मन्स."
+    },
+    "subheadline": {
+      "en": "From motherboard diagnostics, SSD upgrades, and data recovery to custom gaming rigs, printer toner refilling, CCTV security, and office AMC — engineered transparently at Devakar Panand Road, Kolhapur.",
+      "mr": "मदरबोर्ड डायग्नॉस्टिक, SSD अपग्रेड व डेटा रिकव्हरीपासून कस्टम गेमिंग पीसी, प्रिंटर टोनर रिफिलिंग, सीसीटीव्ही व ऑफिस AMC पर्यंत — सर्व सेवा देवकर पाणंद रोड, कोल्हापूर येथे पारदर्शक दरात."
+    },
+    "primaryCta": {
+      "en": "Diagnose & Book Repair",
+      "mr": "दोष तपासा व बुक करा"
+    },
+    "secondaryCta": {
+      "en": "Build Custom PC",
+      "mr": "कस्टम पीसी तयार करा"
+    },
+    "whatsappQuickCta": {
+      "en": "WhatsApp Now",
+      "mr": "व्हॉट्सॲप करा"
+    },
+    "trustBadges": [
+      {
+        "en": "Transparent Diagnostics",
+        "mr": "पारदर्शक तपासणी"
+      },
+      {
+        "en": "Genuine Parts & Official Drivers",
+        "mr": "अस्सल पार्ट्स व अधिकृत ड्रायव्हर्स"
+      },
+      {
+        "en": "Home & Office AMC Support",
+        "mr": "घर व ऑफिस AMC सपोर्ट"
+      }
+    ],
+    "stats": [
+      {
+        "value": "10+",
+        "label": {
+          "en": "Core IT Services",
+          "mr": "प्रमुख आयटी सेवा"
+        }
+      },
+      {
+        "value": "Same-Day",
+        "label": {
+          "en": "RAM / SSD Upgrades*",
+          "mr": "RAM / SSD अपग्रेड*"
+        }
+      },
+      {
+        "value": "EN + MR",
+        "label": {
+          "en": "Bilingual Support",
+          "mr": "द्विभाषिक सेवा"
+        }
+      },
+      {
+        "value": "AMC",
+        "label": {
+          "en": "Office & Clinic Ready",
+          "mr": "ऑफिस व क्लिनिकसाठी"
+        }
+      }
+    ]
+  },
+  "servicesSection": {
+    "eyebrow": {
+      "en": "SERVICES & SOLUTIONS",
+      "mr": "सेवा व सोल्यूशन्स"
+    },
+    "title": {
+      "en": "Everything Your Tech Needs Under One Roof",
+      "mr": "तुमच्या सर्व आयटी गरजा एकाच छताखाली"
+    },
+    "subtitle": {
+      "en": "Filter by category and tap any card to start a WhatsApp inquiry or repair booking. All indicative prices can be edited directly inside /admin.",
+      "mr": "कॅटेगरीनुसार निवडा आणि व्हॉट्सॲप चौकशी किंवा रिपेअर बुकिंगसाठी कोणत्याही कार्डवर क्लिक करा. सर्व दर /admin मधून बदलता येतात."
+    }
+  },
+  "services": [
+    {
+      "id": "laptop-desktop-sales",
+      "category": "sales",
+      "icon": "laptop",
+      "title": {
+        "en": "New & Refurbished Laptops / Desktops",
+        "mr": "नवीन व रिफर्बिश्ड लॅपटॉप / डेस्कटॉप"
+      },
+      "description": {
+        "en": "Business, student, and accounting setups carefully tested and configured before handover with OS setup and essential utilities.",
+        "mr": "विद्यार्थी, ऑफिस आणि अकाउंटिंगसाठी पूर्ण तपासणी केलेले लॅपटॉप व डेस्कटॉप, आवश्यक सॉफ्टवेअर सेटअपसह."
+      },
+      "startingPrice": {
+        "en": "Custom Quote",
+        "mr": "कोटेशननुसार"
+      },
+      "badge": {
+        "en": "Sales",
+        "mr": "विक्री"
+      }
+    },
+    {
+      "id": "custom-gaming-pc",
+      "category": "sales",
+      "icon": "cpu",
+      "title": {
+        "en": "Custom Gaming & Creator PCs",
+        "mr": "कस्टम गेमिंग व क्रिएटर पीसी"
+      },
+      "description": {
+        "en": "Balanced builds for gaming, video editing, CAD, and office multitasking with airflow tuning, clean cable management, and thermal testing.",
+        "mr": "गेमिंग, व्हिडिओ एडिटिंग आणि CAD कामासाठी योग्य एअरफ्लो, क्लीन केबल मॅनेजमेंट व थर्मल टेस्टिंगसह कस्टम पीसी."
+      },
+      "startingPrice": {
+        "en": "Use PC Builder",
+        "mr": "PC बिल्डर वापरा"
+      },
+      "badge": {
+        "en": "Popular",
+        "mr": "लोकप्रिय"
+      }
+    },
+    {
+      "id": "hardware-software-repair",
+      "category": "repair",
+      "icon": "wrench",
+      "title": {
+        "en": "Hardware & Software Repair",
+        "mr": "हार्डवेअर व सॉफ्टवेअर रिपेअर"
+      },
+      "description": {
+        "en": "Chip-level troubleshooting, screen/keyboard/hinge/battery replacement, overheating cleanup, OS installation, and driver setup.",
+        "mr": "मदरबोर्ड तपासणी, स्क्रीन/कीबोर्ड/बॅटरी बदलणे, ओव्हरहीटिंग क्लीनिंग, OS इन्स्टॉलेशन व ड्रायव्हर सेटअप."
+      },
+      "startingPrice": {
+        "en": "Free Initial Check*",
+        "mr": "प्राथमिक तपासणी*"
+      },
+      "badge": {
+        "en": "Repair",
+        "mr": "रिपेअर"
+      }
+    },
+    {
+      "id": "ram-ssd-upgrades",
+      "category": "repair",
+      "icon": "bolt",
+      "title": {
+        "en": "RAM & NVMe / SATA SSD Upgrades",
+        "mr": "RAM आणि SSD अपग्रेड"
+      },
+      "description": {
+        "en": "Turn a slow laptop or desktop into a snappy workstation with genuine SSD cloning (keeping your files safe) and dual-channel RAM upgrades.",
+        "mr": "जुना स्लो लॅपटॉप किंवा पीसी जलद करा! डेटा सुरक्षित ठेवत SSD क्लोनिंग आणि RAM अपग्रेड सेवा."
+      },
+      "startingPrice": {
+        "en": "Quote by Model",
+        "mr": "मॉडेलनुसार दर"
+      },
+      "badge": {
+        "en": "Fast",
+        "mr": "जलद"
+      }
+    },
+    {
+      "id": "data-recovery",
+      "category": "repair",
+      "icon": "database",
+      "title": {
+        "en": "Data Recovery & Backup Setup",
+        "mr": "डेटा रिकव्हरी व बॅकअप"
+      },
+      "description": {
+        "en": "Logical recovery from formatted/corrupted HDDs, SSDs, pen drives, and SD cards, plus automated local & cloud backup guidance.",
+        "mr": "फॉरमॅट किंवा खराब झालेल्या HDD, SSD, पेन ड्राईव्हमधून डेटा रिकव्हरी आणि सुरक्षित बॅकअप सेटअप."
+      },
+      "startingPrice": {
+        "en": "Assessment Based",
+        "mr": "तपासणीनुसार दर"
+      },
+      "badge": {
+        "en": "Critical",
+        "mr": "महत्त्वाचे"
+      }
+    },
+    {
+      "id": "printer-toner",
+      "category": "office",
+      "icon": "printer",
+      "title": {
+        "en": "Printer Repair & Toner Refilling",
+        "mr": "प्रिंटर रिपेअर व टोनर रिफिलिंग"
+      },
+      "description": {
+        "en": "LaserJet, InkTank & thermal printer servicing, paper-jam fixes, drum/roller replacements, and sharp-output toner refilling.",
+        "mr": "लेझरजेट, इंकटँक व थर्मल प्रिंटर रिपेअर, पेपर जॅम दुरुस्ती, ड्रम बदलणे आणि उच्च दर्जाचे टोनर रिफिलिंग."
+      },
+      "startingPrice": {
+        "en": "Quote by Cartridge",
+        "mr": "कार्ट्रिजनुसार दर"
+      },
+      "badge": {
+        "en": "Office",
+        "mr": "ऑफिस"
+      }
+    },
+    {
+      "id": "cctv-installation",
+      "category": "office",
+      "icon": "camera",
+      "title": {
+        "en": "CCTV Security Installation",
+        "mr": "सीसीटीव्ही कॅमेरा इंस्टॉलेशन"
+      },
+      "description": {
+        "en": "HD & IP camera systems for shops, homes, clinics, and offices with DVR/NVR setup, neat cabling, and mobile live-view configuration.",
+        "mr": "दुकान, घर, क्लिनिक व ऑफिससाठी HD व IP सीसीटीव्ही सिस्टीम, DVR/NVR आणि मोबाईल लाईव्ह-व्ह्यू सेटअप."
+      },
+      "startingPrice": {
+        "en": "Site Survey Quote",
+        "mr": "साईट पाहणीनुसार"
+      },
+      "badge": {
+        "en": "Security",
+        "mr": "सुरक्षा"
+      }
+    },
+    {
+      "id": "networking-wifi",
+      "category": "office",
+      "icon": "wifi",
+      "title": {
+        "en": "Networking & Wi-Fi Solutions",
+        "mr": "नेटवर्किंग व वाय-फाय सोल्यूशन्स"
+      },
+      "description": {
+        "en": "LAN cabling, router/mesh optimization, printer sharing across office PCs, and stable internet setup for small businesses.",
+        "mr": "ऑफिस LAN केबलिंग, वाय-फाय मेश सेटअप, नेटवर्क प्रिंटर शेअरिंग व स्थिर इंटरनेट कनेक्टिव्हिटी."
+      },
+      "startingPrice": {
+        "en": "Custom Setup",
+        "mr": "सेटअपनूसार दर"
+      },
+      "badge": {
+        "en": "Network",
+        "mr": "नेटवर्क"
+      }
+    },
+    {
+      "id": "antivirus-security",
+      "category": "office",
+      "icon": "shield",
+      "title": {
+        "en": "Antivirus & System Security",
+        "mr": "अँटीव्हायरस व सिस्टीम सुरक्षा"
+      },
+      "description": {
+        "en": "Genuine antivirus installation, malware cleanup, browser safety hardening, and firewall setup to protect business accounts.",
+        "mr": "अस्सल अँटीव्हायरस इन्स्टॉलेशन, मालवेअर क्लीनअप आणि ऑफिस डेटासाठी सुरक्षित फायरवॉल सेटिंग्ज."
+      },
+      "startingPrice": {
+        "en": "Annual License",
+        "mr": "वार्षिक लायसन्स"
+      },
+      "badge": {
+        "en": "Security",
+        "mr": "सुरक्षा"
+      }
+    },
+    {
+      "id": "amc-contracts",
+      "category": "amc",
+      "icon": "contract",
+      "title": {
+        "en": "Annual Maintenance Contracts (AMC)",
+        "mr": "वार्षिक मेंटेनन्स कॉन्ट्रॅक्ट (AMC)"
+      },
+      "description": {
+        "en": "Priority preventive maintenance, repair support, printer servicing, and toner schedules tailored for Kolhapur offices, labs & clinics.",
+        "mr": "कोल्हापुरातील ऑफिस, शाळा व क्लिनिकसाठी नियमित सर्व्हिसिंग, रिपेअर व प्रिंटर सपोर्टसह वार्षिक करार."
+      },
+      "startingPrice": {
+        "en": "Tailored Plan",
+        "mr": "गरजेनुसार प्लॅन"
+      },
+      "badge": {
+        "en": "B2B",
+        "mr": "व्यवसायासाठी"
+      }
+    }
+  ],
+  "amcSection": {
+    "eyebrow": {
+      "en": "BUSINESS & OFFICE AMC",
+      "mr": "ऑफिस व व्यवसायासाठी AMC"
+    },
+    "title": {
+      "en": "Preventive Care Plans That Minimize Downtime",
+      "mr": "कामात खंड पडू नये म्हणून नियमित केअर प्लॅन्स"
+    },
+    "subtitle": {
+      "en": "Compare coverage tiers below. Customize plan items and rates anytime from /admin.",
+      "mr": "खालील प्लॅन्सची तुलना करा. प्लॅनची माहिती आणि दर /admin मधून कधीही बदलता येतात."
+    }
+  },
+  "amcPlans": [
+    {
+      "name": {
+        "en": "Home & Solo Pro",
+        "mr": "होम व सोलो प्रो"
+      },
+      "priceLabel": {
+        "en": "Ask for Quote",
+        "mr": "कोटेशनसाठी संपर्क"
+      },
+      "period": {
+        "en": "Per Year / System",
+        "mr": "वार्षिक / सिस्टीम"
+      },
+      "highlighted": false,
+      "features": [
+        {
+          "en": "2 Preventive tune-ups per year",
+          "mr": "वर्षातून २ वेळा सिस्टीम ट्यून-अप"
+        },
+        {
+          "en": "OS health check & thermal dust cleanup",
+          "mr": "OS तपासणी व धूळ साफसफाई"
+        },
+        {
+          "en": "Remote troubleshooting assistance",
+          "mr": "ऑनलाईन / रिमोट मदत"
+        },
+        {
+          "en": "Priority shop drop-off diagnostics",
+          "mr": "प्राथमिक तपासणी सुविधा"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Office Care Standard",
+        "mr": "ऑफिस केअर स्टँडर्ड"
+      },
+      "priceLabel": {
+        "en": "Most Popular",
+        "mr": "सर्वाधिक पसंती"
+      },
+      "period": {
+        "en": "3–15 Computers + Printers",
+        "mr": "३–१५ कॉम्प्युटर्स + प्रिंटर्स"
+      },
+      "highlighted": true,
+      "features": [
+        {
+          "en": "Quarterly on-site preventive visits",
+          "mr": "दर तिमाहीला ऑन-साईट सर्व्हिस"
+        },
+        {
+          "en": "PC, Printer & LAN network troubleshooting",
+          "mr": "पीसी, प्रिंटर व LAN नेटवर्क सपोर्ट"
+        },
+        {
+          "en": "Scheduled toner refilling coordination",
+          "mr": "नियोजित टोनर रिफिलिंग सुविधा"
+        },
+        {
+          "en": "Antivirus renewal & backup review",
+          "mr": "अँटीव्हायरस व बॅकअप तपासणी"
+        },
+        {
+          "en": "Fast response SLA across Kolhapur",
+          "mr": "कोल्हापुरात जलद रिस्पॉन्स"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Enterprise & Clinic SLA",
+        "mr": "एंटरप्राइझ व क्लिनिक SLA"
+      },
+      "priceLabel": {
+        "en": "Custom Contract",
+        "mr": "कस्टम करार"
+      },
+      "period": {
+        "en": "15+ Nodes / CCTV / Multi-Printer",
+        "mr": "१५+ सिस्टीम्स / सीसीटीव्ही"
+      },
+      "highlighted": false,
+      "features": [
+        {
+          "en": "Dedicated WhatsApp & phone escalation",
+          "mr": "स्वतंत्र व्हॉट्सॲप व कॉल सपोर्ट"
+        },
+        {
+          "en": "PCs, Thermal/Laser printers & CCTV audit",
+          "mr": "पीसी, प्रिंटर व सीसीटीव्ही तपासणी"
+        },
+        {
+          "en": "Asset inventory & job-card service logs",
+          "mr": "सिस्टीम यादी व जॉब-कार्ड रेकॉर्ड"
+        },
+        {
+          "en": "Consolidated GST/billing documentation",
+          "mr": "एकत्रित बिलिंग व रिपोर्ट्स"
+        }
+      ]
+    }
+  ],
+  "about": {
+    "eyebrow": {
+      "en": "ABOUT THE CENTRE",
+      "mr": "आमच्याबद्दल"
+    },
+    "title": {
+      "en": "Honest Diagnostics. Built for Kolhapur.",
+      "mr": "प्रामाणिक तपासणी. कोल्हापूरची विश्वासार्ह सेवा."
+    },
+    "body": {
+      "en": "Founded and operated by Akshay Choudhari at Sambhaji Nagar, Devakar Panand Road, Computer Care Centre combines hands-on hardware diagnostics with transparent advice. Whether you need a faster office laptop, a custom gaming PC, a sharp printer refill, or reliable CCTV & AMC support, we explain the issue clearly before replacing a single part.",
+      "mr": "अक्षय चौधरी यांच्या नेतृत्वाखालील संभाजी नगर, देवकर पाणंद रोड येथील कॉम्प्युटर केअर सेंटरमध्ये प्रामाणिक सल्ला व दर्जेदार रिपेअर सेवा दिली जाते. कोणताही पार्ट बदलण्यापूर्वी समस्येची आणि खर्चाची स्पष्ट माहिती देऊनच काम केले जाते."
+    },
+    "highlights": [
+      {
+        "en": "Clear approval before paid repairs or part swaps",
+        "mr": "कोणत्याही खर्चापूर्वी ग्राहकाची पूर्वमंजुरी"
+      },
+      {
+        "en": "Official manufacturer drivers — zero cracked software",
+        "mr": "केवळ अधिकृत ड्रायव्हर्स व सुरक्षित सॉफ्टवेअर"
+      },
+      {
+        "en": "Direct owner access via call & WhatsApp",
+        "mr": "थेट मालकांशी कॉल किंवा व्हॉट्सॲपवर संपर्क"
+      }
+    ]
+  },
+  "testimonialsSection": {
+    "eyebrow": {
+      "en": "CLIENT FEEDBACK",
+      "mr": "ग्राहक अभिप्राय"
+    },
+    "title": {
+      "en": "Trusted by Homes, Students & Local Offices",
+      "mr": "घरगुती ग्राहक, विद्यार्थी आणि ऑफिसचा विश्वास"
+    },
+    "note": {
+      "en": "Sample cards shown below — replace with verified customer quotes and add your Google Business Profile review link inside /admin.",
+      "mr": "खालील नमुना अभिप्राय आहेत — /admin मध्ये खरे ग्राहक अभिप्राय आणि तुमची Google रिव्ह्यू लिंक जोडा."
+    }
+  },
+  "testimonials": [
+    {
+      "name": {
+        "en": "Office Client (Sample)",
+        "mr": "ऑफिस ग्राहक (नमुना)"
+      },
+      "role": {
+        "en": "Printer & AMC — Kolhapur",
+        "mr": "प्रिंटर व AMC — कोल्हापूर"
+      },
+      "quote": {
+        "en": "Prompt laptop servicing and reliable printer toner refills. Everything is explained cleanly before billing.",
+        "mr": "लॅपटॉप सर्व्हिसिंग आणि प्रिंटर टोनर रिफिलिंग वेळेवर होते. बिलापूर्वी सर्व माहिती स्पष्ट सांगितली जाते."
+      }
+    },
+    {
+      "name": {
+        "en": "Custom PC Buyer (Sample)",
+        "mr": "कस्टम पीसी ग्राहक (नमुना)"
+      },
+      "role": {
+        "en": "Gaming & Editing Build",
+        "mr": "गेमिंग व एडिटिंग पीसी"
+      },
+      "quote": {
+        "en": "Got balanced component advice instead of overpriced parts. Clean cable management and rock-solid performance.",
+        "mr": "महागडे पार्ट्स न सुचवता बजेटनुसार योग्य कॉम्पोनंट्स मिळाले. केबल मॅनेजमेंट आणि परफॉर्मन्स उत्कृष्ट आहे."
+      }
+    },
+    {
+      "name": {
+        "en": "Home User (Sample)",
+        "mr": "घरगुती ग्राहक (नमुना)"
+      },
+      "role": {
+        "en": "SSD & RAM Upgrade",
+        "mr": "SSD व RAM अपग्रेड"
+      },
+      "quote": {
+        "en": "My old slow laptop boots in seconds after the SSD upgrade and all my documents stayed intact.",
+        "mr": "SSD अपग्रेडनंतर माझा जुना स्लो लॅपटॉप काही सेकंदात सुरू होतो आणि माझा सर्व डेटा सुरक्षित राहिला."
+      }
+    }
+  ],
+  "faqSection": {
+    "eyebrow": {
+      "en": "FREQUENTLY ASKED",
+      "mr": "नेहमी विचारले जाणारे प्रश्न"
+    },
+    "title": {
+      "en": "Quick Answers Before You Visit",
+      "mr": "भेट देण्यापूर्वी काही उपयुक्त उत्तरे"
+    }
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Will I lose my files during an SSD upgrade or OS issue?",
+        "mr": "SSD अपग्रेड किंवा OS रिपेअरमध्ये माझा डेटा डिलीट होईल का?"
+      },
+      "a": {
+        "en": "Whenever the original drive is healthy, we clone your system or back up your folders first before performing an SSD upgrade or OS reinstall. We always confirm data backup requirements with you before starting.",
+        "mr": "जर जुनी ड्राईव्ह चांगल्या स्थितीत असेल तर आम्ही डेटा बॅकअप किंवा क्लोनिंग करूनच अपग्रेड करतो. काम सुरू करण्यापूर्वी आम्ही नेहमी तुमच्याशी खात्री करून घेतो."
+      }
+    },
+    {
+      "q": {
+        "en": "How long do RAM/SSD upgrades or standard repairs take?",
+        "mr": "RAM/SSD अपग्रेड किंवा सामान्य रिपेअरसाठी किती वेळ लागतो?"
+      },
+      "a": {
+        "en": "Simple RAM/SSD upgrades, antivirus setup, and toner refills are often completed the same day when parts are in stock. Motherboard diagnostics, screen orders, or data recovery depend on testing and part availability.",
+        "mr": "पार्ट्स उपलब्ध असल्यास RAM/SSD अपग्रेड, अँटीव्हायरस व टोनर रिफिलिंग बहुतांश वेळा त्याच दिवशी पूर्ण होते. मदरबोर्ड किंवा डेटा रिकव्हरीसाठी तपासणीवर वेळ अवलंबून असतो."
+      }
+    },
+    {
+      "q": {
+        "en": "Do you provide on-site visits in Kolhapur for CCTV or AMC?",
+        "mr": "कोल्हापुरात सीसीटीव्ही किंवा AMC साठी ऑन-साईट सेवा मिळते का?"
+      },
+      "a": {
+        "en": "Yes. Call or WhatsApp with your location in Kolhapur (Sambhaji Nagar, Samrat Nagar, Pachgaon, Salokhe Nagar, and nearby areas) to schedule a site visit or office AMC inspection.",
+        "mr": "होय! संभाजी नगर, सम्राट नगर, पाचगाव, साळोखे नगर आणि जवळपासच्या भागात साईट पाहणी व AMC साठी कॉल किंवा व्हॉट्सॲप करा."
+      }
+    },
+    {
+      "q": {
+        "en": "Do you install pirated Windows or cracked software?",
+        "mr": "तुम्ही पायरेटेड विंडोज किंवा क्रॅक सॉफ्टवेअर इन्स्टॉल करता का?"
+      },
+      "a": {
+        "en": "No. To protect your PC from ransomware and data theft, we only configure genuine licenses, official OEM drivers, and trusted free/open-source utilities.",
+        "mr": "नाही. रॅन्समवेअर आणि डेटा चोरीपासून सुरक्षेसाठी आम्ही केवळ अस्सल लायसन्स, अधिकृत ड्रायव्हर्स आणि सुरक्षित मोफत सॉफ्टवेअरच वापरतो."
+      }
+    },
+    {
+      "q": {
+        "en": "How does the Live Job Status Tracker work?",
+        "mr": "लाईव्ह जॉब स्टेटस ट्रॅकर कसा काम करतो?"
+      },
+      "a": {
+        "en": "When you drop off a device for service, you receive a Job ID (like CCC-2026-101). Enter that ID or the last 4 digits of your registered phone number to view progress—no personal details are publicly displayed.",
+        "mr": "डिव्हाइस जमा करताना तुम्हाला एक जॉब आयडी (उदा. CCC-2026-101) मिळतो. तो आयडी किंवा नोंदणीकृत नंबरचे शेवटचे ४ अंक टाकून स्थिती पहा. तुमची वैयक्तिक माहिती इतरांना दिसत नाही."
+      }
+    }
+  ],
+  "footer": {
+    "disclaimer": {
+      "en": "Indicative prices and job samples are editable via /admin. Contact us for final model-specific quotations.",
+      "mr": "दर्शवलेले दर व नमुना माहिती /admin मधून बदलता येतात. अंतिम कोटेशनसाठी कृपया संपर्क साधा."
+    },
+    "copyright": {
+      "en": "© 2026 Computer Care Centre, Kolhapur. All rights reserved.",
+      "mr": "© २०२६ कॉम्प्युटर केअर सेंटर, कोल्हापूर. सर्व हक्क राखीव."
+    }
+  }
+}

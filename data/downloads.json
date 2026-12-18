@@ -1,0 +1,138 @@
+{
+  "disclaimer": {
+    "en": "Every link opens the official manufacturer website directly. Zero pirated, cracked, or repackaged installers.",
+    "mr": "येथील सर्व लिंक्स थेट अधिकृत कंपनीच्या वेबसाईटवर उघडतात. कोणतेही पायरेटेड किंवा क्रॅक सॉफ्टवेअर नाही."
+  },
+  "items": [
+    {
+      "title": "Dell Official Drivers & Support",
+      "category": "laptop",
+      "vendor": "Dell",
+      "url": "https://www.dell.com/support/home/en-in",
+      "desc": {
+        "en": "BIOS, chipset, audio, Wi-Fi & touchpad drivers by Service Tag.",
+        "mr": "Service Tag द्वारे अधिकृत Dell ड्रायव्हर्स व BIOS."
+      }
+    },
+    {
+      "title": "HP Software & Driver Downloads",
+      "category": "laptop",
+      "vendor": "HP",
+      "url": "https://support.hp.com/in-en/drivers",
+      "desc": {
+        "en": "Official HP laptops, desktops, and LaserJet/InkTank drivers.",
+        "mr": "HP लॅपटॉप, डेस्कटॉप व प्रिंटरसाठी अधिकृत ड्रायव्हर्स."
+      }
+    },
+    {
+      "title": "Lenovo PC Support Portal",
+      "category": "laptop",
+      "vendor": "Lenovo",
+      "url": "https://pcsupport.lenovo.com/in/en",
+      "desc": {
+        "en": "ThinkPad, IdeaPad & Legion official drivers and diagnostics.",
+        "mr": "ThinkPad, IdeaPad व Legion साठी अधिकृत ड्रायव्हर्स."
+      }
+    },
+    {
+      "title": "ASUS Support & Utilities",
+      "category": "laptop",
+      "vendor": "ASUS",
+      "url": "https://www.asus.com/in/support/",
+      "desc": {
+        "en": "Motherboard BIOS, VivoBook, ZenBook, and TUF/ROG downloads.",
+        "mr": "मदरबोर्ड BIOS व लॅपटॉप ड्रायव्हर्स."
+      }
+    },
+    {
+      "title": "Acer Drivers & Manuals",
+      "category": "laptop",
+      "vendor": "Acer",
+      "url": "https://www.acer.com/in-en/support",
+      "desc": {
+        "en": "Find official drivers by serial number or SNID.",
+        "mr": "सीरियल नंबरद्वारे Acer ड्रायव्हर्स डाउनलोड करा."
+      }
+    },
+    {
+      "title": "Epson Printer Drivers",
+      "category": "printer",
+      "vendor": "Epson",
+      "url": "https://www.epson.co.in/support",
+      "desc": {
+        "en": "EcoTank & Laser printer installers and scan utilities.",
+        "mr": "EcoTank व लेझर प्रिंटर ड्रायव्हर्स आणि स्कॅन युटिलिटी."
+      }
+    },
+    {
+      "title": "Canon Printer Support",
+      "category": "printer",
+      "vendor": "Canon",
+      "url": "https://in.canon/en/support",
+      "desc": {
+        "en": "PIXMA, imageCLASS & MegaTank official downloads.",
+        "mr": "PIXMA व imageCLASS प्रिंटर ड्रायव्हर्स."
+      }
+    },
+    {
+      "title": "NVIDIA GeForce / Studio Drivers",
+      "category": "gpu",
+      "vendor": "NVIDIA",
+      "url": "https://www.nvidia.com/en-in/drivers/",
+      "desc": {
+        "en": "Latest Game Ready and Studio GPU driver packages.",
+        "mr": "अद्ययावत Game Ready आणि Studio GPU ड्रायव्हर्स."
+      }
+    },
+    {
+      "title": "AMD Adrenalin & Chipset Drivers",
+      "category": "gpu",
+      "vendor": "AMD",
+      "url": "https://www.amd.com/en/support",
+      "desc": {
+        "en": "Official Ryzen chipset and Radeon graphics installers.",
+        "mr": "अधिकृत Ryzen चिपसेट व Radeon ग्राफिक्स ड्रायव्हर्स."
+      }
+    },
+    {
+      "title": "Intel Driver & Support Assistant",
+      "category": "gpu",
+      "vendor": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/support/detect.html",
+      "desc": {
+        "en": "Auto-detect Intel Wi-Fi, Bluetooth & integrated graphics updates.",
+        "mr": "Intel वाय-फाय, ब्लूटूथ व ग्राफिक्ससाठी अधिकृत टूल."
+      }
+    },
+    {
+      "title": "7-Zip Official Archive Tool",
+      "category": "utility",
+      "vendor": "7-Zip (Open Source)",
+      "url": "https://www.7-zip.org/download.html",
+      "desc": {
+        "en": "Lightweight free file archiver for .zip, .rar, and .7z.",
+        "mr": "मोफत व सुरक्षित .zip, .rar व .7z फाईल टूल."
+      }
+    },
+    {
+      "title": "VLC Media Player",
+      "category": "utility",
+      "vendor": "VideoLAN (Open Source)",
+      "url": "https://www.videolan.org/vlc/",
+      "desc": {
+        "en": "Clean ad-free media player for almost every video format.",
+        "mr": "सर्व व्हिडिओ फॉरमॅटसाठी जाहिरातमुक्त मीडिया प्लेअर."
+      }
+    },
+    {
+      "title": "Quick Heal Free Scanner / Info",
+      "category": "utility",
+      "vendor": "Quick Heal",
+      "url": "https://www.quickheal.co.in/download-free-antivirus",
+      "desc": {
+        "en": "Official antivirus portal for Indian home & office PCs.",
+        "mr": "घर व ऑफिस सुरक्षिततेसाठी अधिकृत अँटीव्हायरस पोर्टल."
+      }
+    }
+  ]
+}

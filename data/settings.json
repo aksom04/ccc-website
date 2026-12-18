@@ -1,0 +1,156 @@
+{
+  "site": {
+    "brandName": {
+      "en": "Computer Care Centre",
+      "mr": "कॉम्प्युटर केअर सेंटर"
+    },
+    "shortName": "CCC",
+    "tagline": {
+      "en": "Sales, Service, Custom PCs, Printers, CCTV & AMC — Kolhapur",
+      "mr": "सेल्स, सर्व्हिस, कस्टम पीसी, प्रिंटर, सीसीटीव्ही व एएमसी — कोल्हापूर"
+    },
+    "proprietor": {
+      "en": "Akshay Choudhari",
+      "mr": "अक्षय चौधरी"
+    },
+    "siteUrl": "https://your-project.pages.dev",
+    "logoUrl": "",
+    "heroImageUrl": "",
+    "defaultLanguage": "en",
+    "enableLanguageToggle": true,
+    "announcement": {
+      "enabled": true,
+      "badge": {
+        "en": "OFFER",
+        "mr": "ऑफर"
+      },
+      "text": {
+        "en": "Fast SSD & RAM upgrades + Annual Maintenance Contracts (AMC) for offices in Kolhapur. Call or WhatsApp for a free estimate!",
+        "mr": "कोल्हापुरातील ऑफिस व घरासाठी जलद SSD/RAM अपग्रेड आणि वार्षिक मेंटेनन्स कॉन्ट्रॅक्ट (AMC). मोफत अंदाजासाठी कॉल किंवा व्हॉट्सॲप करा!"
+      },
+      "linkText": {
+        "en": "Get Estimate",
+        "mr": "अंदाज घ्या"
+      },
+      "linkHref": "#booking"
+    }
+  },
+  "contact": {
+    "phonePrimary": "9730766253",
+    "phoneSecondary": "8421815327",
+    "whatsappNumber": "919730766253",
+    "email": "",
+    "address": {
+      "en": "Sambhaji Nagar, Devakar Panand Road, Kolhapur, Maharashtra",
+      "mr": "संभाजी नगर, देवकर पाणंद रोड, कोल्हापूर, महाराष्ट्र"
+    },
+    "streetAddress": "Sambhaji Nagar, Devakar Panand Road",
+    "city": "Kolhapur",
+    "state": "Maharashtra",
+    "postalCode": "",
+    "country": "IN",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sambhaji+Nagar+Devakar+Panand+Road+Kolhapur+Maharashtra",
+    "googleReviewUrl": "",
+    "instagramHandle": "@compcc",
+    "instagramUrl": "https://www.instagram.com/compcc",
+    "facebookHandle": "@comptercc",
+    "facebookUrl": "https://www.facebook.com/comptercc"
+  },
+  "hours": {
+    "timezone": "Asia/Kolkata",
+    "displayText": {
+      "en": "Mon–Sat: 10:00 AM – 8:30 PM | Sun: Closed (Verify in /admin)",
+      "mr": "सोम–शनि: स. १०:०० – रा. ८:३० | रवि: बंद (/admin मध्ये तपासा)"
+    },
+    "schedule": [
+      {
+        "day": "Monday",
+        "dayMr": "सोमवार",
+        "open": "10:00",
+        "close": "20:30",
+        "closed": false
+      },
+      {
+        "day": "Tuesday",
+        "dayMr": "मंगळवार",
+        "open": "10:00",
+        "close": "20:30",
+        "closed": false
+      },
+      {
+        "day": "Wednesday",
+        "dayMr": "बुधवार",
+        "open": "10:00",
+        "close": "20:30",
+        "closed": false
+      },
+      {
+        "day": "Thursday",
+        "dayMr": "गुरुवार",
+        "open": "10:00",
+        "close": "20:30",
+        "closed": false
+      },
+      {
+        "day": "Friday",
+        "dayMr": "शुक्रवार",
+        "open": "10:00",
+        "close": "20:30",
+        "closed": false
+      },
+      {
+        "day": "Saturday",
+        "dayMr": "शनिवार",
+        "open": "10:00",
+        "close": "20:30",
+        "closed": false
+      },
+      {
+        "day": "Sunday",
+        "dayMr": "रविवार",
+        "open": "10:00",
+        "close": "14:00",
+        "closed": true
+      }
+    ]
+  },
+  "theme": {
+    "presetName": "Cyber Gold",
+    "bg": "#07090f",
+    "surface": "#0e131f",
+    "surfaceElevated": "#141b2d",
+    "border": "#242e47",
+    "primary": "#facc15",
+    "primaryDark": "#d97706",
+    "accent": "#38bdf8",
+    "text": "#f1f5f9",
+    "muted": "#94a3b8",
+    "enablePcbAnimation": true,
+    "particleDensity": "medium",
+    "showThemePreviewButton": true
+  },
+  "seo": {
+    "metaTitle": "Computer Care Centre Kolhapur | Laptop Repair, Custom PCs, Printers, CCTV & AMC",
+    "metaDescription": "Computer Care Centre at Sambhaji Nagar, Devakar Panand Road, Kolhapur. New & refurbished laptops, custom gaming PC builds, repair, RAM/SSD upgrades, data recovery, printer & toner refilling, CCTV, networking, antivirus & AMC.",
+    "keywords": "Computer Care Centre Kolhapur, laptop repair Kolhapur, computer repair Sambhaji Nagar Kolhapur, custom gaming PC Kolhapur, printer toner refill Kolhapur, CCTV installation Kolhapur, SSD upgrade Kolhapur, data recovery Kolhapur, AMC Kolhapur",
+    "ogImage": "",
+    "areaServed": [
+      "Kolhapur",
+      "Sambhaji Nagar",
+      "Devakar Panand Road",
+      "Samrat Nagar",
+      "Pachgaon",
+      "Salokhe Nagar"
+    ],
+    "priceRange": "₹₹"
+  },
+  "features": {
+    "showPcBuilder": true,
+    "showTroubleshooter": true,
+    "showJobTracker": true,
+    "showDownloads": true,
+    "showAmcPlans": true,
+    "showTestimonials": true,
+    "showFaq": true
+  }
+}

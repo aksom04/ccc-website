@@ -1,0 +1,442 @@
+{
+  "gstRate": 18,
+  "priceNote": {
+    "en": "Indicative market estimates (INR) — update live stock & rates inside /admin → Custom PC Builder.",
+    "mr": "अंदाजित बाजारभाव (₹) — स्टॉक व अचूक दर /admin → Custom PC Builder मधून अपडेट करा."
+  },
+  "presets": [
+    {
+      "id": "office",
+      "name": {
+        "en": "Office & Accounting",
+        "mr": "ऑफिस व अकाउंटिंग"
+      },
+      "desc": {
+        "en": "Fast boot, Tally & browsing",
+        "mr": "जलद बूट, टॅली व ऑफिस"
+      },
+      "picks": {
+        "cpu": "cpu-i3-12100",
+        "motherboard": "mb-h610m-d4",
+        "ram": "ram-16-d4",
+        "storage": "ssd-500-nvme",
+        "gpu": "gpu-none",
+        "psu": "psu-450",
+        "cabinet": "cab-office"
+      }
+    },
+    {
+      "id": "gaming",
+      "name": {
+        "en": "1080p Gaming Rig",
+        "mr": "गेमिंग पीसी (1080p)"
+      },
+      "desc": {
+        "en": "Smooth esports & AAA titles",
+        "mr": "ईस्पोर्ट्स व आधुनिक गेम्स"
+      },
+      "picks": {
+        "cpu": "cpu-r5-5600",
+        "motherboard": "mb-b550m-d4",
+        "ram": "ram-16-d4",
+        "storage": "ssd-1tb-nvme",
+        "gpu": "gpu-rtx4060",
+        "psu": "psu-550",
+        "cabinet": "cab-airflow"
+      }
+    },
+    {
+      "id": "creator",
+      "name": {
+        "en": "Creator / DDR5 Pro",
+        "mr": "एडिटिंग / DDR5 प्रो"
+      },
+      "desc": {
+        "en": "Video editing, CAD & AI workflows",
+        "mr": "व्हिडिओ एडिटिंग व CAD"
+      },
+      "picks": {
+        "cpu": "cpu-i5-14500",
+        "motherboard": "mb-b760m-d5",
+        "ram": "ram-32-d5",
+        "storage": "ssd-1tb-gen4",
+        "gpu": "gpu-rtx4060ti",
+        "psu": "psu-650",
+        "cabinet": "cab-mesh-pro"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "key": "cpu",
+      "label": {
+        "en": "Processor (CPU)",
+        "mr": "प्रोसेसर (CPU)"
+      }
+    },
+    {
+      "key": "motherboard",
+      "label": {
+        "en": "Motherboard",
+        "mr": "मदरबोर्ड"
+      }
+    },
+    {
+      "key": "ram",
+      "label": {
+        "en": "Memory (RAM)",
+        "mr": "मेमरी (RAM)"
+      }
+    },
+    {
+      "key": "storage",
+      "label": {
+        "en": "Storage (SSD)",
+        "mr": "स्टोरेज (SSD)"
+      }
+    },
+    {
+      "key": "gpu",
+      "label": {
+        "en": "Graphics Card (GPU)",
+        "mr": "ग्राफिक्स कार्ड (GPU)"
+      }
+    },
+    {
+      "key": "psu",
+      "label": {
+        "en": "Power Supply (PSU)",
+        "mr": "पॉवर सप्लाय (PSU)"
+      }
+    },
+    {
+      "key": "cabinet",
+      "label": {
+        "en": "Cabinet / Case",
+        "mr": "कॅबिनेट / केस"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "cpu-i3-12100",
+      "category": "cpu",
+      "name": "Intel Core i3-12100 (4C/8T, Integrated UHD)",
+      "price": 9800,
+      "watt": 60,
+      "socket": "LGA1700",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "cpu-i5-12400f",
+      "category": "cpu",
+      "name": "Intel Core i5-12400F (6C/12T, Requires GPU)",
+      "price": 10500,
+      "watt": 65,
+      "socket": "LGA1700",
+      "ramType": "",
+      "hasIgpu": false
+    },
+    {
+      "id": "cpu-i5-14500",
+      "category": "cpu",
+      "name": "Intel Core i5-14500 (14C/20T, Integrated UHD)",
+      "price": 21500,
+      "watt": 105,
+      "socket": "LGA1700",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "cpu-r5-5600",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 5600 (6C/12T, Requires GPU)",
+      "price": 11200,
+      "watt": 65,
+      "socket": "AM4",
+      "ramType": "",
+      "hasIgpu": false
+    },
+    {
+      "id": "cpu-r5-5600g",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 5600G (6C/12T, Vega Graphics)",
+      "price": 11800,
+      "watt": 65,
+      "socket": "AM4",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "cpu-r5-7600",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 7600 (6C/12T, Integrated RDNA2)",
+      "price": 18500,
+      "watt": 88,
+      "socket": "AM5",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "mb-h610m-d4",
+      "category": "motherboard",
+      "name": "H610M DDR4 Motherboard (LGA1700)",
+      "price": 6200,
+      "watt": 35,
+      "socket": "LGA1700",
+      "ramType": "DDR4",
+      "hasIgpu": true
+    },
+    {
+      "id": "mb-b760m-d5",
+      "category": "motherboard",
+      "name": "B760M DDR5 Motherboard (LGA1700)",
+      "price": 12500,
+      "watt": 40,
+      "socket": "LGA1700",
+      "ramType": "DDR5",
+      "hasIgpu": true
+    },
+    {
+      "id": "mb-a520m-d4",
+      "category": "motherboard",
+      "name": "A520M DDR4 Motherboard (AM4)",
+      "price": 4600,
+      "watt": 35,
+      "socket": "AM4",
+      "ramType": "DDR4",
+      "hasIgpu": true
+    },
+    {
+      "id": "mb-b550m-d4",
+      "category": "motherboard",
+      "name": "B550M DDR4 Motherboard (AM4)",
+      "price": 8200,
+      "watt": 40,
+      "socket": "AM4",
+      "ramType": "DDR4",
+      "hasIgpu": true
+    },
+    {
+      "id": "mb-b650m-d5",
+      "category": "motherboard",
+      "name": "B650M DDR5 Motherboard (AM5)",
+      "price": 13200,
+      "watt": 40,
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "hasIgpu": true
+    },
+    {
+      "id": "ram-8-d4",
+      "category": "ram",
+      "name": "8GB DDR4 3200MHz (Single Stick)",
+      "price": 1800,
+      "watt": 5,
+      "socket": "",
+      "ramType": "DDR4",
+      "hasIgpu": true
+    },
+    {
+      "id": "ram-16-d4",
+      "category": "ram",
+      "name": "16GB (2x8GB) DDR4 3200MHz Dual Channel",
+      "price": 3400,
+      "watt": 8,
+      "socket": "",
+      "ramType": "DDR4",
+      "hasIgpu": true
+    },
+    {
+      "id": "ram-32-d4",
+      "category": "ram",
+      "name": "32GB (2x16GB) DDR4 3200MHz Dual Channel",
+      "price": 6200,
+      "watt": 10,
+      "socket": "",
+      "ramType": "DDR4",
+      "hasIgpu": true
+    },
+    {
+      "id": "ram-16-d5",
+      "category": "ram",
+      "name": "16GB DDR5 5200MHz",
+      "price": 4900,
+      "watt": 8,
+      "socket": "",
+      "ramType": "DDR5",
+      "hasIgpu": true
+    },
+    {
+      "id": "ram-32-d5",
+      "category": "ram",
+      "name": "32GB (2x16GB) DDR5 5600MHz Dual Channel",
+      "price": 9500,
+      "watt": 10,
+      "socket": "",
+      "ramType": "DDR5",
+      "hasIgpu": true
+    },
+    {
+      "id": "ssd-500-nvme",
+      "category": "storage",
+      "name": "500GB NVMe M.2 Gen3 SSD",
+      "price": 3100,
+      "watt": 5,
+      "socket": "",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "ssd-1tb-nvme",
+      "category": "storage",
+      "name": "1TB NVMe M.2 Gen3 SSD",
+      "price": 5200,
+      "watt": 6,
+      "socket": "",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "ssd-1tb-gen4",
+      "category": "storage",
+      "name": "1TB NVMe M.2 Gen4 High-Speed SSD",
+      "price": 6800,
+      "watt": 8,
+      "socket": "",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "ssd-2tb-gen4",
+      "category": "storage",
+      "name": "2TB NVMe M.2 Gen4 SSD",
+      "price": 12400,
+      "watt": 9,
+      "socket": "",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "gpu-none",
+      "category": "gpu",
+      "name": "Use CPU Integrated Graphics (No Dedicated GPU)",
+      "price": 0,
+      "watt": 0,
+      "socket": "",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "gpu-rx6600",
+      "category": "gpu",
+      "name": "AMD Radeon RX 6600 8GB",
+      "price": 19500,
+      "watt": 132,
+      "socket": "",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "gpu-rtx3050",
+      "category": "gpu",
+      "name": "NVIDIA RTX 3050 6GB",
+      "price": 17500,
+      "watt": 75,
+      "socket": "",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "gpu-rtx4060",
+      "category": "gpu",
+      "name": "NVIDIA RTX 4060 8GB",
+      "price": 27500,
+      "watt": 115,
+      "socket": "",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "gpu-rtx4060ti",
+      "category": "gpu",
+      "name": "NVIDIA RTX 4060 Ti 8GB",
+      "price": 37500,
+      "watt": 165,
+      "socket": "",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "psu-450",
+      "category": "psu",
+      "name": "450W 80+ Standard PSU",
+      "price": 2400,
+      "watt": 450,
+      "socket": "",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "psu-550",
+      "category": "psu",
+      "name": "550W 80+ Bronze PSU",
+      "price": 3600,
+      "watt": 550,
+      "socket": "",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "psu-650",
+      "category": "psu",
+      "name": "650W 80+ Bronze PSU",
+      "price": 4600,
+      "watt": 650,
+      "socket": "",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "psu-750",
+      "category": "psu",
+      "name": "750W 80+ Gold Modular PSU",
+      "price": 7500,
+      "watt": 750,
+      "socket": "",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "cab-office",
+      "category": "cabinet",
+      "name": "Compact Office Mid-Tower Cabinet",
+      "price": 2200,
+      "watt": 5,
+      "socket": "",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "cab-airflow",
+      "category": "cabinet",
+      "name": "ARGB Tempered Glass Airflow Mid-Tower",
+      "price": 3900,
+      "watt": 12,
+      "socket": "",
+      "ramType": "",
+      "hasIgpu": true
+    },
+    {
+      "id": "cab-mesh-pro",
+      "category": "cabinet",
+      "name": "Premium Mesh Creator Case (3+ Fans)",
+      "price": 5800,
+      "watt": 15,
+      "socket": "",
+      "ramType": "",
+      "hasIgpu": true
+    }
+  ]
+}

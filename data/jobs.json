@@ -1,0 +1,50 @@
+{
+  "notice": {
+    "en": "Demo tickets below show how tracking works. Replace or add real tickets inside /admin → Job Status Tracker (use initials only to protect customer privacy).",
+    "mr": "खालील नमुना तिकिटे आहेत. /admin → Job Status Tracker मधून खरी तिकिटे जोडा (ग्राहक गोपनीयतेसाठी फक्त आद्याक्षरे वापरा)."
+  },
+  "tickets": [
+    {
+      "jobId": "CCC-2026-101",
+      "phoneLast4": "6253",
+      "customerInitials": "A.C.",
+      "device": "Dell Inspiron 15 Laptop",
+      "service": "NVMe SSD Upgrade & RAM Expansion",
+      "stage": 5,
+      "updatedAt": "2026-12-17",
+      "eta": "Ready for pickup",
+      "note": {
+        "en": "Cloned OS, stress-tested boot & thermals. Ready at counter.",
+        "mr": "OS क्लोन व टेस्टिंग पूर्ण. काउंटरवर तयार आहे."
+      }
+    },
+    {
+      "jobId": "CCC-2026-102",
+      "phoneLast4": "5327",
+      "customerInitials": "R.P.",
+      "device": "HP LaserJet Pro Printer",
+      "service": "Paper-Jam Fix & Toner Refill",
+      "stage": 4,
+      "updatedAt": "2026-12-17",
+      "eta": "Expected today evening",
+      "note": {
+        "en": "Pickup roller replaced; completing test print pages.",
+        "mr": "पिकअप रोलर बदलला आहे; टेस्ट प्रिंट सुरू आहे."
+      }
+    },
+    {
+      "jobId": "CCC-2026-103",
+      "phoneLast4": "4108",
+      "customerInitials": "S.M.",
+      "device": "Custom Gaming Desktop",
+      "service": "No-Display Diagnostic",
+      "stage": 2,
+      "updatedAt": "2026-12-17",
+      "eta": "Update after PSU/GPU bench test",
+      "note": {
+        "en": "Power rail & RAM slot diagnostics in progress.",
+        "mr": "पॉवर व RAM स्लॉट तपासणी सुरू आहे."
+      }
+    }
+  ]
+}
