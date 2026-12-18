@@ -1,16 +1,19 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
 # Sveltia CMS Configuration — Computer Care Centre (Kolhapur)
-# IMPORTANT: Replace YOUR_GITHUB_USERNAME/YOUR_REPO_NAME below with your real public GitHub repo!
+# Confirm that aksom04/ccc-website matches your exact GitHub username and repository name.
+
 backend:
   name: github
-  owner/repo: github.com/aksom04/ccc-website
+  repo: aksom04/ccc-website
   branch: main
 
 # Uploaded images will be saved inside assets/uploads/ in your GitHub repo
 media_folder: "assets/uploads"
 public_folder: "/assets/uploads"
 
-# Clean editorial UI (optional)
-logo_url: ""
+# Optional custom CMS logo (replaces deprecated logo_url)
+# logo:
+#   src: /assets/uploads/logo.png
 
 collections:
   - name: "website_data"
