@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+# Replace the domain below with your live Cloudflare Pages or custom domain URL
+Sitemap: https://your-project.pages.dev/sitemap.xml

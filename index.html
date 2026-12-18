@@ -1,0 +1,1853 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Computer Care Centre Kolhapur | Laptop Repair, Custom PCs, Printers, CCTV &amp; AMC</title>
+  <meta name="description" content="Computer Care Centre at Sambhaji Nagar, Devakar Panand Road, Kolhapur. New &amp; refurbished laptops, custom gaming PC builds, repair, RAM/SSD upgrades, data recovery, printer &amp; toner refilling, CCTV, networking, antivirus &amp; AMC." />
+  <meta name="keywords" content="Computer Care Centre Kolhapur, laptop repair Kolhapur, computer repair Sambhaji Nagar Kolhapur, custom gaming PC Kolhapur, printer toner refill Kolhapur, CCTV installation Kolhapur, SSD upgrade Kolhapur, data recovery Kolhapur, AMC Kolhapur" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#07090f" />
+  <link rel="canonical" id="canonical-link" href="https://your-project.pages.dev/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" id="og-title" content="Computer Care Centre Kolhapur | Sales, Service, Custom PCs, CCTV &amp; AMC" />
+  <meta property="og:description" id="og-desc" content="Trusted IT &amp; hardware hub on Devakar Panand Road, Sambhaji Nagar, Kolhapur." />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:locale:alternate" content="mr_IN" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2307090f'/><path d='M25 50 L45 28 L76 28 L76 72 L45 72 Z' fill='none' stroke='%23facc15' stroke-width='7' stroke-linejoin='round'/><circle cx='54' cy='50' r='9' fill='%23facc15'/></svg>" />
+
+  <!-- Typography: Space Grotesk + Inter + JetBrains Mono + Noto Sans Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Static baseline JSON-LD for immediate crawler indexing (updated dynamically by JS from /data/settings.json) -->
+  <script type="application/ld+json" id="schema-jsonld">
+  {
+    "@context": "https://schema.org",
+    "@type": "ComputerStore",
+    "name": "Computer Care Centre",
+    "description": "Laptop & desktop sales and repair, custom gaming PC builds, RAM & SSD upgrades, data recovery, printer repair & toner refilling, CCTV installation, networking, antivirus & AMC in Kolhapur.",
+    "telephone": "+919730766253",
+    "priceRange": "₹₹",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Sambhaji Nagar, Devakar Panand Road",
+      "addressLocality": "Kolhapur",
+      "addressRegion": "Maharashtra",
+      "addressCountry": "IN"
+    },
+    "areaServed": ["Kolhapur", "Sambhaji Nagar", "Devakar Panand Road", "Samrat Nagar", "Pachgaon", "Salokhe Nagar"],
+    "sameAs": [
+      "https://www.instagram.com/compcc",
+      "https://www.facebook.com/comptercc"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #07090f;
+      --surface: #0e131f;
+      --surface-elevated: #141b2d;
+      --border: #242e47;
+      --primary: #facc15;
+      --primary-dark: #d97706;
+      --accent: #38bdf8;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --success: #22c55e;
+      --danger: #ef4444;
+      --radius: 16px;
+      --radius-sm: 10px;
+      --font-display: 'Space Grotesk', 'Noto Sans Devanagari', system-ui, sans-serif;
+      --font-body: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+      --maxw: 1200px;
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; color-scheme: dark; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .skip-link {
+      position: absolute; left: -9999px; top: 0; z-index: 9999;
+      background: var(--primary); color: #090b10; padding: 10px 16px; font-weight: 700;
+    }
+    .skip-link:focus { left: 10px; top: 10px; border-radius: 8px; }
+
+    #pcb-canvas {
+      position: fixed; inset: 0; width: 100%; height: 100%;
+      z-index: 0; pointer-events: none; opacity: 0.42;
+    }
+    .bg-glow {
+      position: fixed; inset: 0; z-index: 0; pointer-events: none;
+      background:
+        radial-gradient(600px circle at 12% 10%, color-mix(in srgb, var(--primary) 13%, transparent), transparent 60%),
+        radial-gradient(520px circle at 88% 22%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 65%),
+        radial-gradient(600px circle at 50% 95%, color-mix(in srgb, var(--primary-dark) 9%, transparent), transparent 65%);
+    }
+
+    .page-shell { position: relative; z-index: 1; }
+    .container { width: min(var(--maxw), calc(100% - 32px)); margin: 0 auto; }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    /* Local preview banner */
+    #local-mode-banner {
+      display: none;
+      background: rgba(245, 158, 11, 0.16);
+      border-bottom: 1px solid rgba(245, 158, 11, 0.45);
+      color: #fde68a;
+      font-size: 13px;
+      text-align: center;
+      padding: 8px 14px;
+    }
+
+    /* Announcement bar */
+    .announcement {
+      background: linear-gradient(90deg, color-mix(in srgb, var(--primary) 16%, var(--surface)), color-mix(in srgb, var(--accent) 12%, var(--surface)));
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+      padding: 8px 14px;
+    }
+    .announcement-inner {
+      width: min(var(--maxw), calc(100% - 24px)); margin: 0 auto;
+      display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; text-align: center;
+    }
+    .pill-badge {
+      background: var(--primary); color: #080b12; font-weight: 700;
+      font-size: 11px; letter-spacing: 0.06em; padding: 2px 8px; border-radius: 999px;
+      font-family: var(--font-mono);
+    }
+    .announcement a {
+      color: var(--primary); font-weight: 600; text-decoration: underline; text-underline-offset: 3px;
+    }
+
+    /* Header & Nav */
+    .site-header {
+      position: sticky; top: 0; z-index: 60;
+      backdrop-filter: blur(14px);
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      border-bottom: 1px solid color-mix(in srgb, var(--border) 75%, transparent);
+    }
+    .nav-bar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 14px; padding: 12px 0;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 11px; min-width: 0;
+    }
+    .brand-mark {
+      width: 42px; height: 42px; flex: 0 0 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, color-mix(in srgb, var(--primary) 24%, var(--surface)), var(--surface));
+      border: 1px solid color-mix(in srgb, var(--primary) 55%, var(--border));
+      display: grid; place-items: center; overflow: hidden;
+      box-shadow: 0 0 22px color-mix(in srgb, var(--primary) 22%, transparent);
+    }
+    .brand-mark img { width: 100%; height: 100%; object-fit: cover; }
+    .brand-text { display: flex; flex-direction: column; min-width: 0; }
+    .brand-name {
+      font-family: var(--font-display); font-weight: 700; font-size: 17px;
+      line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .brand-sub {
+      font-size: 11px; color: var(--muted); font-family: var(--font-mono);
+      display: flex; align-items: center; gap: 7px; margin-top: 2px;
+    }
+    .status-dot {
+      width: 8px; height: 8px; border-radius: 50%; display: inline-block;
+      background: var(--success); box-shadow: 0 0 10px var(--success);
+    }
+    .status-dot.closed { background: var(--danger); box-shadow: 0 0 10px var(--danger); }
+
+    .nav-links {
+      display: flex; align-items: center; gap: 18px;
+      font-size: 14px; font-weight: 500; color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--primary); }
+
+    .nav-actions { display: flex; align-items: center; gap: 8px; }
+    .lang-btn {
+      background: var(--surface-elevated); border: 1px solid var(--border);
+      color: var(--text); border-radius: 999px; padding: 6px 11px;
+      font-size: 12px; font-weight: 600; cursor: pointer; font-family: var(--font-mono);
+      transition: border-color .2s, color .2s;
+    }
+    .lang-btn:hover { border-color: var(--primary); color: var(--primary); }
+
+    .icon-btn {
+      background: var(--surface-elevated); border: 1px solid var(--border); color: var(--text);
+      border-radius: 10px; width: 36px; height: 36px; display: grid; place-items: center;
+      cursor: pointer; font-size: 15px; transition: border-color .2s, transform .2s;
+    }
+    .icon-btn:hover { border-color: var(--primary); transform: translateY(-1px); }
+    .mobile-toggle { display: none; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      font-family: var(--font-body); font-weight: 600; font-size: 14px;
+      padding: 11px 18px; border-radius: 11px; border: 1px solid transparent;
+      cursor: pointer; transition: transform .18s, box-shadow .18s, background .18s, border-color .18s;
+      white-space: nowrap;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #080a0f;
+      box-shadow: 0 8px 26px color-mix(in srgb, var(--primary) 26%, transparent);
+    }
+    .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 12px 30px color-mix(in srgb, var(--primary) 38%, transparent); }
+    .btn-secondary {
+      background: var(--surface-elevated); border-color: var(--border); color: var(--text);
+    }
+    .btn-secondary:hover { border-color: var(--primary); color: var(--primary); }
+    .btn-whatsapp {
+      background: #16a34a; color: #fff;
+      box-shadow: 0 8px 24px rgba(22, 163, 74, 0.28);
+    }
+    .btn-whatsapp:hover { background: #15803d; transform: translateY(-1px); }
+    .btn-sm { padding: 8px 13px; font-size: 13px; border-radius: 9px; }
+
+    /* Sections */
+    section { padding: 72px 0; }
+    .section-head { max-width: 720px; margin-bottom: 34px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: var(--font-mono); font-size: 12px; font-weight: 600;
+      letter-spacing: 0.1em; color: var(--primary); text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .eyebrow::before {
+      content: ""; width: 22px; height: 2px; background: var(--primary); display: inline-block;
+    }
+    h1, h2, h3, h4 { font-family: var(--font-display); margin: 0; line-height: 1.15; letter-spacing: -0.02em; }
+    h2 { font-size: clamp(28px, 4vw, 40px); }
+    .section-sub { color: var(--muted); font-size: 16px; margin-top: 12px; }
+
+    /* Glass Cards */
+    .card {
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      backdrop-filter: blur(10px);
+      transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease;
+    }
+    .card:hover {
+      border-color: color-mix(in srgb, var(--primary) 55%, var(--border));
+      box-shadow: var(--shadow);
+    }
+
+    /* Hero */
+    .hero { padding: 62px 0 54px; }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 36px; align-items: center;
+    }
+    .hero h1 { font-size: clamp(36px, 5.4vw, 60px); line-height: 1.07; margin-top: 6px; }
+    .gradient-text {
+      background: linear-gradient(110deg, var(--primary), #fef08a 48%, var(--accent));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero-sub { color: var(--muted); font-size: 17px; margin: 18px 0 26px; max-width: 600px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .trust-row {
+      display: flex; flex-wrap: wrap; gap: 16px; margin-top: 26px;
+      font-size: 13px; color: var(--muted);
+    }
+    .trust-item { display: inline-flex; align-items: center; gap: 6px; }
+    .trust-item svg { color: var(--primary); flex-shrink: 0; }
+
+    .hero-panel {
+      position: relative;
+      padding: 28px;
+      background: linear-gradient(160deg, color-mix(in srgb, var(--surface-elevated) 92%, transparent), color-mix(in srgb, var(--surface) 95%, transparent));
+      border: 1px solid color-mix(in srgb, var(--primary) 35%, var(--border));
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .hero-panel::after {
+      content: ""; position: absolute; inset: -40% auto auto -30%; width: 220px; height: 220px;
+      background: radial-gradient(circle, color-mix(in srgb, var(--primary) 22%, transparent), transparent 70%);
+      pointer-events: none;
+    }
+    .terminal-head {
+      display: flex; align-items: center; justify-content: space-between;
+      font-family: var(--font-mono); font-size: 12px; color: var(--muted);
+      padding-bottom: 12px; margin-bottom: 16px; border-bottom: 1px solid var(--border);
+    }
+    .dots { display: flex; gap: 6px; }
+    .dots span { width: 9px; height: 9px; border-radius: 50%; background: var(--border); }
+    .dots span:nth-child(1) { background: #ef4444; }
+    .dots span:nth-child(2) { background: #facc15; }
+    .dots span:nth-child(3) { background: #22c55e; }
+
+    .hero-custom-img {
+      width: 100%; border-radius: 14px; margin-bottom: 16px;
+      border: 1px solid var(--border); max-height: 210px; object-fit: cover;
+    }
+    .stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .stat-box {
+      background: color-mix(in srgb, var(--bg) 65%, transparent);
+      border: 1px solid var(--border); border-radius: 12px; padding: 14px;
+    }
+    .stat-val { font-family: var(--font-display); font-size: 22px; font-weight: 700; color: var(--primary); }
+    .stat-lbl { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .hero-quick-contact {
+      margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--border);
+      display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: var(--muted);
+    }
+    .hero-quick-contact strong { color: var(--text); font-family: var(--font-mono); }
+
+    /* Filter Pills */
+    .filter-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .chip {
+      background: var(--surface); border: 1px solid var(--border); color: var(--muted);
+      padding: 8px 15px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      cursor: pointer; transition: all .18s;
+    }
+    .chip:hover { border-color: var(--primary); color: var(--text); }
+    .chip.active {
+      background: var(--primary); color: #090b10; border-color: var(--primary);
+    }
+
+    /* Services Grid */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .service-card { display: flex; flex-direction: column; gap: 12px; cursor: pointer; position: relative; }
+    .service-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .service-icon {
+      width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center;
+      background: color-mix(in srgb, var(--primary) 13%, var(--surface-elevated));
+      border: 1px solid color-mix(in srgb, var(--primary) 35%, var(--border));
+      color: var(--primary);
+    }
+    .service-tag {
+      font-family: var(--font-mono); font-size: 11px; color: var(--accent);
+      background: color-mix(in srgb, var(--accent) 12%, transparent);
+      border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+      padding: 3px 9px; border-radius: 999px;
+    }
+    .service-card h3 { font-size: 18px; }
+    .service-card p { margin: 0; color: var(--muted); font-size: 14px; flex: 1; }
+    .service-foot {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-top: 12px; border-top: 1px solid var(--border); font-size: 13px;
+    }
+    .price-pill { font-family: var(--font-mono); color: var(--primary); font-weight: 600; }
+
+    /* PC Builder */
+    .builder-layout { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 22px; align-items: start; }
+    .preset-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+    .preset-btn {
+      flex: 1; min-width: 170px; text-align: left;
+      background: var(--surface); border: 1px solid var(--border); color: var(--text);
+      padding: 12px 14px; border-radius: 12px; cursor: pointer; transition: all .18s;
+    }
+    .preset-btn:hover, .preset-btn.active {
+      border-color: var(--primary);
+      background: color-mix(in srgb, var(--primary) 10%, var(--surface-elevated));
+    }
+    .preset-btn strong { display: block; font-size: 14px; font-family: var(--font-display); }
+    .preset-btn span { font-size: 12px; color: var(--muted); }
+    .part-row {
+      display: grid; grid-template-columns: 150px 1fr; gap: 12px; align-items: center;
+      padding: 12px 0; border-bottom: 1px solid var(--border);
+    }
+    .part-row:last-child { border-bottom: 0; }
+    .part-row label { font-size: 13px; font-weight: 600; color: var(--muted); }
+    select, input, textarea {
+      width: 100%; background: var(--bg); color: var(--text);
+      border: 1px solid var(--border); border-radius: 10px;
+      padding: 10px 12px; font-family: inherit; font-size: 14px;
+      transition: border-color .18s;
+    }
+    select:focus, input:focus, textarea:focus { outline: none; border-color: var(--primary); }
+
+    .summary-sticky { position: sticky; top: 82px; }
+    .compat-box {
+      padding: 11px 13px; border-radius: 11px; font-size: 13px; margin: 14px 0;
+      border: 1px solid;
+    }
+    .compat-ok {
+      background: rgba(34, 197, 94, 0.1); border-color: rgba(34, 197, 94, 0.45); color: #86efac;
+    }
+    .compat-warn {
+      background: rgba(239, 68, 68, 0.12); border-color: rgba(239, 68, 68, 0.5); color: #fca5a5;
+    }
+    .watt-bar {
+      height: 8px; border-radius: 999px; background: var(--bg); border: 1px solid var(--border);
+      overflow: hidden; margin: 8px 0 6px;
+    }
+    .watt-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--primary)); transition: width .3s; }
+    .total-price {
+      font-family: var(--font-display); font-size: 32px; font-weight: 700; color: var(--primary);
+      margin: 6px 0 2px;
+    }
+    .toggle-inline {
+      display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted);
+      margin: 12px 0; cursor: pointer;
+    }
+    .toggle-inline input { width: auto; accent-color: var(--primary); }
+
+    /* Wizard / Booking */
+    .wizard-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 22px; align-items: start; }
+    .field-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .field label { display: block; font-size: 12px; color: var(--muted); font-weight: 600; margin-bottom: 5px; }
+    .diag-box {
+      background: color-mix(in srgb, var(--accent) 8%, var(--bg));
+      border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--border));
+      border-radius: 12px; padding: 14px; font-size: 13.5px; margin-top: 14px;
+    }
+    .job-slip {
+      border: 1px dashed var(--primary);
+      background: color-mix(in srgb, var(--bg) 82%, var(--surface));
+      border-radius: 14px; padding: 20px; font-family: var(--font-mono); font-size: 13px;
+    }
+    .job-slip h4 { color: var(--primary); font-family: var(--font-display); margin-bottom: 10px; }
+    .slip-row { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--border); }
+    .slip-row:last-child { border-bottom: 0; }
+
+    /* Job Tracker */
+    .tracker-form { display: flex; gap: 10px; flex-wrap: wrap; max-width: 640px; }
+    .tracker-form input { flex: 1; min-width: 220px; font-family: var(--font-mono); }
+    .stage-track {
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 22px 0 16px;
+    }
+    .stage-step {
+      text-align: center; padding: 12px 8px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--bg); font-size: 12px; color: var(--muted);
+    }
+    .stage-step.done {
+      border-color: var(--success); background: rgba(34, 197, 94, 0.12); color: #bbf7d0;
+    }
+    .stage-step.current {
+      border-color: var(--primary); background: color-mix(in srgb, var(--primary) 16%, var(--surface));
+      color: var(--primary); font-weight: 700;
+    }
+    .stage-num {
+      font-family: var(--font-mono); font-size: 16px; font-weight: 700; display: block; margin-bottom: 4px;
+    }
+
+    /* AMC */
+    .amc-card.highlight {
+      border-color: var(--primary);
+      background: linear-gradient(175deg, color-mix(in srgb, var(--primary) 11%, var(--surface-elevated)), var(--surface));
+      transform: translateY(-4px);
+    }
+    .amc-price { font-family: var(--font-display); font-size: 26px; font-weight: 700; color: var(--primary); margin: 12px 0 4px; }
+    .check-list { list-style: none; padding: 0; margin: 16px 0 22px; display: flex; flex-direction: column; gap: 9px; font-size: 14px; color: var(--muted); }
+    .check-list li { display: flex; gap: 8px; align-items: flex-start; }
+    .check-list li::before { content: "✓"; color: var(--primary); font-weight: 700; }
+
+    /* Downloads */
+    .dl-toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+    .dl-search { max-width: 300px; }
+    .dl-card { display: flex; flex-direction: column; gap: 8px; }
+    .dl-vendor { font-family: var(--font-mono); font-size: 11px; color: var(--primary); text-transform: uppercase; letter-spacing: 0.08em; }
+    .dl-card p { margin: 0; font-size: 13.5px; color: var(--muted); flex: 1; }
+
+    /* FAQ */
+    .faq-list { display: flex; flex-direction: column; gap: 10px; max-width: 880px; }
+    .faq-item {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 13px; overflow: hidden;
+    }
+    .faq-q {
+      width: 100%; background: none; border: 0; color: var(--text); text-align: left;
+      padding: 16px 18px; font-family: var(--font-display); font-size: 16px; font-weight: 600;
+      display: flex; justify-content: space-between; align-items: center; gap: 14px; cursor: pointer;
+    }
+    .faq-q span.plus { color: var(--primary); font-family: var(--font-mono); font-size: 18px; transition: transform .2s; }
+    .faq-item.open .faq-q span.plus { transform: rotate(45deg); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height .28s ease; }
+    .faq-a-inner { padding: 0 18px 16px; color: var(--muted); font-size: 14.5px; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      background: color-mix(in srgb, var(--surface) 75%, var(--bg));
+      padding: 46px 0 28px;
+      margin-top: 40px;
+    }
+    .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; }
+    .foot-links { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: var(--muted); }
+    .foot-links a:hover { color: var(--primary); }
+    .foot-bottom {
+      margin-top: 30px; padding-top: 18px; border-top: 1px solid var(--border);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+      font-size: 12.5px; color: var(--muted);
+    }
+
+    /* Floating WhatsApp + Quick Palette Modal */
+    .wa-fab {
+      position: fixed; right: 18px; bottom: 18px; z-index: 70;
+      width: 54px; height: 54px; border-radius: 50%;
+      background: #16a34a; color: #fff; border: 2px solid #86efac;
+      display: grid; place-items: center; font-size: 24px;
+      box-shadow: 0 10px 28px rgba(22, 163, 74, 0.45);
+      transition: transform .2s;
+    }
+    .wa-fab:hover { transform: scale(1.06); }
+
+    .modal-backdrop {
+      display: none; position: fixed; inset: 0; z-index: 120;
+      background: rgba(2, 6, 18, 0.78); backdrop-filter: blur(8px);
+      align-items: center; justify-content: center; padding: 18px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      width: min(500px, 100%); background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 24px; box-shadow: var(--shadow);
+    }
+    .palette-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 16px 0; }
+    .palette-btn {
+      padding: 12px 10px; border-radius: 12px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--text); cursor: pointer; font-size: 12.5px; font-weight: 600;
+      display: flex; flex-direction: column; align-items: center; gap: 6px;
+    }
+    .palette-btn:hover { border-color: var(--primary); }
+    .swatch { width: 28px; height: 28px; border-radius: 50%; border: 2px solid #fff3; }
+
+    .toast {
+      position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(20px);
+      background: var(--surface-elevated); border: 1px solid var(--primary); color: var(--text);
+      padding: 10px 16px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      opacity: 0; pointer-events: none; transition: all .22s; z-index: 140;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 980px) {
+      .hero-grid, .builder-layout, .wizard-grid, .foot-grid { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: repeat(2, 1fr); }
+      .summary-sticky { position: static; }
+      .nav-links { display: none; }
+      .nav-links.open {
+        display: flex; flex-direction: column; align-items: flex-start;
+        position: absolute; left: 0; right: 0; top: 100%;
+        background: var(--surface); border-bottom: 1px solid var(--border);
+        padding: 16px 20px; gap: 12px;
+      }
+      .mobile-toggle { display: grid; }
+      .stage-track { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      section { padding: 54px 0; }
+      .grid-3, .grid-2, .field-grid, .part-row { grid-template-columns: 1fr; }
+      .stat-grid { grid-template-columns: repeat(2, 1fr); }
+      .palette-grid { grid-template-columns: 1fr; }
+      .nav-cta-desktop { display: none; }
+    }
+    @media print {
+      #pcb-canvas, .bg-glow, .site-header, .announcement, .wa-fab, footer, .no-print { display: none !important; }
+      body { background: #fff; color: #000; }
+      .job-slip { border: 2px solid #000; color: #000; background: #fff; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <canvas id="pcb-canvas" aria-hidden="true"></canvas>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <div id="local-mode-banner">
+      Previewing built-in fallback data (opened via <code>file://</code>). Deploy to Cloudflare Pages or run a local server to load live edits from <code>/data/*.json</code>.
+    </div>
+
+    <div class="announcement" id="announcement-bar" hidden>
+      <div class="announcement-inner">
+        <span class="pill-badge" id="ann-badge">OFFER</span>
+        <span id="ann-text"></span>
+        <a id="ann-link" href="#booking"></a>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a href="#top" class="brand" aria-label="Computer Care Centre Home">
+          <div class="brand-mark" id="brand-mark">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--primary)">
+              <rect x="6" y="6" width="12" height="12" rx="2"/>
+              <rect x="9" y="9" width="6" height="6"/>
+              <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name" id="header-brand">Computer Care Centre</span>
+            <span class="brand-sub"><span class="status-dot" id="ist-dot"></span><span id="ist-status">Checking IST hours...</span></span>
+          </div>
+        </a>
+
+        <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+          <a href="#services" data-ui="nav_services">Services</a>
+          <a href="#pc-builder" data-ui="nav_builder">PC Builder</a>
+          <a href="#booking" data-ui="nav_booking">Repair Wizard</a>
+          <a href="#tracker" data-ui="nav_tracker">Job Tracker</a>
+          <a href="#amc" data-ui="nav_amc">AMC</a>
+          <a href="#downloads" data-ui="nav_downloads">Drivers</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button type="button" class="lang-btn" id="lang-toggle" aria-label="Switch language">मराठी</button>
+          <button type="button" class="icon-btn" id="open-admin-modal" title="Site Admin / Theme Preview (Ctrl+Shift+E)" aria-label="Admin & Theme Preview">⚙</button>
+          <a class="btn btn-primary btn-sm nav-cta-desktop" id="header-call-btn" href="tel:+919730766253">Call Now</a>
+          <button type="button" class="icon-btn mobile-toggle" id="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- HERO -->
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div>
+            <div class="eyebrow" id="hero-eyebrow"></div>
+            <h1>
+              <span id="hero-top"></span><br />
+              <span class="gradient-text" id="hero-accent"></span>
+            </h1>
+            <p class="hero-sub" id="hero-sub"></p>
+            <div class="cta-row">
+              <a href="#booking" class="btn btn-primary" id="hero-cta-1"></a>
+              <a href="#pc-builder" class="btn btn-secondary" id="hero-cta-2"></a>
+              <a href="#" target="_blank" rel="noopener" class="btn btn-whatsapp" id="hero-wa"></a>
+            </div>
+            <div class="trust-row" id="hero-trust"></div>
+          </div>
+
+          <aside class="hero-panel">
+            <div class="terminal-head">
+              <div class="dots"><span></span><span></span><span></span></div>
+              <span>SYS://CCC-KOLHAPUR.LIVE</span>
+            </div>
+            <img id="hero-custom-img" class="hero-custom-img" alt="Computer Care Centre Kolhapur" hidden />
+            <div class="stat-grid" id="hero-stats"></div>
+            <div class="hero-quick-contact">
+              <div><span data-ui="lbl_address">Address</span>: <strong id="hero-addr"></strong></div>
+              <div><span data-ui="lbl_phones">Phones</span>: <strong id="hero-phones"></strong></div>
+              <div><span data-ui="lbl_hours">Hours</span>: <strong id="hero-hours"></strong></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section id="services">
+        <div class="container">
+          <div class="section-head">
+            <div class="eyebrow" id="svc-eyebrow"></div>
+            <h2 id="svc-title"></h2>
+            <p class="section-sub" id="svc-sub"></p>
+          </div>
+          <div class="filter-row" id="svc-filters"></div>
+          <div class="grid-3" id="services-grid"></div>
+        </div>
+      </section>
+
+      <!-- CUSTOM PC BUILDER -->
+      <section id="pc-builder">
+        <div class="container">
+          <div class="section-head">
+            <div class="eyebrow" data-ui="builder_eyebrow">INTERACTIVE CONFIGURATOR</div>
+            <h2 data-ui="builder_title">Custom PC Builder &amp; Wattage Check</h2>
+            <p class="section-sub" id="builder-note"></p>
+          </div>
+          <div class="preset-row" id="builder-presets"></div>
+          <div class="builder-layout">
+            <div class="card" id="builder-controls"></div>
+            <div class="card summary-sticky">
+              <div class="eyebrow" data-ui="builder_summary">BUILD SUMMARY</div>
+              <div id="compat-alert" class="compat-box compat-ok"></div>
+              <div>
+                <div style="display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);">
+                  <span data-ui="builder_watt_lbl">Estimated Load / PSU</span>
+                  <strong id="watt-text" style="color:var(--text);font-family:var(--font-mono);"></strong>
+                </div>
+                <div class="watt-bar"><div class="watt-fill" id="watt-fill" style="width:45%"></div></div>
+              </div>
+              <label class="toggle-inline">
+                <input type="checkbox" id="gst-toggle" />
+                <span id="gst-label">Include 18% GST estimate</span>
+              </label>
+              <div class="total-price" id="builder-total">₹0</div>
+              <div style="font-size:12px;color:var(--muted);margin-bottom:14px;" id="builder-tax-note"></div>
+              <div style="display:flex;flex-direction:column;gap:8px;">
+                <a id="builder-wa-btn" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp" data-ui="builder_wa">Send Build on WhatsApp</a>
+                <button type="button" id="builder-copy-btn" class="btn btn-secondary" data-ui="builder_copy">Copy Build Spec</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SMART TROUBLESHOOTER & BOOKING WIZARD -->
+      <section id="booking">
+        <div class="container">
+          <div class="section-head">
+            <div class="eyebrow" data-ui="wiz_eyebrow">SMART DIAGNOSTICS</div>
+            <h2 data-ui="wiz_title">Troubleshooter &amp; Repair Booking Slip</h2>
+            <p class="section-sub" data-ui="wiz_sub">Select your device and symptom for quick safe checks, then generate a printable Job Request Slip or send directly on WhatsApp.</p>
+          </div>
+          <div class="wizard-grid">
+            <div class="card">
+              <div class="field-grid">
+                <div class="field">
+                  <label for="wiz-device" data-ui="wiz_device">Device Type</label>
+                  <select id="wiz-device">
+                    <option value="Laptop">Laptop</option>
+                    <option value="Desktop / Custom PC">Desktop / Custom PC</option>
+                    <option value="Printer">Printer / Scanner</option>
+                    <option value="CCTV / DVR">CCTV / DVR System</option>
+                    <option value="Network / Wi-Fi">Network / Wi-Fi</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="wiz-issue" data-ui="wiz_issue">Primary Issue</label>
+                  <select id="wiz-issue">
+                    <option value="slow">Slow Performance / Hanging</option>
+                    <option value="nopower">Not Turning On / No Power</option>
+                    <option value="nodisplay">Turns On, No Display</option>
+                    <option value="heat">Overheating / Fan Noise</option>
+                    <option value="storage">Data Recovery / Drive Issue</option>
+                    <option value="printer">Paper Jam / Print Quality / Toner</option>
+                    <option value="upgrade">RAM / SSD Upgrade Request</option>
+                    <option value="virus">Popups / Malware / Security</option>
+                    <option value="other">Other / Site Inspection</option>
+                  </select>
+                </div>
+              </div>
+              <div class="diag-box" id="diag-advice"></div>
+              <div class="field-grid" style="margin-top:14px;">
+                <div class="field">
+                  <label for="wiz-name" data-ui="wiz_name">Your Name</label>
+                  <input id="wiz-name" type="text" placeholder="e.g. Rohan Patil" />
+                </div>
+                <div class="field">
+                  <label for="wiz-phone" data-ui="wiz_phone">Mobile Number</label>
+                  <input id="wiz-phone" type="tel" placeholder="10-digit number" />
+                </div>
+              </div>
+              <div class="field" style="margin-top:12px;">
+                <label for="wiz-brand" data-ui="wiz_brand">Brand / Model &amp; Notes</label>
+                <textarea id="wiz-brand" rows="3" placeholder="e.g. HP Pavilion 15, needs SSD upgrade without losing Tally data"></textarea>
+              </div>
+              <div class="cta-row" style="margin-top:16px;">
+                <button type="button" class="btn btn-primary" id="wiz-generate-btn" data-ui="wiz_gen">Generate Job Slip</button>
+                <a href="#" target="_blank" rel="noopener" class="btn btn-whatsapp" id="wiz-wa-btn" data-ui="wiz_wa">Send via WhatsApp</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="job-slip" id="job-slip">
+                <h4 data-ui="slip_title">SERVICE REQUEST SLIP (PREVIEW)</h4>
+                <div class="slip-row"><span data-ui="slip_ref">Request ID</span><strong id="slip-id">CCC-REQ-001</strong></div>
+                <div class="slip-row"><span data-ui="slip_date">Date (IST)</span><strong id="slip-date">—</strong></div>
+                <div class="slip-row"><span data-ui="slip_cust">Customer</span><strong id="slip-name">—</strong></div>
+                <div class="slip-row"><span data-ui="slip_phone">Phone</span><strong id="slip-phone">—</strong></div>
+                <div class="slip-row"><span data-ui="slip_dev">Device</span><strong id="slip-device">Laptop</strong></div>
+                <div class="slip-row"><span data-ui="slip_sym">Symptom</span><strong id="slip-issue">Slow Performance</strong></div>
+                <div style="margin-top:10px;color:var(--muted);font-size:12px;" id="slip-notes"></div>
+              </div>
+              <div class="cta-row no-print" style="margin-top:14px;">
+                <button type="button" class="btn btn-secondary btn-sm" onclick="window.print()" data-ui="slip_print">Print Slip</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="slip-copy-btn" data-ui="slip_copy">Copy Slip Text</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LIVE JOB STATUS TRACKER -->
+      <section id="tracker">
+        <div class="container">
+          <div class="section-head">
+            <div class="eyebrow" data-ui="trk_eyebrow">LIVE STATUS</div>
+            <h2 data-ui="trk_title">Track Your Repair Job</h2>
+            <p class="section-sub" id="tracker-notice"></p>
+          </div>
+          <div class="card">
+            <form class="tracker-form" id="tracker-form">
+              <input id="tracker-input" type="text" placeholder="Enter Job ID (e.g. CCC-2026-101) or last 4 digits" required />
+              <button type="submit" class="btn btn-primary" data-ui="trk_btn">Check Status</button>
+            </form>
+            <div style="margin-top:12px;font-size:12.5px;color:var(--muted);" id="tracker-demo-chips"></div>
+            <div id="tracker-result" style="margin-top:18px;"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AMC PLANS -->
+      <section id="amc">
+        <div class="container">
+          <div class="section-head">
+            <div class="eyebrow" id="amc-eyebrow"></div>
+            <h2 id="amc-title"></h2>
+            <p class="section-sub" id="amc-sub"></p>
+          </div>
+          <div class="grid-3" id="amc-grid"></div>
+        </div>
+      </section>
+
+      <!-- OFFICIAL DOWNLOADS HUB -->
+      <section id="downloads">
+        <div class="container">
+          <div class="section-head">
+            <div class="eyebrow" data-ui="dl_eyebrow">CLEAN &amp; VERIFIED</div>
+            <h2 data-ui="dl_title">Official Drivers &amp; Utilities Hub</h2>
+            <p class="section-sub" id="dl-disclaimer"></p>
+          </div>
+          <div class="dl-toolbar">
+            <div class="filter-row" id="dl-filters" style="margin:0;"></div>
+            <input type="search" id="dl-search" class="dl-search" placeholder="Search vendor or tool..." />
+          </div>
+          <div class="grid-3" id="dl-grid"></div>
+        </div>
+      </section>
+
+      <!-- ABOUT & TESTIMONIALS -->
+      <section id="about">
+        <div class="container">
+          <div class="grid-2" style="align-items:start;">
+            <div class="card">
+              <div class="eyebrow" id="about-eyebrow"></div>
+              <h2 id="about-title" style="font-size:clamp(24px,3.2vw,34px);"></h2>
+              <p id="about-body" style="color:var(--muted);margin:14px 0;"></p>
+              <ul class="check-list" id="about-highlights"></ul>
+              <div class="cta-row">
+                <a id="maps-btn" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm" data-ui="btn_maps">Open Google Maps</a>
+                <a id="review-btn" href="#" target="_blank" rel="noopener" class="btn btn-secondary btn-sm" hidden data-ui="btn_review">Leave a Google Review</a>
+              </div>
+            </div>
+
+            <div>
+              <div class="eyebrow" id="test-eyebrow"></div>
+              <h3 id="test-title" style="font-size:24px;margin-bottom:8px;"></h3>
+              <p id="test-note" style="font-size:13px;color:var(--muted);margin:0 0 14px;"></p>
+              <div style="display:flex;flex-direction:column;gap:12px;" id="test-grid"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq">
+        <div class="container">
+          <div class="section-head">
+            <div class="eyebrow" id="faq-eyebrow"></div>
+            <h2 id="faq-title"></h2>
+          </div>
+          <div class="faq-list" id="faq-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="foot-grid">
+          <div>
+            <h3 id="foot-brand" style="font-size:20px;margin-bottom:8px;">Computer Care Centre</h3>
+            <p id="foot-tagline" style="color:var(--muted);font-size:14px;margin:0 0 12px;"></p>
+            <p id="foot-addr" style="color:var(--muted);font-size:13.5px;margin:0 0 8px;"></p>
+            <p id="foot-hours" style="color:var(--muted);font-size:13px;margin:0;font-family:var(--font-mono);"></p>
+          </div>
+          <div>
+            <strong style="font-family:var(--font-display);" data-ui="foot_nav">Quick Links</strong>
+            <ul class="foot-links">
+              <li><a href="#services" data-ui="nav_services">Services</a></li>
+              <li><a href="#pc-builder" data-ui="nav_builder">PC Builder</a></li>
+              <li><a href="#booking" data-ui="nav_booking">Repair Wizard</a></li>
+              <li><a href="#tracker" data-ui="nav_tracker">Job Tracker</a></li>
+              <li><a href="#downloads" data-ui="nav_downloads">Drivers</a></li>
+              <li><a href="/admin/" style="color:var(--primary);">CMS Admin (/admin)</a></li>
+            </ul>
+          </div>
+          <div>
+            <strong style="font-family:var(--font-display);" data-ui="foot_contact">Connect</strong>
+            <ul class="foot-links" id="foot-contact-list"></ul>
+          </div>
+        </div>
+        <div class="foot-bottom">
+          <span id="foot-copy"></span>
+          <span id="foot-disclaimer"></span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <a class="wa-fab" id="wa-fab" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="WhatsApp">💬</a>
+
+  <!-- Admin & Theme Preview Modal -->
+  <div class="modal-backdrop" id="admin-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+        <h3 id="modal-title" style="font-size:20px;">CMS Admin &amp; Theme Preview</h3>
+        <button type="button" class="icon-btn" id="close-admin-modal" aria-label="Close">✕</button>
+      </div>
+      <p style="font-size:13.5px;color:var(--muted);margin:10px 0 14px;">
+        Edit all English &amp; Marathi content, prices, parts, drivers, job tickets, SEO metadata, and permanent brand colors visually via <strong>Sveltia CMS</strong>. Saves commit directly to GitHub and auto-deploy on Cloudflare Pages.
+      </p>
+      <a href="/admin/" class="btn btn-primary" style="width:100%;">Open Live CMS Editor (/admin/)</a>
+      <hr style="border:0;border-top:1px solid var(--border);margin:18px 0;" />
+      <div style="font-size:12.5px;font-weight:600;color:var(--muted);">Quick Local Palette Preview (temporary — set permanently in /admin):</div>
+      <div class="palette-grid">
+        <button type="button" class="palette-btn" data-palette="cyber-gold">
+          <span class="swatch" style="background:linear-gradient(135deg,#facc15,#07090f);"></span>
+          Cyber Gold
+        </button>
+        <button type="button" class="palette-btn" data-palette="navy-gold">
+          <span class="swatch" style="background:linear-gradient(135deg,#eab308,#0a192f);"></span>
+          Navy &amp; Gold
+        </button>
+        <button type="button" class="palette-btn" data-palette="cyber-cyan">
+          <span class="swatch" style="background:linear-gradient(135deg,#38bdf8,#06111c);"></span>
+          Electric Cyan
+        </button>
+      </div>
+      <label class="toggle-inline">
+        <input type="checkbox" id="pcb-toggle" checked />
+        <span>Enable PCB circuit canvas animation</span>
+      </label>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Embedded fallback snapshot ensures the site works even before deploying or via file:// -->
+  <script id="fallback-data" type="application/json">{"settings": {"site": {"brandName": {"en": "Computer Care Centre", "mr": "कॉम्प्युटर केअर सेंटर"}, "shortName": "CCC", "tagline": {"en": "Sales, Service, Custom PCs, Printers, CCTV & AMC — Kolhapur", "mr": "सेल्स, सर्व्हिस, कस्टम पीसी, प्रिंटर, सीसीटीव्ही व एएमसी — कोल्हापूर"}, "proprietor": {"en": "Akshay Choudhari", "mr": "अक्षय चौधरी"}, "siteUrl": "https://your-project.pages.dev", "logoUrl": "", "heroImageUrl": "", "defaultLanguage": "en", "enableLanguageToggle": true, "announcement": {"enabled": true, "badge": {"en": "OFFER", "mr": "ऑफर"}, "text": {"en": "Fast SSD & RAM upgrades + Annual Maintenance Contracts (AMC) for offices in Kolhapur. Call or WhatsApp for a free estimate!", "mr": "कोल्हापुरातील ऑफिस व घरासाठी जलद SSD/RAM अपग्रेड आणि वार्षिक मेंटेनन्स कॉन्ट्रॅक्ट (AMC). मोफत अंदाजासाठी कॉल किंवा व्हॉट्सॲप करा!"}, "linkText": {"en": "Get Estimate", "mr": "अंदाज घ्या"}, "linkHref": "#booking"}}, "contact": {"phonePrimary": "9730766253", "phoneSecondary": "8421815327", "whatsappNumber": "919730766253", "email": "", "address": {"en": "Sambhaji Nagar, Devakar Panand Road, Kolhapur, Maharashtra", "mr": "संभाजी नगर, देवकर पाणंद रोड, कोल्हापूर, महाराष्ट्र"}, "streetAddress": "Sambhaji Nagar, Devakar Panand Road", "city": "Kolhapur", "state": "Maharashtra", "postalCode": "", "country": "IN", "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sambhaji+Nagar+Devakar+Panand+Road+Kolhapur+Maharashtra", "googleReviewUrl": "", "instagramHandle": "@compcc", "instagramUrl": "https://www.instagram.com/compcc", "facebookHandle": "@comptercc", "facebookUrl": "https://www.facebook.com/comptercc"}, "hours": {"timezone": "Asia/Kolkata", "displayText": {"en": "Mon–Sat: 10:00 AM – 8:30 PM | Sun: Closed (Verify in /admin)", "mr": "सोम–शनि: स. १०:०० – रा. ८:३० | रवि: बंद (/admin मध्ये तपासा)"}, "schedule": [{"day": "Monday", "dayMr": "सोमवार", "open": "10:00", "close": "20:30", "closed": false}, {"day": "Tuesday", "dayMr": "मंगळवार", "open": "10:00", "close": "20:30", "closed": false}, {"day": "Wednesday", "dayMr": "बुधवार", "open": "10:00", "close": "20:30", "closed": false}, {"day": "Thursday", "dayMr": "गुरुवार", "open": "10:00", "close": "20:30", "closed": false}, {"day": "Friday", "dayMr": "शुक्रवार", "open": "10:00", "close": "20:30", "closed": false}, {"day": "Saturday", "dayMr": "शनिवार", "open": "10:00", "close": "20:30", "closed": false}, {"day": "Sunday", "dayMr": "रविवार", "open": "10:00", "close": "14:00", "closed": true}]}, "theme": {"presetName": "Cyber Gold", "bg": "#07090f", "surface": "#0e131f", "surfaceElevated": "#141b2d", "border": "#242e47", "primary": "#facc15", "primaryDark": "#d97706", "accent": "#38bdf8", "text": "#f1f5f9", "muted": "#94a3b8", "enablePcbAnimation": true, "particleDensity": "medium", "showThemePreviewButton": true}, "seo": {"metaTitle": "Computer Care Centre Kolhapur | Laptop Repair, Custom PCs, Printers, CCTV & AMC", "metaDescription": "Computer Care Centre at Sambhaji Nagar, Devakar Panand Road, Kolhapur. New & refurbished laptops, custom gaming PC builds, repair, RAM/SSD upgrades, data recovery, printer & toner refilling, CCTV, networking, antivirus & AMC.", "keywords": "Computer Care Centre Kolhapur, laptop repair Kolhapur, computer repair Sambhaji Nagar Kolhapur, custom gaming PC Kolhapur, printer toner refill Kolhapur, CCTV installation Kolhapur, SSD upgrade Kolhapur, data recovery Kolhapur, AMC Kolhapur", "ogImage": "", "areaServed": ["Kolhapur", "Sambhaji Nagar", "Devakar Panand Road", "Samrat Nagar", "Pachgaon", "Salokhe Nagar"], "priceRange": "₹₹"}, "features": {"showPcBuilder": true, "showTroubleshooter": true, "showJobTracker": true, "showDownloads": true, "showAmcPlans": true, "showTestimonials": true, "showFaq": true}}, "content": {"hero": {"eyebrow": {"en": "KOLHAPUR'S TRUSTED IT & HARDWARE HUB", "mr": "कोल्हापुरातील विश्वसनीय आयटी आणि हार्डवेअर सेंटर"}, "headlineTop": {"en": "Precision Tech Repair.", "mr": "अचूक कॉम्प्युटर रिपेअर."}, "headlineAccent": {"en": "Custom Built Performance.", "mr": "दमदार कस्टम परफॉर्मन्स."}, "subheadline": {"en": "From motherboard diagnostics, SSD upgrades, and data recovery to custom gaming rigs, printer toner refilling, CCTV security, and office AMC — engineered transparently at Devakar Panand Road, Kolhapur.", "mr": "मदरबोर्ड डायग्नॉस्टिक, SSD अपग्रेड व डेटा रिकव्हरीपासून कस्टम गेमिंग पीसी, प्रिंटर टोनर रिफिलिंग, सीसीटीव्ही व ऑफिस AMC पर्यंत — सर्व सेवा देवकर पाणंद रोड, कोल्हापूर येथे पारदर्शक दरात."}, "primaryCta": {"en": "Diagnose & Book Repair", "mr": "दोष तपासा व बुक करा"}, "secondaryCta": {"en": "Build Custom PC", "mr": "कस्टम पीसी तयार करा"}, "whatsappQuickCta": {"en": "WhatsApp Now", "mr": "व्हॉट्सॲप करा"}, "trustBadges": [{"en": "Transparent Diagnostics", "mr": "पारदर्शक तपासणी"}, {"en": "Genuine Parts & Official Drivers", "mr": "अस्सल पार्ट्स व अधिकृत ड्रायव्हर्स"}, {"en": "Home & Office AMC Support", "mr": "घर व ऑफिस AMC सपोर्ट"}], "stats": [{"value": "10+", "label": {"en": "Core IT Services", "mr": "प्रमुख आयटी सेवा"}}, {"value": "Same-Day", "label": {"en": "RAM / SSD Upgrades*", "mr": "RAM / SSD अपग्रेड*"}}, {"value": "EN + MR", "label": {"en": "Bilingual Support", "mr": "द्विभाषिक सेवा"}}, {"value": "AMC", "label": {"en": "Office & Clinic Ready", "mr": "ऑफिस व क्लिनिकसाठी"}}]}, "servicesSection": {"eyebrow": {"en": "SERVICES & SOLUTIONS", "mr": "सेवा व सोल्यूशन्स"}, "title": {"en": "Everything Your Tech Needs Under One Roof", "mr": "तुमच्या सर्व आयटी गरजा एकाच छताखाली"}, "subtitle": {"en": "Filter by category and tap any card to start a WhatsApp inquiry or repair booking. All indicative prices can be edited directly inside /admin.", "mr": "कॅटेगरीनुसार निवडा आणि व्हॉट्सॲप चौकशी किंवा रिपेअर बुकिंगसाठी कोणत्याही कार्डवर क्लिक करा. सर्व दर /admin मधून बदलता येतात."}}, "services": [{"id": "laptop-desktop-sales", "category": "sales", "icon": "laptop", "title": {"en": "New & Refurbished Laptops / Desktops", "mr": "नवीन व रिफर्बिश्ड लॅपटॉप / डेस्कटॉप"}, "description": {"en": "Business, student, and accounting setups carefully tested and configured before handover with OS setup and essential utilities.", "mr": "विद्यार्थी, ऑफिस आणि अकाउंटिंगसाठी पूर्ण तपासणी केलेले लॅपटॉप व डेस्कटॉप, आवश्यक सॉफ्टवेअर सेटअपसह."}, "startingPrice": {"en": "Custom Quote", "mr": "कोटेशननुसार"}, "badge": {"en": "Sales", "mr": "विक्री"}}, {"id": "custom-gaming-pc", "category": "sales", "icon": "cpu", "title": {"en": "Custom Gaming & Creator PCs", "mr": "कस्टम गेमिंग व क्रिएटर पीसी"}, "description": {"en": "Balanced builds for gaming, video editing, CAD, and office multitasking with airflow tuning, clean cable management, and thermal testing.", "mr": "गेमिंग, व्हिडिओ एडिटिंग आणि CAD कामासाठी योग्य एअरफ्लो, क्लीन केबल मॅनेजमेंट व थर्मल टेस्टिंगसह कस्टम पीसी."}, "startingPrice": {"en": "Use PC Builder", "mr": "PC बिल्डर वापरा"}, "badge": {"en": "Popular", "mr": "लोकप्रिय"}}, {"id": "hardware-software-repair", "category": "repair", "icon": "wrench", "title": {"en": "Hardware & Software Repair", "mr": "हार्डवेअर व सॉफ्टवेअर रिपेअर"}, "description": {"en": "Chip-level troubleshooting, screen/keyboard/hinge/battery replacement, overheating cleanup, OS installation, and driver setup.", "mr": "मदरबोर्ड तपासणी, स्क्रीन/कीबोर्ड/बॅटरी बदलणे, ओव्हरहीटिंग क्लीनिंग, OS इन्स्टॉलेशन व ड्रायव्हर सेटअप."}, "startingPrice": {"en": "Free Initial Check*", "mr": "प्राथमिक तपासणी*"}, "badge": {"en": "Repair", "mr": "रिपेअर"}}, {"id": "ram-ssd-upgrades", "category": "repair", "icon": "bolt", "title": {"en": "RAM & NVMe / SATA SSD Upgrades", "mr": "RAM आणि SSD अपग्रेड"}, "description": {"en": "Turn a slow laptop or desktop into a snappy workstation with genuine SSD cloning (keeping your files safe) and dual-channel RAM upgrades.", "mr": "जुना स्लो लॅपटॉप किंवा पीसी जलद करा! डेटा सुरक्षित ठेवत SSD क्लोनिंग आणि RAM अपग्रेड सेवा."}, "startingPrice": {"en": "Quote by Model", "mr": "मॉडेलनुसार दर"}, "badge": {"en": "Fast", "mr": "जलद"}}, {"id": "data-recovery", "category": "repair", "icon": "database", "title": {"en": "Data Recovery & Backup Setup", "mr": "डेटा रिकव्हरी व बॅकअप"}, "description": {"en": "Logical recovery from formatted/corrupted HDDs, SSDs, pen drives, and SD cards, plus automated local & cloud backup guidance.", "mr": "फॉरमॅट किंवा खराब झालेल्या HDD, SSD, पेन ड्राईव्हमधून डेटा रिकव्हरी आणि सुरक्षित बॅकअप सेटअप."}, "startingPrice": {"en": "Assessment Based", "mr": "तपासणीनुसार दर"}, "badge": {"en": "Critical", "mr": "महत्त्वाचे"}}, {"id": "printer-toner", "category": "office", "icon": "printer", "title": {"en": "Printer Repair & Toner Refilling", "mr": "प्रिंटर रिपेअर व टोनर रिफिलिंग"}, "description": {"en": "LaserJet, InkTank & thermal printer servicing, paper-jam fixes, drum/roller replacements, and sharp-output toner refilling.", "mr": "लेझरजेट, इंकटँक व थर्मल प्रिंटर रिपेअर, पेपर जॅम दुरुस्ती, ड्रम बदलणे आणि उच्च दर्जाचे टोनर रिफिलिंग."}, "startingPrice": {"en": "Quote by Cartridge", "mr": "कार्ट्रिजनुसार दर"}, "badge": {"en": "Office", "mr": "ऑफिस"}}, {"id": "cctv-installation", "category": "office", "icon": "camera", "title": {"en": "CCTV Security Installation", "mr": "सीसीटीव्ही कॅमेरा इंस्टॉलेशन"}, "description": {"en": "HD & IP camera systems for shops, homes, clinics, and offices with DVR/NVR setup, neat cabling, and mobile live-view configuration.", "mr": "दुकान, घर, क्लिनिक व ऑफिससाठी HD व IP सीसीटीव्ही सिस्टीम, DVR/NVR आणि मोबाईल लाईव्ह-व्ह्यू सेटअप."}, "startingPrice": {"en": "Site Survey Quote", "mr": "साईट पाहणीनुसार"}, "badge": {"en": "Security", "mr": "सुरक्षा"}}, {"id": "networking-wifi", "category": "office", "icon": "wifi", "title": {"en": "Networking & Wi-Fi Solutions", "mr": "नेटवर्किंग व वाय-फाय सोल्यूशन्स"}, "description": {"en": "LAN cabling, router/mesh optimization, printer sharing across office PCs, and stable internet setup for small businesses.", "mr": "ऑफिस LAN केबलिंग, वाय-फाय मेश सेटअप, नेटवर्क प्रिंटर शेअरिंग व स्थिर इंटरनेट कनेक्टिव्हिटी."}, "startingPrice": {"en": "Custom Setup", "mr": "सेटअपनूसार दर"}, "badge": {"en": "Network", "mr": "नेटवर्क"}}, {"id": "antivirus-security", "category": "office", "icon": "shield", "title": {"en": "Antivirus & System Security", "mr": "अँटीव्हायरस व सिस्टीम सुरक्षा"}, "description": {"en": "Genuine antivirus installation, malware cleanup, browser safety hardening, and firewall setup to protect business accounts.", "mr": "अस्सल अँटीव्हायरस इन्स्टॉलेशन, मालवेअर क्लीनअप आणि ऑफिस डेटासाठी सुरक्षित फायरवॉल सेटिंग्ज."}, "startingPrice": {"en": "Annual License", "mr": "वार्षिक लायसन्स"}, "badge": {"en": "Security", "mr": "सुरक्षा"}}, {"id": "amc-contracts", "category": "amc", "icon": "contract", "title": {"en": "Annual Maintenance Contracts (AMC)", "mr": "वार्षिक मेंटेनन्स कॉन्ट्रॅक्ट (AMC)"}, "description": {"en": "Priority preventive maintenance, repair support, printer servicing, and toner schedules tailored for Kolhapur offices, labs & clinics.", "mr": "कोल्हापुरातील ऑफिस, शाळा व क्लिनिकसाठी नियमित सर्व्हिसिंग, रिपेअर व प्रिंटर सपोर्टसह वार्षिक करार."}, "startingPrice": {"en": "Tailored Plan", "mr": "गरजेनुसार प्लॅन"}, "badge": {"en": "B2B", "mr": "व्यवसायासाठी"}}], "amcSection": {"eyebrow": {"en": "BUSINESS & OFFICE AMC", "mr": "ऑफिस व व्यवसायासाठी AMC"}, "title": {"en": "Preventive Care Plans That Minimize Downtime", "mr": "कामात खंड पडू नये म्हणून नियमित केअर प्लॅन्स"}, "subtitle": {"en": "Compare coverage tiers below. Customize plan items and rates anytime from /admin.", "mr": "खालील प्लॅन्सची तुलना करा. प्लॅनची माहिती आणि दर /admin मधून कधीही बदलता येतात."}}, "amcPlans": [{"name": {"en": "Home & Solo Pro", "mr": "होम व सोलो प्रो"}, "priceLabel": {"en": "Ask for Quote", "mr": "कोटेशनसाठी संपर्क"}, "period": {"en": "Per Year / System", "mr": "वार्षिक / सिस्टीम"}, "highlighted": false, "features": [{"en": "2 Preventive tune-ups per year", "mr": "वर्षातून २ वेळा सिस्टीम ट्यून-अप"}, {"en": "OS health check & thermal dust cleanup", "mr": "OS तपासणी व धूळ साफसफाई"}, {"en": "Remote troubleshooting assistance", "mr": "ऑनलाईन / रिमोट मदत"}, {"en": "Priority shop drop-off diagnostics", "mr": "प्राथमिक तपासणी सुविधा"}]}, {"name": {"en": "Office Care Standard", "mr": "ऑफिस केअर स्टँडर्ड"}, "priceLabel": {"en": "Most Popular", "mr": "सर्वाधिक पसंती"}, "period": {"en": "3–15 Computers + Printers", "mr": "३–१५ कॉम्प्युटर्स + प्रिंटर्स"}, "highlighted": true, "features": [{"en": "Quarterly on-site preventive visits", "mr": "दर तिमाहीला ऑन-साईट सर्व्हिस"}, {"en": "PC, Printer & LAN network troubleshooting", "mr": "पीसी, प्रिंटर व LAN नेटवर्क सपोर्ट"}, {"en": "Scheduled toner refilling coordination", "mr": "नियोजित टोनर रिफिलिंग सुविधा"}, {"en": "Antivirus renewal & backup review", "mr": "अँटीव्हायरस व बॅकअप तपासणी"}, {"en": "Fast response SLA across Kolhapur", "mr": "कोल्हापुरात जलद रिस्पॉन्स"}]}, {"name": {"en": "Enterprise & Clinic SLA", "mr": "एंटरप्राइझ व क्लिनिक SLA"}, "priceLabel": {"en": "Custom Contract", "mr": "कस्टम करार"}, "period": {"en": "15+ Nodes / CCTV / Multi-Printer", "mr": "१५+ सिस्टीम्स / सीसीटीव्ही"}, "highlighted": false, "features": [{"en": "Dedicated WhatsApp & phone escalation", "mr": "स्वतंत्र व्हॉट्सॲप व कॉल सपोर्ट"}, {"en": "PCs, Thermal/Laser printers & CCTV audit", "mr": "पीसी, प्रिंटर व सीसीटीव्ही तपासणी"}, {"en": "Asset inventory & job-card service logs", "mr": "सिस्टीम यादी व जॉब-कार्ड रेकॉर्ड"}, {"en": "Consolidated GST/billing documentation", "mr": "एकत्रित बिलिंग व रिपोर्ट्स"}]}], "about": {"eyebrow": {"en": "ABOUT THE CENTRE", "mr": "आमच्याबद्दल"}, "title": {"en": "Honest Diagnostics. Built for Kolhapur.", "mr": "प्रामाणिक तपासणी. कोल्हापूरची विश्वासार्ह सेवा."}, "body": {"en": "Founded and operated by Akshay Choudhari at Sambhaji Nagar, Devakar Panand Road, Computer Care Centre combines hands-on hardware diagnostics with transparent advice. Whether you need a faster office laptop, a custom gaming PC, a sharp printer refill, or reliable CCTV & AMC support, we explain the issue clearly before replacing a single part.", "mr": "अक्षय चौधरी यांच्या नेतृत्वाखालील संभाजी नगर, देवकर पाणंद रोड येथील कॉम्प्युटर केअर सेंटरमध्ये प्रामाणिक सल्ला व दर्जेदार रिपेअर सेवा दिली जाते. कोणताही पार्ट बदलण्यापूर्वी समस्येची आणि खर्चाची स्पष्ट माहिती देऊनच काम केले जाते."}, "highlights": [{"en": "Clear approval before paid repairs or part swaps", "mr": "कोणत्याही खर्चापूर्वी ग्राहकाची पूर्वमंजुरी"}, {"en": "Official manufacturer drivers — zero cracked software", "mr": "केवळ अधिकृत ड्रायव्हर्स व सुरक्षित सॉफ्टवेअर"}, {"en": "Direct owner access via call & WhatsApp", "mr": "थेट मालकांशी कॉल किंवा व्हॉट्सॲपवर संपर्क"}]}, "testimonialsSection": {"eyebrow": {"en": "CLIENT FEEDBACK", "mr": "ग्राहक अभिप्राय"}, "title": {"en": "Trusted by Homes, Students & Local Offices", "mr": "घरगुती ग्राहक, विद्यार्थी आणि ऑफिसचा विश्वास"}, "note": {"en": "Sample cards shown below — replace with verified customer quotes and add your Google Business Profile review link inside /admin.", "mr": "खालील नमुना अभिप्राय आहेत — /admin मध्ये खरे ग्राहक अभिप्राय आणि तुमची Google रिव्ह्यू लिंक जोडा."}}, "testimonials": [{"name": {"en": "Office Client (Sample)", "mr": "ऑफिस ग्राहक (नमुना)"}, "role": {"en": "Printer & AMC — Kolhapur", "mr": "प्रिंटर व AMC — कोल्हापूर"}, "quote": {"en": "Prompt laptop servicing and reliable printer toner refills. Everything is explained cleanly before billing.", "mr": "लॅपटॉप सर्व्हिसिंग आणि प्रिंटर टोनर रिफिलिंग वेळेवर होते. बिलापूर्वी सर्व माहिती स्पष्ट सांगितली जाते."}}, {"name": {"en": "Custom PC Buyer (Sample)", "mr": "कस्टम पीसी ग्राहक (नमुना)"}, "role": {"en": "Gaming & Editing Build", "mr": "गेमिंग व एडिटिंग पीसी"}, "quote": {"en": "Got balanced component advice instead of overpriced parts. Clean cable management and rock-solid performance.", "mr": "महागडे पार्ट्स न सुचवता बजेटनुसार योग्य कॉम्पोनंट्स मिळाले. केबल मॅनेजमेंट आणि परफॉर्मन्स उत्कृष्ट आहे."}}, {"name": {"en": "Home User (Sample)", "mr": "घरगुती ग्राहक (नमुना)"}, "role": {"en": "SSD & RAM Upgrade", "mr": "SSD व RAM अपग्रेड"}, "quote": {"en": "My old slow laptop boots in seconds after the SSD upgrade and all my documents stayed intact.", "mr": "SSD अपग्रेडनंतर माझा जुना स्लो लॅपटॉप काही सेकंदात सुरू होतो आणि माझा सर्व डेटा सुरक्षित राहिला."}}], "faqSection": {"eyebrow": {"en": "FREQUENTLY ASKED", "mr": "नेहमी विचारले जाणारे प्रश्न"}, "title": {"en": "Quick Answers Before You Visit", "mr": "भेट देण्यापूर्वी काही उपयुक्त उत्तरे"}}, "faqs": [{"q": {"en": "Will I lose my files during an SSD upgrade or OS issue?", "mr": "SSD अपग्रेड किंवा OS रिपेअरमध्ये माझा डेटा डिलीट होईल का?"}, "a": {"en": "Whenever the original drive is healthy, we clone your system or back up your folders first before performing an SSD upgrade or OS reinstall. We always confirm data backup requirements with you before starting.", "mr": "जर जुनी ड्राईव्ह चांगल्या स्थितीत असेल तर आम्ही डेटा बॅकअप किंवा क्लोनिंग करूनच अपग्रेड करतो. काम सुरू करण्यापूर्वी आम्ही नेहमी तुमच्याशी खात्री करून घेतो."}}, {"q": {"en": "How long do RAM/SSD upgrades or standard repairs take?", "mr": "RAM/SSD अपग्रेड किंवा सामान्य रिपेअरसाठी किती वेळ लागतो?"}, "a": {"en": "Simple RAM/SSD upgrades, antivirus setup, and toner refills are often completed the same day when parts are in stock. Motherboard diagnostics, screen orders, or data recovery depend on testing and part availability.", "mr": "पार्ट्स उपलब्ध असल्यास RAM/SSD अपग्रेड, अँटीव्हायरस व टोनर रिफिलिंग बहुतांश वेळा त्याच दिवशी पूर्ण होते. मदरबोर्ड किंवा डेटा रिकव्हरीसाठी तपासणीवर वेळ अवलंबून असतो."}}, {"q": {"en": "Do you provide on-site visits in Kolhapur for CCTV or AMC?", "mr": "कोल्हापुरात सीसीटीव्ही किंवा AMC साठी ऑन-साईट सेवा मिळते का?"}, "a": {"en": "Yes. Call or WhatsApp with your location in Kolhapur (Sambhaji Nagar, Samrat Nagar, Pachgaon, Salokhe Nagar, and nearby areas) to schedule a site visit or office AMC inspection.", "mr": "होय! संभाजी नगर, सम्राट नगर, पाचगाव, साळोखे नगर आणि जवळपासच्या भागात साईट पाहणी व AMC साठी कॉल किंवा व्हॉट्सॲप करा."}}, {"q": {"en": "Do you install pirated Windows or cracked software?", "mr": "तुम्ही पायरेटेड विंडोज किंवा क्रॅक सॉफ्टवेअर इन्स्टॉल करता का?"}, "a": {"en": "No. To protect your PC from ransomware and data theft, we only configure genuine licenses, official OEM drivers, and trusted free/open-source utilities.", "mr": "नाही. रॅन्समवेअर आणि डेटा चोरीपासून सुरक्षेसाठी आम्ही केवळ अस्सल लायसन्स, अधिकृत ड्रायव्हर्स आणि सुरक्षित मोफत सॉफ्टवेअरच वापरतो."}}, {"q": {"en": "How does the Live Job Status Tracker work?", "mr": "लाईव्ह जॉब स्टेटस ट्रॅकर कसा काम करतो?"}, "a": {"en": "When you drop off a device for service, you receive a Job ID (like CCC-2026-101). Enter that ID or the last 4 digits of your registered phone number to view progress—no personal details are publicly displayed.", "mr": "डिव्हाइस जमा करताना तुम्हाला एक जॉब आयडी (उदा. CCC-2026-101) मिळतो. तो आयडी किंवा नोंदणीकृत नंबरचे शेवटचे ४ अंक टाकून स्थिती पहा. तुमची वैयक्तिक माहिती इतरांना दिसत नाही."}}], "footer": {"disclaimer": {"en": "Indicative prices and job samples are editable via /admin. Contact us for final model-specific quotations.", "mr": "दर्शवलेले दर व नमुना माहिती /admin मधून बदलता येतात. अंतिम कोटेशनसाठी कृपया संपर्क साधा."}, "copyright": {"en": "© 2026 Computer Care Centre, Kolhapur. All rights reserved.", "mr": "© २०२६ कॉम्प्युटर केअर सेंटर, कोल्हापूर. सर्व हक्क राखीव."}}}, "pcBuilder": {"gstRate": 18, "priceNote": {"en": "Indicative market estimates (INR) — update live stock & rates inside /admin → Custom PC Builder.", "mr": "अंदाजित बाजारभाव (₹) — स्टॉक व अचूक दर /admin → Custom PC Builder मधून अपडेट करा."}, "presets": [{"id": "office", "name": {"en": "Office & Accounting", "mr": "ऑफिस व अकाउंटिंग"}, "desc": {"en": "Fast boot, Tally & browsing", "mr": "जलद बूट, टॅली व ऑफिस"}, "picks": {"cpu": "cpu-i3-12100", "motherboard": "mb-h610m-d4", "ram": "ram-16-d4", "storage": "ssd-500-nvme", "gpu": "gpu-none", "psu": "psu-450", "cabinet": "cab-office"}}, {"id": "gaming", "name": {"en": "1080p Gaming Rig", "mr": "गेमिंग पीसी (1080p)"}, "desc": {"en": "Smooth esports & AAA titles", "mr": "ईस्पोर्ट्स व आधुनिक गेम्स"}, "picks": {"cpu": "cpu-r5-5600", "motherboard": "mb-b550m-d4", "ram": "ram-16-d4", "storage": "ssd-1tb-nvme", "gpu": "gpu-rtx4060", "psu": "psu-550", "cabinet": "cab-airflow"}}, {"id": "creator", "name": {"en": "Creator / DDR5 Pro", "mr": "एडिटिंग / DDR5 प्रो"}, "desc": {"en": "Video editing, CAD & AI workflows", "mr": "व्हिडिओ एडिटिंग व CAD"}, "picks": {"cpu": "cpu-i5-14500", "motherboard": "mb-b760m-d5", "ram": "ram-32-d5", "storage": "ssd-1tb-gen4", "gpu": "gpu-rtx4060ti", "psu": "psu-650", "cabinet": "cab-mesh-pro"}}], "categories": [{"key": "cpu", "label": {"en": "Processor (CPU)", "mr": "प्रोसेसर (CPU)"}}, {"key": "motherboard", "label": {"en": "Motherboard", "mr": "मदरबोर्ड"}}, {"key": "ram", "label": {"en": "Memory (RAM)", "mr": "मेमरी (RAM)"}}, {"key": "storage", "label": {"en": "Storage (SSD)", "mr": "स्टोरेज (SSD)"}}, {"key": "gpu", "label": {"en": "Graphics Card (GPU)", "mr": "ग्राफिक्स कार्ड (GPU)"}}, {"key": "psu", "label": {"en": "Power Supply (PSU)", "mr": "पॉवर सप्लाय (PSU)"}}, {"key": "cabinet", "label": {"en": "Cabinet / Case", "mr": "कॅबिनेट / केस"}}], "parts": [{"id": "cpu-i3-12100", "category": "cpu", "name": "Intel Core i3-12100 (4C/8T, Integrated UHD)", "price": 9800, "watt": 60, "socket": "LGA1700", "ramType": "", "hasIgpu": true}, {"id": "cpu-i5-12400f", "category": "cpu", "name": "Intel Core i5-12400F (6C/12T, Requires GPU)", "price": 10500, "watt": 65, "socket": "LGA1700", "ramType": "", "hasIgpu": false}, {"id": "cpu-i5-14500", "category": "cpu", "name": "Intel Core i5-14500 (14C/20T, Integrated UHD)", "price": 21500, "watt": 105, "socket": "LGA1700", "ramType": "", "hasIgpu": true}, {"id": "cpu-r5-5600", "category": "cpu", "name": "AMD Ryzen 5 5600 (6C/12T, Requires GPU)", "price": 11200, "watt": 65, "socket": "AM4", "ramType": "", "hasIgpu": false}, {"id": "cpu-r5-5600g", "category": "cpu", "name": "AMD Ryzen 5 5600G (6C/12T, Vega Graphics)", "price": 11800, "watt": 65, "socket": "AM4", "ramType": "", "hasIgpu": true}, {"id": "cpu-r5-7600", "category": "cpu", "name": "AMD Ryzen 5 7600 (6C/12T, Integrated RDNA2)", "price": 18500, "watt": 88, "socket": "AM5", "ramType": "", "hasIgpu": true}, {"id": "mb-h610m-d4", "category": "motherboard", "name": "H610M DDR4 Motherboard (LGA1700)", "price": 6200, "watt": 35, "socket": "LGA1700", "ramType": "DDR4", "hasIgpu": true}, {"id": "mb-b760m-d5", "category": "motherboard", "name": "B760M DDR5 Motherboard (LGA1700)", "price": 12500, "watt": 40, "socket": "LGA1700", "ramType": "DDR5", "hasIgpu": true}, {"id": "mb-a520m-d4", "category": "motherboard", "name": "A520M DDR4 Motherboard (AM4)", "price": 4600, "watt": 35, "socket": "AM4", "ramType": "DDR4", "hasIgpu": true}, {"id": "mb-b550m-d4", "category": "motherboard", "name": "B550M DDR4 Motherboard (AM4)", "price": 8200, "watt": 40, "socket": "AM4", "ramType": "DDR4", "hasIgpu": true}, {"id": "mb-b650m-d5", "category": "motherboard", "name": "B650M DDR5 Motherboard (AM5)", "price": 13200, "watt": 40, "socket": "AM5", "ramType": "DDR5", "hasIgpu": true}, {"id": "ram-8-d4", "category": "ram", "name": "8GB DDR4 3200MHz (Single Stick)", "price": 1800, "watt": 5, "socket": "", "ramType": "DDR4", "hasIgpu": true}, {"id": "ram-16-d4", "category": "ram", "name": "16GB (2x8GB) DDR4 3200MHz Dual Channel", "price": 3400, "watt": 8, "socket": "", "ramType": "DDR4", "hasIgpu": true}, {"id": "ram-32-d4", "category": "ram", "name": "32GB (2x16GB) DDR4 3200MHz Dual Channel", "price": 6200, "watt": 10, "socket": "", "ramType": "DDR4", "hasIgpu": true}, {"id": "ram-16-d5", "category": "ram", "name": "16GB DDR5 5200MHz", "price": 4900, "watt": 8, "socket": "", "ramType": "DDR5", "hasIgpu": true}, {"id": "ram-32-d5", "category": "ram", "name": "32GB (2x16GB) DDR5 5600MHz Dual Channel", "price": 9500, "watt": 10, "socket": "", "ramType": "DDR5", "hasIgpu": true}, {"id": "ssd-500-nvme", "category": "storage", "name": "500GB NVMe M.2 Gen3 SSD", "price": 3100, "watt": 5, "socket": "", "ramType": "", "hasIgpu": true}, {"id": "ssd-1tb-nvme", "category": "storage", "name": "1TB NVMe M.2 Gen3 SSD", "price": 5200, "watt": 6, "socket": "", "ramType": "", "hasIgpu": true}, {"id": "ssd-1tb-gen4", "category": "storage", "name": "1TB NVMe M.2 Gen4 High-Speed SSD", "price": 6800, "watt": 8, "socket": "", "ramType": "", "hasIgpu": true}, {"id": "ssd-2tb-gen4", "category": "storage", "name": "2TB NVMe M.2 Gen4 SSD", "price": 12400, "watt": 9, "socket": "", "ramType": "", "hasIgpu": true}, {"id": "gpu-none", "category": "gpu", "name": "Use CPU Integrated Graphics (No Dedicated GPU)", "price": 0, "watt": 0, "socket": "", "ramType": "", "hasIgpu": true}, {"id": "gpu-rx6600", "category": "gpu", "name": "AMD Radeon RX 6600 8GB", "price": 19500, "watt": 132, "socket": "", "ramType": "", "hasIgpu": true}, {"id": "gpu-rtx3050", "category": "gpu", "name": "NVIDIA RTX 3050 6GB", "price": 17500, "watt": 75, "socket": "", "ramType": "", "hasIgpu": true}, {"id": "gpu-rtx4060", "category": "gpu", "name": "NVIDIA RTX 4060 8GB", "price": 27500, "watt": 115, "socket": "", "ramType": "", "hasIgpu": true}, {"id": "gpu-rtx4060ti", "category": "gpu", "name": "NVIDIA RTX 4060 Ti 8GB", "price": 37500, "watt": 165, "socket": "", "ramType": "", "hasIgpu": true}, {"id": "psu-450", "category": "psu", "name": "450W 80+ Standard PSU", "price": 2400, "watt": 450, "socket": "", "ramType": "", "hasIgpu": true}, {"id": "psu-550", "category": "psu", "name": "550W 80+ Bronze PSU", "price": 3600, "watt": 550, "socket": "", "ramType": "", "hasIgpu": true}, {"id": "psu-650", "category": "psu", "name": "650W 80+ Bronze PSU", "price": 4600, "watt": 650, "socket": "", "ramType": "", "hasIgpu": true}, {"id": "psu-750", "category": "psu", "name": "750W 80+ Gold Modular PSU", "price": 7500, "watt": 750, "socket": "", "ramType": "", "hasIgpu": true}, {"id": "cab-office", "category": "cabinet", "name": "Compact Office Mid-Tower Cabinet", "price": 2200, "watt": 5, "socket": "", "ramType": "", "hasIgpu": true}, {"id": "cab-airflow", "category": "cabinet", "name": "ARGB Tempered Glass Airflow Mid-Tower", "price": 3900, "watt": 12, "socket": "", "ramType": "", "hasIgpu": true}, {"id": "cab-mesh-pro", "category": "cabinet", "name": "Premium Mesh Creator Case (3+ Fans)", "price": 5800, "watt": 15, "socket": "", "ramType": "", "hasIgpu": true}]}, "downloads": {"disclaimer": {"en": "Every link opens the official manufacturer website directly. Zero pirated, cracked, or repackaged installers.", "mr": "येथील सर्व लिंक्स थेट अधिकृत कंपनीच्या वेबसाईटवर उघडतात. कोणतेही पायरेटेड किंवा क्रॅक सॉफ्टवेअर नाही."}, "items": [{"title": "Dell Official Drivers & Support", "category": "laptop", "vendor": "Dell", "url": "https://www.dell.com/support/home/en-in", "desc": {"en": "BIOS, chipset, audio, Wi-Fi & touchpad drivers by Service Tag.", "mr": "Service Tag द्वारे अधिकृत Dell ड्रायव्हर्स व BIOS."}}, {"title": "HP Software & Driver Downloads", "category": "laptop", "vendor": "HP", "url": "https://support.hp.com/in-en/drivers", "desc": {"en": "Official HP laptops, desktops, and LaserJet/InkTank drivers.", "mr": "HP लॅपटॉप, डेस्कटॉप व प्रिंटरसाठी अधिकृत ड्रायव्हर्स."}}, {"title": "Lenovo PC Support Portal", "category": "laptop", "vendor": "Lenovo", "url": "https://pcsupport.lenovo.com/in/en", "desc": {"en": "ThinkPad, IdeaPad & Legion official drivers and diagnostics.", "mr": "ThinkPad, IdeaPad व Legion साठी अधिकृत ड्रायव्हर्स."}}, {"title": "ASUS Support & Utilities", "category": "laptop", "vendor": "ASUS", "url": "https://www.asus.com/in/support/", "desc": {"en": "Motherboard BIOS, VivoBook, ZenBook, and TUF/ROG downloads.", "mr": "मदरबोर्ड BIOS व लॅपटॉप ड्रायव्हर्स."}}, {"title": "Acer Drivers & Manuals", "category": "laptop", "vendor": "Acer", "url": "https://www.acer.com/in-en/support", "desc": {"en": "Find official drivers by serial number or SNID.", "mr": "सीरियल नंबरद्वारे Acer ड्रायव्हर्स डाउनलोड करा."}}, {"title": "Epson Printer Drivers", "category": "printer", "vendor": "Epson", "url": "https://www.epson.co.in/support", "desc": {"en": "EcoTank & Laser printer installers and scan utilities.", "mr": "EcoTank व लेझर प्रिंटर ड्रायव्हर्स आणि स्कॅन युटिलिटी."}}, {"title": "Canon Printer Support", "category": "printer", "vendor": "Canon", "url": "https://in.canon/en/support", "desc": {"en": "PIXMA, imageCLASS & MegaTank official downloads.", "mr": "PIXMA व imageCLASS प्रिंटर ड्रायव्हर्स."}}, {"title": "NVIDIA GeForce / Studio Drivers", "category": "gpu", "vendor": "NVIDIA", "url": "https://www.nvidia.com/en-in/drivers/", "desc": {"en": "Latest Game Ready and Studio GPU driver packages.", "mr": "अद्ययावत Game Ready आणि Studio GPU ड्रायव्हर्स."}}, {"title": "AMD Adrenalin & Chipset Drivers", "category": "gpu", "vendor": "AMD", "url": "https://www.amd.com/en/support", "desc": {"en": "Official Ryzen chipset and Radeon graphics installers.", "mr": "अधिकृत Ryzen चिपसेट व Radeon ग्राफिक्स ड्रायव्हर्स."}}, {"title": "Intel Driver & Support Assistant", "category": "gpu", "vendor": "Intel", "url": "https://www.intel.com/content/www/us/en/support/detect.html", "desc": {"en": "Auto-detect Intel Wi-Fi, Bluetooth & integrated graphics updates.", "mr": "Intel वाय-फाय, ब्लूटूथ व ग्राफिक्ससाठी अधिकृत टूल."}}, {"title": "7-Zip Official Archive Tool", "category": "utility", "vendor": "7-Zip (Open Source)", "url": "https://www.7-zip.org/download.html", "desc": {"en": "Lightweight free file archiver for .zip, .rar, and .7z.", "mr": "मोफत व सुरक्षित .zip, .rar व .7z फाईल टूल."}}, {"title": "VLC Media Player", "category": "utility", "vendor": "VideoLAN (Open Source)", "url": "https://www.videolan.org/vlc/", "desc": {"en": "Clean ad-free media player for almost every video format.", "mr": "सर्व व्हिडिओ फॉरमॅटसाठी जाहिरातमुक्त मीडिया प्लेअर."}}, {"title": "Quick Heal Free Scanner / Info", "category": "utility", "vendor": "Quick Heal", "url": "https://www.quickheal.co.in/download-free-antivirus", "desc": {"en": "Official antivirus portal for Indian home & office PCs.", "mr": "घर व ऑफिस सुरक्षिततेसाठी अधिकृत अँटीव्हायरस पोर्टल."}}]}, "jobs": {"notice": {"en": "Demo tickets below show how tracking works. Replace or add real tickets inside /admin → Job Status Tracker (use initials only to protect customer privacy).", "mr": "खालील नमुना तिकिटे आहेत. /admin → Job Status Tracker मधून खरी तिकिटे जोडा (ग्राहक गोपनीयतेसाठी फक्त आद्याक्षरे वापरा)."}, "tickets": [{"jobId": "CCC-2026-101", "phoneLast4": "6253", "customerInitials": "A.C.", "device": "Dell Inspiron 15 Laptop", "service": "NVMe SSD Upgrade & RAM Expansion", "stage": 5, "updatedAt": "2026-12-17", "eta": "Ready for pickup", "note": {"en": "Cloned OS, stress-tested boot & thermals. Ready at counter.", "mr": "OS क्लोन व टेस्टिंग पूर्ण. काउंटरवर तयार आहे."}}, {"jobId": "CCC-2026-102", "phoneLast4": "5327", "customerInitials": "R.P.", "device": "HP LaserJet Pro Printer", "service": "Paper-Jam Fix & Toner Refill", "stage": 4, "updatedAt": "2026-12-17", "eta": "Expected today evening", "note": {"en": "Pickup roller replaced; completing test print pages.", "mr": "पिकअप रोलर बदलला आहे; टेस्ट प्रिंट सुरू आहे."}}, {"jobId": "CCC-2026-103", "phoneLast4": "4108", "customerInitials": "S.M.", "device": "Custom Gaming Desktop", "service": "No-Display Diagnostic", "stage": 2, "updatedAt": "2026-12-17", "eta": "Update after PSU/GPU bench test", "note": {"en": "Power rail & RAM slot diagnostics in progress.", "mr": "पॉवर व RAM स्लॉट तपासणी सुरू आहे."}}]}}</script>
+
+  <script>
+  (() => {
+    "use strict";
+
+    const UI_STRINGS = {
+      en: {
+        nav_services: "Services",
+        nav_builder: "PC Builder",
+        nav_booking: "Repair Wizard",
+        nav_tracker: "Job Tracker",
+        nav_amc: "AMC",
+        nav_downloads: "Drivers",
+        call_now: "Call Now",
+        open_now: "OPEN NOW (IST)",
+        closed_now: "CLOSED (IST)",
+        lbl_address: "Address",
+        lbl_phones: "Phones",
+        lbl_hours: "Hours",
+        filter_all: "All",
+        cat_sales: "Sales & Builds",
+        cat_repair: "Repair & Upgrades",
+        cat_office: "Printer, CCTV & Net",
+        cat_amc: "AMC",
+        inquire_wa: "Inquire →",
+        builder_eyebrow: "INTERACTIVE CONFIGURATOR",
+        builder_title: "Custom PC Builder & Wattage Check",
+        builder_summary: "BUILD SUMMARY",
+        builder_watt_lbl: "Estimated Load / PSU",
+        builder_wa: "Send Build on WhatsApp",
+        builder_copy: "Copy Build Spec",
+        gst_lbl: (r) => `Include ${r}% GST estimate`,
+        tax_excl: "Indicative total (excl. GST). Final quote confirmed via call/WhatsApp.",
+        tax_incl: (r) => `Indicative total incl. ${r}% GST. Final quote confirmed via call/WhatsApp.`,
+        wiz_eyebrow: "SMART DIAGNOSTICS",
+        wiz_title: "Troubleshooter & Repair Booking Slip",
+        wiz_sub: "Select your device and symptom for quick safe checks, then generate a printable Job Request Slip or send directly on WhatsApp.",
+        wiz_device: "Device Type",
+        wiz_issue: "Primary Issue",
+        wiz_name: "Your Name",
+        wiz_phone: "Mobile Number",
+        wiz_brand: "Brand / Model & Notes",
+        wiz_gen: "Generate Job Slip",
+        wiz_wa: "Send via WhatsApp",
+        slip_title: "SERVICE REQUEST SLIP (PREVIEW)",
+        slip_ref: "Request ID",
+        slip_date: "Date (IST)",
+        slip_cust: "Customer",
+        slip_phone: "Phone",
+        slip_dev: "Device",
+        slip_sym: "Symptom",
+        slip_print: "Print Slip",
+        slip_copy: "Copy Slip Text",
+        trk_eyebrow: "LIVE STATUS",
+        trk_title: "Track Your Repair Job",
+        trk_btn: "Check Status",
+        trk_stages: ["Received", "Diagnosing", "Approval/Parts", "Repairing", "Ready"],
+        trk_not_found: "No matching job ticket found. Double-check your Job ID or call us for assistance.",
+        dl_eyebrow: "CLEAN & VERIFIED",
+        dl_title: "Official Drivers & Utilities Hub",
+        dl_cat_laptop: "Laptops / OEM",
+        dl_cat_printer: "Printers",
+        dl_cat_gpu: "GPU / CPU",
+        dl_cat_utility: "Utilities",
+        dl_open: "Official Site ↗",
+        btn_maps: "Open Google Maps",
+        btn_review: "Leave a Google Review",
+        amc_cta: "Request AMC Quote",
+        foot_nav: "Quick Links",
+        foot_contact: "Connect"
+      },
+      mr: {
+        nav_services: "सेवा",
+        nav_builder: "पीसी बिल्डर",
+        nav_booking: "रिपेअर विझार्ड",
+        nav_tracker: "जॉब ट्रॅकर",
+        nav_amc: "AMC",
+        nav_downloads: "ड्रायव्हर्स",
+        call_now: "कॉल करा",
+        open_now: "सध्या सुरू (IST)",
+        closed_now: "बंद आहे (IST)",
+        lbl_address: "पत्ता",
+        lbl_phones: "फोन",
+        lbl_hours: "वेळ",
+        filter_all: "सर्व",
+        cat_sales: "विक्री व बिल्ड",
+        cat_repair: "रिपेअर व अपग्रेड",
+        cat_office: "प्रिंटर, CCTV व नेट",
+        cat_amc: "AMC",
+        inquire_wa: "चौकशी करा →",
+        builder_eyebrow: "इंटरॲक्टिव्ह कॉन्फिगरेटर",
+        builder_title: "कस्टम पीसी बिल्डर व वॅटेज चेक",
+        builder_summary: "बिल्ड सारांश",
+        builder_watt_lbl: "अंदाजित लोड / PSU",
+        builder_wa: "बिल्ड व्हॉट्सॲपवर पाठवा",
+        builder_copy: "स्पेसिफिकेशन कॉपी करा",
+        gst_lbl: (r) => `${r}% GST सह अंदाजित रक्कम`,
+        tax_excl: "अंदाजित एकूण (GST वगळून). अंतिम दर कॉल/व्हॉट्सॲपवर निश्चित केला जाईल.",
+        tax_incl: (r) => `${r}% GST सह अंदाजित एकूण. अंतिम दर कॉल/व्हॉट्सॲपवर निश्चित केला जाईल.`,
+        wiz_eyebrow: "स्मार्ट डायग्नॉस्टिक्स",
+        wiz_title: "दोष तपासणी व रिपेअर बुकिंग स्लिप",
+        wiz_sub: "डिव्हाइस व समस्या निवडा, सुरक्षित प्राथमिक तपासणी पहा आणि प्रिंट करण्याजोगी जॉब स्लिप किंवा व्हॉट्सॲप संदेश तयार करा.",
+        wiz_device: "डिव्हाइस प्रकार",
+        wiz_issue: "मुख्य समस्या",
+        wiz_name: "तुमचे नाव",
+        wiz_phone: "मोबाईल नंबर",
+        wiz_brand: "ब्रँड / मॉडेल व नोंद",
+        wiz_gen: "जॉब स्लिप तयार करा",
+        wiz_wa: "व्हॉट्सॲपवर पाठवा",
+        slip_title: "सर्व्हिस रिक्वेस्ट स्लिप (प्रीव्ह्यू)",
+        slip_ref: "रिक्वेस्ट आयडी",
+        slip_date: "तारीख (IST)",
+        slip_cust: "ग्राहक",
+        slip_phone: "फोन",
+        slip_dev: "डिव्हाइस",
+        slip_sym: "समस्या",
+        slip_print: "स्लिप प्रिंट करा",
+        slip_copy: "स्लिप मजकूर कॉपी करा",
+        trk_eyebrow: "लाईव्ह स्थिती",
+        trk_title: "तुमच्या रिपेअर जॉबची स्थिती पहा",
+        trk_btn: "स्थिती तपासा",
+        trk_stages: ["प्राप्त", "तपासणी सुरू", "मंजुरी/पार्ट्स", "दुरुस्ती सुरू", "तयार"],
+        trk_not_found: "कोणताही जुळणारा जॉब आयडी सापडला नाही. कृपया आयडी तपासा किंवा कॉल करा.",
+        dl_eyebrow: "अस्सल व सुरक्षित",
+        dl_title: "अधिकृत ड्रायव्हर्स व युटिलिटीज",
+        dl_cat_laptop: "लॅपटॉप / OEM",
+        dl_cat_printer: "प्रिंटर्स",
+        dl_cat_gpu: "GPU / CPU",
+        dl_cat_utility: "युटिलिटीज",
+        dl_open: "अधिकृत साईट ↗",
+        btn_maps: "गुगल मॅपवर पहा",
+        btn_review: "गुगल रिव्ह्यू द्या",
+        amc_cta: "AMC कोटेशन मागा",
+        foot_nav: "क्विक लिंक्स",
+        foot_contact: "संपर्क"
+      }
+    };
+
+    const DIAG_HINTS = {
+      slow: {
+        en: "Quick Check: Restart once and check Task Manager for 100% Disk usage. Systems on old HDDs usually speed up dramatically with an NVMe/SATA SSD + RAM upgrade.",
+        mr: "प्राथमिक तपासणी: पीसी एकदा रिस्टार्ट करून Task Manager मध्ये Disk 100% आहे का पहा. जुन्या HDD ऐवजी SSD + RAM अपग्रेड केल्यास वेग मोठ्या प्रमाणात वाढतो."
+      },
+      nopower: {
+        en: "Quick Check: Try another wall socket and inspect charger LED/cable. Remove external USB hubs before testing. Avoid repeated forced power clicks if liquid spilled.",
+        mr: "प्राथमिक तपासणी: दुसऱ्या प्लग सॉकेटवर तपासा व चार्जर लाईट पहा. पाणी सांडले असल्यास पुन्हा चालू करण्याचा प्रयत्न करू नका — थेट तपासणीसाठी आणा."
+      },
+      nodisplay: {
+        en: "Quick Check: Shine a torch softly on the laptop screen to rule out backlight failure, or test an external HDMI monitor. Common causes: RAM seating, display cable, or GPU.",
+        mr: "प्राथमिक तपासणी: बाहेरील HDMI मॉनिटर जोडून पहा. RAM लूज असणे, डिस्प्ले केबल किंवा स्क्रीन दोष ही सामान्य कारणे असू शकतात."
+      },
+      heat: {
+        en: "Quick Check: Keep vents clear on hard surfaces (avoid beds/pillows). Dust clogging and dried thermal paste usually require internal cleaning & fresh paste.",
+        mr: "प्राथमिक तपासणी: लॅपटॉप मऊ गादीवर न ठेवता कडक सपाट पृष्ठभागावर ठेवा. धूळ साफसफाई व नवीन थर्मल पेस्टमुळे तापमान कमी होते."
+      },
+      storage: {
+        en: "Important: Stop saving new files or running repeated formats on a failing drive! Immediate read-only imaging gives the best recovery chances.",
+        mr: "महत्त्वाचे: खराब झालेल्या ड्राईव्हवर नवीन फाईल्स सेव्ह किंवा फॉरमॅट करू नका! त्यामुळे डेटा रिकव्हरीची शक्यता जास्त राहते."
+      },
+      printer: {
+        en: "Quick Check: Power off before pulling jammed paper gently in the feed direction. Streaky or light prints generally indicate toner refill or drum servicing.",
+        mr: "प्राथमिक तपासणी: अडकलेला कागद काढण्यापूर्वी प्रिंटर बंद करा. फिक्या प्रिंटिंगसाठी टोनर रिफिल किंवा ड्रम तपासणी आवश्यक असू शकते."
+      },
+      upgrade: {
+        en: "Tip: Share your exact laptop/motherboard model so we confirm NVMe/SATA slot support and max RAM before ordering parts.",
+        mr: "टीप: योग्य NVMe/SATA स्लॉट आणि RAM सपोर्ट तपासण्यासाठी तुमच्या लॅपटॉप किंवा मदरबोर्डचे मॉडेल जरूर लिहा."
+      },
+      virus: {
+        en: "Quick Check: Disconnect from internet if suspicious popups demand payment or passwords. Do not enter banking credentials until malware cleanup completes.",
+        mr: "प्राथमिक तपासणी: संशयास्पद पॉपअप्स येत असल्यास इंटरनेट बंद करा आणि बँकिंग पासवर्ड टाकू नका."
+      },
+      other: {
+        en: "Describe your issue or site location below and send it on WhatsApp for a quick appointment slot.",
+        mr: "तुमची समस्या किंवा कोल्हापुरातील पत्ता खाली लिहा आणि भेटीसाठी व्हॉट्सॲपवर पाठवा."
+      }
+    };
+
+    const PALETTES = {
+      "cyber-gold": { bg: "#07090f", surface: "#0e131f", surfaceElevated: "#141b2d", border: "#242e47", primary: "#facc15", primaryDark: "#d97706", accent: "#38bdf8", text: "#f1f5f9", muted: "#94a3b8" },
+      "navy-gold": { bg: "#061021", surface: "#0b1a33", surfaceElevated: "#112447", border: "#1f3a68", primary: "#eab308", primaryDark: "#ca8a04", accent: "#60a5fa", text: "#f8fafc", muted: "#9bb1cf" },
+      "cyber-cyan": { bg: "#050d14", surface: "#0a1724", surfaceElevated: "#0f2233", border: "#1b3a54", primary: "#38bdf8", primaryDark: "#0284c7", accent: "#facc15", text: "#f0f9ff", muted: "#8fb3c9" }
+    };
+
+    let data = JSON.parse(document.getElementById("fallback-data").textContent);
+    let lang = localStorage.getItem("ccc_lang") || data.settings.site.defaultLanguage || "en";
+    let svcFilter = "all";
+    let dlFilter = "all";
+    let dlSearch = "";
+    let pcbEnabled = true;
+    let selectedBuild = {};
+    let currentSlipId = "CCC-REQ-" + Math.floor(100 + Math.random() * 900);
+
+    const t = (val) => {
+      if (val && typeof val === "object") return val[lang] ?? val.en ?? "";
+      return val ?? "";
+    };
+    const ui = (k) => UI_STRINGS[lang][k] ?? UI_STRINGS.en[k] ?? k;
+    const esc = (str) => String(str ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+    const formatINR = (n) => "₹" + Number(n || 0).toLocaleString("en-IN");
+    const waUrl = (msg) => `https://wa.me/${String(data.settings.contact.whatsappNumber).replace(/\D/g, "")}?text=${encodeURIComponent(msg)}`;
+
+    const showToast = (msg) => {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      setTimeout(() => el.classList.remove("show"), 2400);
+    };
+
+    const SVG_ICONS = {
+      laptop: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>`,
+      cpu: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 1v5M15 1v5M9 18v5M15 18v5M1 9h5M1 15h5M18 9h5M18 15h5"/></svg>`,
+      wrench: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>`,
+      bolt: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>`,
+      database: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>`,
+      printer: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>`,
+      camera: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>`,
+      wifi: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>`,
+      shield: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>`,
+      contract: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>`
+    };
+
+    function applyTheme(theme) {
+      const root = document.documentElement.style;
+      ["bg","surface","surfaceElevated","border","primary","primaryDark","accent","text","muted"].forEach((k) => {
+        if (!theme[k]) return;
+        const cssVar = "--" + k.replace(/([A-Z])/g, "-$1").toLowerCase();
+        root.setProperty(cssVar, theme[k]);
+      });
+      const metaColor = document.querySelector('meta[name="theme-color"]');
+      if (metaColor && theme.bg) metaColor.setAttribute("content", theme.bg);
+      pcbEnabled = theme.enablePcbAnimation !== false;
+      const toggle = document.getElementById("pcb-toggle");
+      if (toggle) toggle.checked = pcbEnabled;
+    }
+
+    function updateSeo() {
+      const { site, contact, seo, hours } = data.settings;
+      document.title = seo.metaTitle || t(site.brandName);
+      const setMeta = (sel, val) => {
+        const el = document.querySelector(sel);
+        if (el && val) el.setAttribute("content", val);
+      };
+      setMeta('meta[name="description"]', seo.metaDescription);
+      setMeta('meta[name="keywords"]', seo.keywords);
+      setMeta('#og-title', seo.metaTitle);
+      setMeta('#og-desc', seo.metaDescription);
+      const canon = document.getElementById("canonical-link");
+      if (canon && site.siteUrl) canon.setAttribute("href", site.siteUrl.replace(/\/$/, "") + "/");
+
+      const openingHours = (hours.schedule || []).filter((d) => !d.closed).map((d) => ({
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": d.day,
+        "opens": d.open,
+        "closes": d.close
+      }));
+
+      const schema = {
+        "@context": "https://schema.org",
+        "@type": "ComputerStore",
+        "name": site.brandName.en,
+        "url": site.siteUrl || undefined,
+        "description": seo.metaDescription,
+        "telephone": "+91" + contact.phonePrimary.replace(/\D/g, ""),
+        "priceRange": seo.priceRange || "₹₹",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": contact.streetAddress,
+          "addressLocality": contact.city,
+          "addressRegion": contact.state,
+          "postalCode": contact.postalCode || undefined,
+          "addressCountry": contact.country || "IN"
+        },
+        "areaServed": seo.areaServed || [],
+        "openingHoursSpecification": openingHours,
+        "sameAs": [contact.instagramUrl, contact.facebookUrl].filter(Boolean)
+      };
+      if (contact.email) schema.email = contact.email;
+      if (seo.ogImage) schema.image = seo.ogImage;
+      document.getElementById("schema-jsonld").textContent = JSON.stringify(schema, null, 2);
+    }
+
+    function updateIstBadge() {
+      const hours = data.settings.hours || {};
+      const tz = hours.timezone || "Asia/Kolkata";
+      const now = new Date();
+      const fmt = new Intl.DateTimeFormat("en-GB", { timeZone: tz, weekday: "long", hour: "2-digit", minute: "2-digit", hour12: false });
+      const parts = fmt.formatToParts(now);
+      const dayName = parts.find((p) => p.type === "weekday")?.value;
+      const curH = Number(parts.find((p) => p.type === "hour")?.value || 0) % 24;
+      const curM = Number(parts.find((p) => p.type === "minute")?.value || 0);
+      const curTotal = curH * 60 + curM;
+
+      const entry = (hours.schedule || []).find((s) => s.day.toLowerCase() === String(dayName).toLowerCase());
+      let isOpen = false;
+      if (entry && !entry.closed) {
+        const [oh, om] = entry.open.split(":").map(Number);
+        const [ch, cm] = entry.close.split(":").map(Number);
+        isOpen = curTotal >= (oh * 60 + om) && curTotal < (ch * 60 + cm);
+      }
+      const dot = document.getElementById("ist-dot");
+      const status = document.getElementById("ist-status");
+      dot.classList.toggle("closed", !isOpen);
+      status.textContent = isOpen ? ui("open_now") : ui("closed_now");
+    }
+
+    function renderStaticText() {
+      document.documentElement.lang = lang;
+      document.querySelectorAll("[data-ui]").forEach((el) => {
+        const k = el.getAttribute("data-ui");
+        el.textContent = ui(k);
+      });
+      document.getElementById("lang-toggle").textContent = lang === "en" ? "मराठी" : "EN";
+      document.getElementById("header-call-btn").textContent = ui("call_now");
+
+      const { site, contact, hours, features } = data.settings;
+      const c = data.content;
+
+      // Toggle sections
+      const toggleMap = {
+        "pc-builder": features.showPcBuilder,
+        "booking": features.showTroubleshooter,
+        "tracker": features.showJobTracker,
+        "downloads": features.showDownloads,
+        "amc": features.showAmcPlans,
+        "faq": features.showFaq
+      };
+      Object.entries(toggleMap).forEach(([id, show]) => {
+        const sec = document.getElementById(id);
+        if (sec) sec.hidden = show === false;
+      });
+
+      // Announcement
+      const annBar = document.getElementById("announcement-bar");
+      if (site.announcement?.enabled) {
+        annBar.hidden = false;
+        document.getElementById("ann-badge").textContent = t(site.announcement.badge);
+        document.getElementById("ann-text").textContent = t(site.announcement.text);
+        const aLink = document.getElementById("ann-link");
+        aLink.textContent = t(site.announcement.linkText);
+        aLink.href = site.announcement.linkHref || "#booking";
+      } else {
+        annBar.hidden = true;
+      }
+
+      // Brand header
+      document.getElementById("header-brand").textContent = t(site.brandName);
+      if (site.logoUrl) {
+        document.getElementById("brand-mark").innerHTML = `<img src="${esc(site.logoUrl)}" alt="${esc(t(site.brandName))}" />`;
+      }
+      const heroImg = document.getElementById("hero-custom-img");
+      if (site.heroImageUrl) {
+        heroImg.src = site.heroImageUrl;
+        heroImg.hidden = false;
+      } else {
+        heroImg.hidden = true;
+      }
+
+      // Contacts
+      const callHref = "tel:+91" + contact.phonePrimary.replace(/\D/g, "");
+      document.getElementById("header-call-btn").href = callHref;
+      const quickMsg = lang === "mr"
+        ? `नमस्कार ${site.brandName.mr}, मला सेवा/कोटेशनबद्दल माहिती हवी आहे.`
+        : `Hi ${site.brandName.en}, I need details about your computer services / quotation.`;
+      document.getElementById("hero-wa").href = waUrl(quickMsg);
+      document.getElementById("wa-fab").href = waUrl(quickMsg);
+
+      // Hero
+      document.getElementById("hero-eyebrow").textContent = t(c.hero.eyebrow);
+      document.getElementById("hero-top").textContent = t(c.hero.headlineTop);
+      document.getElementById("hero-accent").textContent = t(c.hero.headlineAccent);
+      document.getElementById("hero-sub").textContent = t(c.hero.subheadline);
+      document.getElementById("hero-cta-1").textContent = t(c.hero.primaryCta);
+      document.getElementById("hero-cta-2").textContent = t(c.hero.secondaryCta);
+      document.getElementById("hero-wa").textContent = "💬 " + t(c.hero.whatsappQuickCta);
+
+      document.getElementById("hero-trust").innerHTML = (c.hero.trustBadges || []).map((b) =>
+        `<span class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>${esc(t(b))}</span>`
+      ).join("");
+
+      document.getElementById("hero-stats").innerHTML = (c.hero.stats || []).map((s) =>
+        `<div class="stat-box"><div class="stat-val">${esc(s.value)}</div><div class="stat-lbl">${esc(t(s.label))}</div></div>`
+      ).join("");
+
+      document.getElementById("hero-addr").textContent = t(contact.address);
+      const phones = [contact.phonePrimary, contact.phoneSecondary].filter(Boolean).join(" / ");
+      document.getElementById("hero-phones").textContent = phones;
+      document.getElementById("hero-hours").textContent = t(hours.displayText);
+
+      // Services headers
+      document.getElementById("svc-eyebrow").textContent = t(c.servicesSection.eyebrow);
+      document.getElementById("svc-title").textContent = t(c.servicesSection.title);
+      document.getElementById("svc-sub").textContent = t(c.servicesSection.subtitle);
+
+      // AMC headers
+      document.getElementById("amc-eyebrow").textContent = t(c.amcSection.eyebrow);
+      document.getElementById("amc-title").textContent = t(c.amcSection.title);
+      document.getElementById("amc-sub").textContent = t(c.amcSection.subtitle);
+
+      // About & Testimonials
+      document.getElementById("about-eyebrow").textContent = t(c.about.eyebrow);
+      document.getElementById("about-title").textContent = t(c.about.title);
+      document.getElementById("about-body").textContent = t(c.about.body);
+      document.getElementById("about-highlights").innerHTML = (c.about.highlights || []).map((h) => `<li>${esc(t(h))}</li>`).join("");
+      document.getElementById("maps-btn").href = contact.googleMapsUrl || "#";
+      const revBtn = document.getElementById("review-btn");
+      if (contact.googleReviewUrl) { revBtn.href = contact.googleReviewUrl; revBtn.hidden = false; } else { revBtn.hidden = true; }
+
+      document.getElementById("test-eyebrow").textContent = t(c.testimonialsSection.eyebrow);
+      document.getElementById("test-title").textContent = t(c.testimonialsSection.title);
+      document.getElementById("test-note").textContent = t(c.testimonialsSection.note);
+      document.getElementById("test-grid").innerHTML = (c.testimonials || []).map((item) => `
+        <div class="card" style="padding:18px;">
+          <p style="margin:0 0 10px;font-size:14px;">“${esc(t(item.quote))}”</p>
+          <div style="display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);">
+            <strong style="color:var(--primary);">${esc(t(item.name))}</strong>
+            <span>${esc(t(item.role))}</span>
+          </div>
+        </div>
+      `).join("");
+
+      // FAQ
+      document.getElementById("faq-eyebrow").textContent = t(c.faqSection.eyebrow);
+      document.getElementById("faq-title").textContent = t(c.faqSection.title);
+      document.getElementById("faq-list").innerHTML = (c.faqs || []).map((f, idx) => `
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false" data-faq="${idx}">
+            <span>${esc(t(f.q))}</span><span class="plus">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">${esc(t(f.a))}</div></div>
+        </div>
+      `).join("");
+      document.querySelectorAll(".faq-q").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const item = btn.closest(".faq-item");
+          const ans = item.querySelector(".faq-a");
+          const open = item.classList.toggle("open");
+          btn.setAttribute("aria-expanded", open);
+          ans.style.maxHeight = open ? ans.scrollHeight + "px" : "0px";
+        });
+      });
+
+      // Footer
+      document.getElementById("foot-brand").textContent = t(site.brandName);
+      document.getElementById("foot-tagline").textContent = t(site.tagline);
+      document.getElementById("foot-addr").textContent = t(contact.address);
+      document.getElementById("foot-hours").textContent = t(hours.displayText);
+      document.getElementById("foot-copy").textContent = t(c.footer.copyright);
+      document.getElementById("foot-disclaimer").textContent = t(c.footer.disclaimer);
+      const contactItems = [
+        `<li><a href="tel:+91${esc(contact.phonePrimary)}">📞 +91 ${esc(contact.phonePrimary)}</a></li>`,
+        contact.phoneSecondary ? `<li><a href="tel:+91${esc(contact.phoneSecondary)}">📞 +91 ${esc(contact.phoneSecondary)}</a></li>` : "",
+        `<li><a href="${waUrl(quickMsg)}" target="_blank" rel="noopener">💬 WhatsApp</a></li>`,
+        contact.email ? `<li><a href="mailto:${esc(contact.email)}">✉ ${esc(contact.email)}</a></li>` : "",
+        contact.instagramUrl ? `<li><a href="${esc(contact.instagramUrl)}" target="_blank" rel="noopener">Instagram: ${esc(contact.instagramHandle)}</a></li>` : "",
+        contact.facebookUrl ? `<li><a href="${esc(contact.facebookUrl)}" target="_blank" rel="noopener">Facebook: ${esc(contact.facebookHandle)}</a></li>` : ""
+      ].filter(Boolean);
+      document.getElementById("foot-contact-list").innerHTML = contactItems.join("");
+
+      // Language toggle button visibility
+      document.getElementById("lang-toggle").hidden = site.enableLanguageToggle === false;
+      document.getElementById("open-admin-modal").hidden = data.settings.theme.showThemePreviewButton === false;
+
+      updateIstBadge();
+    }
+
+    function renderServices() {
+      const filters = [
+        { key: "all", label: ui("filter_all") },
+        { key: "sales", label: ui("cat_sales") },
+        { key: "repair", label: ui("cat_repair") },
+        { key: "office", label: ui("cat_office") },
+        { key: "amc", label: ui("cat_amc") }
+      ];
+      document.getElementById("svc-filters").innerHTML = filters.map((f) =>
+        `<button type="button" class="chip ${svcFilter === f.key ? "active" : ""}" data-sf="${f.key}">${esc(f.label)}</button>`
+      ).join("");
+      document.querySelectorAll("[data-sf]").forEach((b) => {
+        b.addEventListener("click", () => { svcFilter = b.dataset.sf; renderServices(); });
+      });
+
+      const list = (data.content.services || []).filter((s) => svcFilter === "all" || s.category === svcFilter);
+      document.getElementById("services-grid").innerHTML = list.map((s) => `
+        <article class="card service-card" tabindex="0" role="button" data-service-wa="${esc(t(s.title))}">
+          <div class="service-top">
+            <div class="service-icon">${SVG_ICONS[s.icon] || SVG_ICONS.cpu}</div>
+            <span class="service-tag">${esc(t(s.badge))}</span>
+          </div>
+          <h3>${esc(t(s.title))}</h3>
+          <p>${esc(t(s.description))}</p>
+          <div class="service-foot">
+            <span class="price-pill">${esc(t(s.startingPrice))}</span>
+            <span style="color:var(--text);font-weight:600;">${esc(ui("inquire_wa"))}</span>
+          </div>
+        </article>
+      `).join("");
+
+      document.querySelectorAll("[data-service-wa]").forEach((card) => {
+        const open = () => {
+          const title = card.dataset.serviceWa;
+          const msg = `Hi ${data.settings.site.brandName.en}, I would like details/quote for: ${title}.`;
+          window.open(waUrl(msg), "_blank", "noopener");
+        };
+        card.addEventListener("click", open);
+        card.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+      });
+    }
+
+    function renderAmc() {
+      document.getElementById("amc-grid").innerHTML = (data.content.amcPlans || []).map((p) => `
+        <div class="card amc-card ${p.highlighted ? "highlight" : ""}">
+          <span class="service-tag" style="${p.highlighted ? "color:var(--primary);border-color:var(--primary);" : ""}">${esc(t(p.period))}</span>
+          <h3 style="margin-top:12px;font-size:21px;">${esc(t(p.name))}</h3>
+          <div class="amc-price">${esc(t(p.priceLabel))}</div>
+          <ul class="check-list">${(p.features || []).map((f) => `<li>${esc(t(f))}</li>`).join("")}</ul>
+          <a href="${waUrl(`Hi ${data.settings.site.brandName.en}, please share a quotation for the AMC plan: ${p.name.en}.`)}" target="_blank" rel="noopener" class="btn ${p.highlighted ? "btn-primary" : "btn-secondary"}" style="width:100%;">${esc(ui("amc_cta"))}</a>
+        </div>
+      `).join("");
+    }
+
+    // PC BUILDER
+    function initBuilderPicks() {
+      const firstPreset = data.pcBuilder.presets?.[0];
+      if (firstPreset && Object.keys(selectedBuild).length === 0) {
+        selectedBuild = { ...firstPreset.picks };
+      }
+    }
+
+    function renderPcBuilder() {
+      const pb = data.pcBuilder;
+      initBuilderPicks();
+      document.getElementById("builder-note").textContent = t(pb.priceNote);
+      document.getElementById("gst-label").textContent = ui("gst_lbl")(pb.gstRate ?? 18);
+
+      document.getElementById("builder-presets").innerHTML = (pb.presets || []).map((pr) => `
+        <button type="button" class="preset-btn" data-preset="${esc(pr.id)}">
+          <strong>${esc(t(pr.name))}</strong>
+          <span>${esc(t(pr.desc))}</span>
+        </button>
+      `).join("");
+      document.querySelectorAll("[data-preset]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const pr = pb.presets.find((x) => x.id === btn.dataset.preset);
+          if (pr) { selectedBuild = { ...pr.picks }; renderPcBuilder(); }
+        });
+      });
+
+      document.getElementById("builder-controls").innerHTML = (pb.categories || []).map((cat) => {
+        const options = (pb.parts || []).filter((p) => p.category === cat.key);
+        const cur = selectedBuild[cat.key] || options[0]?.id || "";
+        selectedBuild[cat.key] = cur;
+        return `
+          <div class="part-row">
+            <label for="pb-${cat.key}">${esc(t(cat.label))}</label>
+            <select id="pb-${cat.key}" data-cat="${cat.key}">
+              ${options.map((o) => `<option value="${esc(o.id)}" ${o.id === cur ? "selected" : ""}>${esc(o.name)} — ${formatINR(o.price)}</option>`).join("")}
+            </select>
+          </div>
+        `;
+      }).join("");
+
+      document.querySelectorAll("#builder-controls select").forEach((sel) => {
+        sel.addEventListener("change", () => {
+          selectedBuild[sel.dataset.cat] = sel.value;
+          updateBuilderSummary();
+        });
+      });
+      updateBuilderSummary();
+    }
+
+    function buildSpecText() {
+      const parts = data.pcBuilder.parts || [];
+      const lines = (data.pcBuilder.categories || []).map((c) => {
+        const p = parts.find((x) => x.id === selectedBuild[c.key]);
+        return p ? `• ${c.label.en}: ${p.name} (${formatINR(p.price)})` : "";
+      }).filter(Boolean);
+      const subtotal = lines.length ? (data.pcBuilder.categories || []).reduce((sum, c) => sum + (parts.find((x) => x.id === selectedBuild[c.key])?.price || 0), 0) : 0;
+      const inclGst = document.getElementById("gst-toggle").checked;
+      const total = inclGst ? Math.round(subtotal * (1 + (data.pcBuilder.gstRate || 18) / 100)) : subtotal;
+      return `Custom PC Inquiry — ${data.settings.site.brandName.en}\n${lines.join("\n")}\n\nIndicative Total (${inclGst ? "incl. GST" : "excl. GST"}): ${formatINR(total)}`;
+    }
+
+    function updateBuilderSummary() {
+      const parts = data.pcBuilder.parts || [];
+      const pick = (cat) => parts.find((x) => x.id === selectedBuild[cat]);
+      const cpu = pick("cpu"), mb = pick("motherboard"), ram = pick("ram"), gpu = pick("gpu"), psu = pick("psu");
+      const issues = [];
+      if (cpu && mb && cpu.socket && mb.socket && cpu.socket !== mb.socket) {
+        issues.push(`Socket mismatch: ${cpu.socket} CPU vs ${mb.socket} Motherboard.`);
+      }
+      if (mb && ram && mb.ramType && ram.ramType && mb.ramType !== ram.ramType) {
+        issues.push(`RAM mismatch: ${mb.ramType} Motherboard vs ${ram.ramType} RAM.`);
+      }
+      if (cpu && gpu && cpu.hasIgpu === false && gpu.id === "gpu-none") {
+        issues.push("Selected CPU has no integrated graphics — please pick a dedicated GPU.");
+      }
+      const draw = (data.pcBuilder.categories || []).filter((c) => c.key !== "psu").reduce((sum, c) => sum + (pick(c.key)?.watt || 0), 0);
+      const psuCap = psu?.watt || 450;
+      const recommended = Math.round(draw * 1.35);
+      if (psuCap < recommended) {
+        issues.push(`PSU headroom tight: est. draw ~${draw}W (recommend ${recommended}W+ PSU).`);
+      }
+
+      const compatEl = document.getElementById("compat-alert");
+      if (issues.length) {
+        compatEl.className = "compat-box compat-warn";
+        compatEl.innerHTML = "⚠ " + issues.map(esc).join("<br/>");
+      } else {
+        compatEl.className = "compat-box compat-ok";
+        compatEl.textContent = lang === "mr"
+          ? "✓ निवडलेले पार्ट्स एकमेकांशी सुसंगत आहेत!"
+          : "✓ All selected components look compatible & balanced.";
+      }
+
+      document.getElementById("watt-text").textContent = `~${draw}W / ${psuCap}W PSU`;
+      document.getElementById("watt-fill").style.width = Math.min(100, Math.round((draw / Math.max(psuCap, 1)) * 100)) + "%";
+
+      const subtotal = (data.pcBuilder.categories || []).reduce((sum, c) => sum + (pick(c.key)?.price || 0), 0);
+      const inclGst = document.getElementById("gst-toggle").checked;
+      const rate = data.pcBuilder.gstRate ?? 18;
+      const total = inclGst ? Math.round(subtotal * (1 + rate / 100)) : subtotal;
+      document.getElementById("builder-total").textContent = formatINR(total);
+      document.getElementById("builder-tax-note").textContent = inclGst ? ui("tax_incl")(rate) : ui("tax_excl");
+      document.getElementById("builder-wa-btn").href = waUrl(buildSpecText());
+    }
+
+    // DIAGNOSTIC & BOOKING WIZARD
+    function updateDiagAndSlip(regenId = false) {
+      if (regenId) currentSlipId = "CCC-REQ-" + Math.floor(100 + Math.random() * 900);
+      const dev = document.getElementById("wiz-device").value;
+      const issueKey = document.getElementById("wiz-issue").value;
+      const issueLabel = document.getElementById("wiz-issue").selectedOptions[0]?.textContent || issueKey;
+      const name = document.getElementById("wiz-name").value.trim() || "—";
+      const phone = document.getElementById("wiz-phone").value.trim() || "—";
+      const notes = document.getElementById("wiz-brand").value.trim();
+
+      document.getElementById("diag-advice").textContent = t(DIAG_HINTS[issueKey] || DIAG_HINTS.other);
+      const dateStr = new Intl.DateTimeFormat("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "short" }).format(new Date());
+      document.getElementById("slip-id").textContent = currentSlipId;
+      document.getElementById("slip-date").textContent = dateStr;
+      document.getElementById("slip-name").textContent = name;
+      document.getElementById("slip-phone").textContent = phone;
+      document.getElementById("slip-device").textContent = dev;
+      document.getElementById("slip-issue").textContent = issueLabel;
+      document.getElementById("slip-notes").textContent = notes || (lang === "mr" ? "अधिक माहिती नाही" : "No additional notes yet.");
+
+      const msg = `Repair Booking [${currentSlipId}]\nName: ${name}\nPhone: ${phone}\nDevice: ${dev}\nIssue: ${issueLabel}${notes ? "\nNotes: " + notes : ""}`;
+      document.getElementById("wiz-wa-btn").href = waUrl(msg);
+      return msg;
+    }
+
+    // JOB TRACKER
+    function renderTrackerIntro() {
+      document.getElementById("tracker-notice").textContent = t(data.jobs.notice);
+      const demo = (data.jobs.tickets || []).slice(0, 3);
+      document.getElementById("tracker-demo-chips").innerHTML = demo.length
+        ? (lang === "mr" ? "नमुना आयडी: " : "Try sample IDs: ") +
+          demo.map((tk) => `<button type="button" class="chip" style="padding:4px 10px;font-size:11.5px;margin-left:4px;" data-try-job="${esc(tk.jobId)}">${esc(tk.jobId)}</button>`).join("")
+        : "";
+      document.querySelectorAll("[data-try-job]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.getElementById("tracker-input").value = btn.dataset.tryJob;
+          lookupJob(btn.dataset.tryJob);
+        });
+      });
+    }
+
+    function lookupJob(raw) {
+      const q = String(raw || "").trim().toUpperCase();
+      const res = document.getElementById("tracker-result");
+      if (!q) { res.innerHTML = ""; return; }
+      const ticket = (data.jobs.tickets || []).find((tk) => tk.jobId.toUpperCase() === q || tk.phoneLast4 === q);
+      if (!ticket) {
+        res.innerHTML = `<div class="compat-box compat-warn">${esc(ui("trk_not_found"))}</div>`;
+        return;
+      }
+      const stages = ui("trk_stages");
+      const stageNum = Math.min(5, Math.max(1, Number(ticket.stage || 1)));
+      res.innerHTML = `
+        <div style="padding:18px;border:1px solid var(--border);border-radius:14px;background:color-mix(in srgb,var(--bg) 75%,transparent);">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;">
+            <div>
+              <div style="font-family:var(--font-mono);font-size:12px;color:var(--primary);">${esc(ticket.jobId)} • ${esc(ticket.customerInitials)}</div>
+              <h3 style="font-size:19px;margin-top:2px;">${esc(ticket.device)}</h3>
+              <div style="font-size:13.5px;color:var(--muted);">${esc(ticket.service)}</div>
+            </div>
+            <div style="text-align:right;font-family:var(--font-mono);font-size:12px;color:var(--muted);">
+              <div>Updated: <strong style="color:var(--text);">${esc(ticket.updatedAt)}</strong></div>
+              <div>ETA: <strong style="color:var(--primary);">${esc(ticket.eta)}</strong></div>
+            </div>
+          </div>
+          <div class="stage-track">
+            ${stages.map((label, i) => {
+              const n = i + 1;
+              const cls = n < stageNum ? "done" : (n === stageNum ? "current" : "");
+              return `<div class="stage-step ${cls}"><span class="stage-num">${n < stageNum ? "✓" : n}</span>${esc(label)}</div>`;
+            }).join("")}
+          </div>
+          <div style="font-size:13.5px;color:var(--text);padding-top:8px;border-top:1px solid var(--border);">${esc(t(ticket.note))}</div>
+        </div>
+      `;
+    }
+
+    // DOWNLOADS HUB
+    function renderDownloads() {
+      document.getElementById("dl-disclaimer").textContent = t(data.downloads.disclaimer);
+      const cats = [
+        { key: "all", label: ui("filter_all") },
+        { key: "laptop", label: ui("dl_cat_laptop") },
+        { key: "printer", label: ui("dl_cat_printer") },
+        { key: "gpu", label: ui("dl_cat_gpu") },
+        { key: "utility", label: ui("dl_cat_utility") }
+      ];
+      document.getElementById("dl-filters").innerHTML = cats.map((c) =>
+        `<button type="button" class="chip ${dlFilter === c.key ? "active" : ""}" data-df="${c.key}">${esc(c.label)}</button>`
+      ).join("");
+      document.querySelectorAll("[data-df]").forEach((b) => {
+        b.addEventListener("click", () => { dlFilter = b.dataset.df; renderDownloads(); });
+      });
+
+      const q = dlSearch.toLowerCase();
+      const items = (data.downloads.items || []).filter((it) => {
+        const matchCat = dlFilter === "all" || it.category === dlFilter;
+        const matchQ = !q || (it.title + " " + it.vendor + " " + t(it.desc)).toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+      document.getElementById("dl-grid").innerHTML = items.map((it) => `
+        <div class="card dl-card">
+          <div class="dl-vendor">${esc(it.vendor)}</div>
+          <h3 style="font-size:17px;">${esc(it.title)}</h3>
+          <p>${esc(t(it.desc))}</p>
+          <a href="${esc(it.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="margin-top:8px;width:fit-content;">${esc(ui("dl_open"))}</a>
+        </div>
+      `).join("");
+    }
+
+    function renderAll() {
+      applyTheme(data.settings.theme);
+      updateSeo();
+      renderStaticText();
+      renderServices();
+      renderAmc();
+      renderPcBuilder();
+      updateDiagAndSlip(false);
+      renderTrackerIntro();
+      renderDownloads();
+    }
+
+    // PCB CIRCUIT BACKGROUND ANIMATION
+    function initPcbCanvas() {
+      const canvas = document.getElementById("pcb-canvas");
+      const ctx = canvas.getContext("2d");
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let w = 0, h = 0, nodes = [], pulses = [], pointer = { x: -999, y: -999 };
+
+      const densityMap = { low: 28, medium: 46, high: 70 };
+      function resize() {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+        const count = densityMap[data.settings.theme?.particleDensity] || 44;
+        nodes = Array.from({ length: count }, () => ({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          vx: (Math.random() - 0.5) * 0.25,
+          vy: (Math.random() - 0.5) * 0.25,
+          r: 1.5 + Math.random() * 2.1
+        }));
+        pulses = [];
+      }
+      resize();
+      window.addEventListener("resize", resize);
+      window.addEventListener("mousemove", (e) => { pointer.x = e.clientX; pointer.y = e.clientY; }, { passive: true });
+
+      function frame() {
+        ctx.clearRect(0, 0, w, h);
+        if (!pcbEnabled || reduceMotion) { requestAnimationFrame(frame); return; }
+
+        const style = getComputedStyle(document.documentElement);
+        const primary = style.getPropertyValue("--primary").trim() || "#facc15";
+        const accent = style.getPropertyValue("--accent").trim() || "#38bdf8";
+
+        ctx.strokeStyle = primary;
+        for (let i = 0; i < nodes.length; i++) {
+          const a = nodes[i];
+          a.x += a.vx; a.y += a.vy;
+          if (a.x < 0 || a.x > w) a.vx *= -1;
+          if (a.y < 0 || a.y > h) a.vy *= -1;
+
+          // Trace orthogonally (PCB look) to near neighbors
+          for (let j = i + 1; j < nodes.length; j++) {
+            const b = nodes[j];
+            const dist = Math.hypot(a.x - b.x, a.y - b.y);
+            if (dist < 165) {
+              ctx.globalAlpha = (1 - dist / 165) * 0.22;
+              ctx.lineWidth = 1;
+              ctx.beginPath();
+              ctx.moveTo(a.x, a.y);
+              ctx.lineTo(b.x, a.y);
+              ctx.lineTo(b.x, b.y);
+              ctx.stroke();
+              if (Math.random() < 0.00055 && pulses.length < 18) {
+                pulses.push({ ax: a.x, ay: a.y, bx: b.x, by: b.y, p: 0, color: Math.random() > 0.3 ? primary : accent });
+              }
+            }
+          }
+          const pdist = Math.hypot(a.x - pointer.x, a.y - pointer.y);
+          ctx.globalAlpha = pdist < 180 ? 0.9 : 0.45;
+          ctx.fillStyle = pdist < 180 ? accent : primary;
+          ctx.beginPath();
+          ctx.arc(a.x, a.y, pdist < 180 ? a.r + 1.5 : a.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        pulses = pulses.filter((q) => {
+          q.p += 0.022;
+          const x = q.p < 0.5 ? q.ax + (q.bx - q.ax) * (q.p * 2) : q.bx;
+          const y = q.p < 0.5 ? q.ay : q.ay + (q.by - q.ay) * ((q.p - 0.5) * 2);
+          ctx.globalAlpha = 0.95;
+          ctx.fillStyle = q.color;
+          ctx.beginPath();
+          ctx.arc(x, y, 2.7, 0, Math.PI * 2);
+          ctx.fill();
+          return q.p < 1;
+        });
+        ctx.globalAlpha = 1;
+        requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    }
+
+    // EVENTS
+    document.getElementById("lang-toggle").addEventListener("click", () => {
+      lang = lang === "en" ? "mr" : "en";
+      localStorage.setItem("ccc_lang", lang);
+      renderAll();
+    });
+    document.getElementById("mobile-menu-btn").addEventListener("click", () => {
+      document.getElementById("nav-links").classList.toggle("open");
+    });
+    document.querySelectorAll("#nav-links a").forEach((a) => {
+      a.addEventListener("click", () => document.getElementById("nav-links").classList.remove("open"));
+    });
+    document.getElementById("gst-toggle").addEventListener("change", updateBuilderSummary);
+    document.getElementById("builder-copy-btn").addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(buildSpecText()); showToast(lang === "mr" ? "स्पेसिफिकेशन कॉपी केले!" : "PC Build copied!"); }
+      catch { showToast("Copy blocked — please use WhatsApp button."); }
+    });
+    ["wiz-device", "wiz-issue", "wiz-name", "wiz-phone", "wiz-brand"].forEach((id) => {
+      document.getElementById(id).addEventListener("input", () => updateDiagAndSlip(false));
+      document.getElementById(id).addEventListener("change", () => updateDiagAndSlip(false));
+    });
+    document.getElementById("wiz-generate-btn").addEventListener("click", () => {
+      updateDiagAndSlip(true);
+      showToast(lang === "mr" ? "जॉब स्लिप तयार झाली!" : "Job Request Slip updated!");
+    });
+    document.getElementById("slip-copy-btn").addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(updateDiagAndSlip(false)); showToast(lang === "mr" ? "स्लिप मजकूर कॉपी केला!" : "Slip text copied!"); }
+      catch { showToast("Copy blocked — please use Print or WhatsApp."); }
+    });
+    document.getElementById("tracker-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      lookupJob(document.getElementById("tracker-input").value);
+    });
+    document.getElementById("dl-search").addEventListener("input", (e) => {
+      dlSearch = e.target.value;
+      renderDownloads();
+    });
+
+    // Admin / Preview modal
+    const modal = document.getElementById("admin-modal");
+    const openModal = () => modal.classList.add("open");
+    const closeModal = () => modal.classList.remove("open");
+    document.getElementById("open-admin-modal").addEventListener("click", openModal);
+    document.getElementById("close-admin-modal").addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
+    document.addEventListener("keydown", (e) => {
+      if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === "e") { e.preventDefault(); openModal(); }
+      if (e.key === "Escape") closeModal();
+    });
+    document.querySelectorAll("[data-palette]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const p = PALETTES[btn.dataset.palette];
+        if (p) { applyTheme({ ...data.settings.theme, ...p }); showToast("Preview applied — save colors permanently in /admin."); }
+      });
+    });
+    document.getElementById("pcb-toggle").addEventListener("change", (e) => { pcbEnabled = e.target.checked; });
+
+    // BOOT: Load live JSON files edited by Sveltia CMS (falls back smoothly if opened locally)
+    async function loadLiveContent() {
+      if (location.protocol === "file:") {
+        document.getElementById("local-mode-banner").style.display = "block";
+        return;
+      }
+      try {
+        const [s, c, pb, dl, jb] = await Promise.all([
+          fetch("./data/settings.json").then((r) => r.ok ? r.json() : null),
+          fetch("./data/content.json").then((r) => r.ok ? r.json() : null),
+          fetch("./data/pc-builder.json").then((r) => r.ok ? r.json() : null),
+          fetch("./data/downloads.json").then((r) => r.ok ? r.json() : null),
+          fetch("./data/jobs.json").then((r) => r.ok ? r.json() : null)
+        ]);
+        if (s) data.settings = s;
+        if (c) data.content = c;
+        if (pb) data.pcBuilder = pb;
+        if (dl) data.downloads = dl;
+        if (jb) data.jobs = jb;
+        if (!localStorage.getItem("ccc_lang") && data.settings.site.defaultLanguage) {
+          lang = data.settings.site.defaultLanguage;
+        }
+      } catch (err) {
+        console.warn("Using embedded fallback data:", err);
+      }
+    }
+
+    renderAll();
+    initPcbCanvas();
+    loadLiveContent().then(renderAll);
+    setInterval(updateIstBadge, 60000);
+  })();
+  </script>
+</body>
+</html>
